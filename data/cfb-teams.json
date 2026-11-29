@@ -3,14 +3,14 @@
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "9-2",
-    "ppg": 36.8,
-    "pa": 17.2,
-    "passOff": 253.9,
-    "rushOff": 149.9,
-    "passDef": 221.9,
-    "rushDef": 89.1,
-    "to": 0.64,
+    "record": "9-3",
+    "ppg": 35.7,
+    "pa": 18.2,
+    "passOff": 250.8,
+    "rushOff": 152.8,
+    "passDef": 214.6,
+    "rushDef": 95.8,
+    "to": 0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -101,32 +101,40 @@
         "teamScore": 47,
         "oppScore": 0,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Auburn",
+        "teamScore": 23,
+        "oppScore": 30,
+        "result": "L"
       }
     ],
     "prevPpg": 31.2,
     "prevPa": 17.4,
     "prevTo": 0.47,
-    "homePpg": 40.3,
-    "homePa": 17.3,
-    "homeGames": 6,
+    "homePpg": 37.9,
+    "homePa": 19.1,
+    "homeGames": 7,
     "awayPpg": 32.6,
     "awayPa": 17.0,
     "awayGames": 5,
     "spPlus": 22.9,
-    "srs": 23.8
+    "srs": 21.5
   },
   "Arkansas": {
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 19.7,
-    "pa": 27.1,
-    "passOff": 224.5,
-    "rushOff": 117.2,
-    "passDef": 223.0,
-    "rushDef": 147.5,
-    "to": -0.18,
+    "record": "4-8",
+    "ppg": 18.9,
+    "pa": 26.9,
+    "passOff": 222.8,
+    "rushOff": 113.7,
+    "passDef": 225.1,
+    "rushDef": 160.6,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -217,32 +225,40 @@
         "teamScore": 3,
         "oppScore": 45,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "LSU",
+        "teamScore": 10,
+        "oppScore": 25,
+        "result": "L"
       }
     ],
     "prevPpg": 32.9,
     "prevPa": 33.8,
     "prevTo": -0.92,
-    "homePpg": 23.8,
-    "homePa": 21.5,
-    "homeGames": 6,
+    "homePpg": 21.9,
+    "homePa": 22.0,
+    "homeGames": 7,
     "awayPpg": 14.8,
     "awayPa": 33.8,
     "awayGames": 5,
     "spPlus": -1.2,
-    "srs": 3.7
+    "srs": 3.6
   },
   "Auburn": {
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 29.0,
-    "pa": 23.9,
-    "passOff": 237.5,
-    "rushOff": 158.1,
-    "passDef": 241.6,
-    "rushDef": 141.4,
-    "to": 0.45,
+    "record": "8-4",
+    "ppg": 29.1,
+    "pa": 23.8,
+    "passOff": 228.8,
+    "rushOff": 159.0,
+    "passDef": 239.5,
+    "rushDef": 144.9,
+    "to": 0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -333,6 +349,14 @@
         "teamScore": 59,
         "oppScore": 17,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Alabama",
+        "teamScore": 30,
+        "oppScore": 23,
+        "result": "W"
       }
     ],
     "prevPpg": 26.8,
@@ -341,11 +365,11 @@
     "homePpg": 31.7,
     "homePa": 23.0,
     "homeGames": 7,
-    "awayPpg": 24.2,
-    "awayPa": 25.5,
-    "awayGames": 4,
+    "awayPpg": 25.4,
+    "awayPa": 25.0,
+    "awayGames": 5,
     "spPlus": 5.9,
-    "srs": 9.8
+    "srs": 11.7
   },
   "Florida": {
     "league": "CFB",
@@ -469,20 +493,20 @@
     "awayPa": 26.5,
     "awayGames": 6,
     "spPlus": 6.6,
-    "srs": 11.3
+    "srs": 12.2
   },
   "Georgia": {
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "10-1",
-    "ppg": 41.1,
-    "pa": 13.9,
-    "passOff": 250.8,
-    "rushOff": 201.6,
-    "passDef": 177.3,
-    "rushDef": 90.3,
-    "to": 0.82,
+    "record": "11-1",
+    "ppg": 42.9,
+    "pa": 12.8,
+    "passOff": 257.2,
+    "rushOff": 207.6,
+    "passDef": 164.4,
+    "rushDef": 94.3,
+    "to": 0.83,
     "ats": "",
     "wk1": true,
     "games": [
@@ -573,32 +597,40 @@
         "teamScore": 34,
         "oppScore": 6,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Georgia Tech",
+        "teamScore": 63,
+        "oppScore": 0,
+        "result": "W"
       }
     ],
     "prevPpg": 31.9,
     "prevPa": 15.9,
     "prevTo": 0.0,
-    "homePpg": 44.4,
-    "homePa": 15.1,
-    "homeGames": 7,
+    "homePpg": 46.8,
+    "homePa": 13.2,
+    "homeGames": 8,
     "awayPpg": 35.2,
     "awayPa": 11.8,
     "awayGames": 4,
     "spPlus": 31.3,
-    "srs": 27.2
+    "srs": 26.9
   },
   "Kentucky": {
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 27.0,
-    "pa": 25.5,
-    "passOff": 222.5,
+    "record": "8-4",
+    "ppg": 26.8,
+    "pa": 25.2,
+    "passOff": 214.3,
     "rushOff": 153.8,
-    "passDef": 234.3,
-    "rushDef": 130.4,
-    "to": 0.64,
+    "passDef": 227.2,
+    "rushDef": 136.4,
+    "to": 0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -689,32 +721,40 @@
         "teamScore": 14,
         "oppScore": 28,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Louisville",
+        "teamScore": 24,
+        "oppScore": 21,
+        "result": "W"
       }
     ],
     "prevPpg": 23.0,
     "prevPa": 26.4,
     "prevTo": -0.67,
-    "homePpg": 31.7,
-    "homePa": 25.2,
-    "homeGames": 6,
+    "homePpg": 30.6,
+    "homePa": 24.6,
+    "homeGames": 7,
     "awayPpg": 21.4,
     "awayPa": 26.0,
     "awayGames": 5,
     "spPlus": 7.4,
-    "srs": 10.1
+    "srs": 10.3
   },
   "LSU": {
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 33.5,
-    "pa": 18.9,
-    "passOff": 308.0,
-    "rushOff": 161.8,
-    "passDef": 169.7,
-    "rushDef": 96.9,
-    "to": -0.36,
+    "record": "7-5",
+    "ppg": 32.8,
+    "pa": 18.2,
+    "passOff": 303.0,
+    "rushOff": 173.8,
+    "passDef": 172.5,
+    "rushDef": 95.1,
+    "to": -0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -805,6 +845,14 @@
         "teamScore": 13,
         "oppScore": 27,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Arkansas",
+        "teamScore": 25,
+        "oppScore": 10,
+        "result": "W"
       }
     ],
     "prevPpg": 21.8,
@@ -813,11 +861,11 @@
     "homePpg": 37.0,
     "homePa": 13.9,
     "homeGames": 7,
-    "awayPpg": 27.2,
-    "awayPa": 27.8,
-    "awayGames": 4,
+    "awayPpg": 26.8,
+    "awayPa": 24.2,
+    "awayGames": 5,
     "spPlus": 22.1,
-    "srs": 20.8
+    "srs": 20.5
   },
   "Mississippi State": {
     "league": "CFB",
@@ -941,20 +989,20 @@
     "awayPa": 30.0,
     "awayGames": 5,
     "spPlus": 0.8,
-    "srs": 2.5
+    "srs": 1.7
   },
   "Missouri": {
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 29.2,
-    "pa": 22.1,
-    "passOff": 253.6,
-    "rushOff": 147.7,
-    "passDef": 244.0,
-    "rushDef": 112.1,
-    "to": 1.0,
+    "record": "7-5",
+    "ppg": 29.3,
+    "pa": 23.1,
+    "passOff": 264.6,
+    "rushOff": 136.8,
+    "passDef": 245.2,
+    "rushDef": 115.8,
+    "to": 0.83,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1045,32 +1093,40 @@
         "teamScore": 28,
         "oppScore": 14,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Oklahoma",
+        "teamScore": 31,
+        "oppScore": 34,
+        "result": "L"
       }
     ],
     "prevPpg": 32.2,
     "prevPa": 19.4,
     "prevTo": -0.38,
-    "homePpg": 33.5,
-    "homePa": 17.0,
-    "homeGames": 6,
+    "homePpg": 33.1,
+    "homePa": 19.4,
+    "homeGames": 7,
     "awayPpg": 24.0,
     "awayPa": 28.2,
     "awayGames": 5,
     "spPlus": 10.7,
-    "srs": 12.3
+    "srs": 11.7
   },
   "Oklahoma": {
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 22.8,
-    "pa": 17.9,
-    "passOff": 220.7,
-    "rushOff": 121.6,
-    "passDef": 163.1,
-    "rushDef": 121.5,
-    "to": -0.27,
+    "record": "8-4",
+    "ppg": 23.8,
+    "pa": 19.0,
+    "passOff": 223.8,
+    "rushOff": 124.6,
+    "passDef": 181.6,
+    "rushDef": 112.8,
+    "to": -0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1161,6 +1217,14 @@
         "teamScore": 28,
         "oppScore": 7,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Missouri",
+        "teamScore": 34,
+        "oppScore": 31,
+        "result": "W"
       }
     ],
     "prevPpg": 26.4,
@@ -1169,11 +1233,11 @@
     "homePpg": 26.0,
     "homePa": 16.7,
     "homeGames": 7,
-    "awayPpg": 17.2,
-    "awayPa": 20.0,
-    "awayGames": 4,
+    "awayPpg": 20.6,
+    "awayPa": 22.2,
+    "awayGames": 5,
     "spPlus": 7.5,
-    "srs": 10.7
+    "srs": 11.2
   },
   "Ole Miss": {
     "league": "CFB",
@@ -1297,20 +1361,20 @@
     "awayPa": 31.8,
     "awayGames": 4,
     "spPlus": 12.9,
-    "srs": 16.3
+    "srs": 17.1
   },
   "South Carolina": {
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 29.5,
-    "pa": 25.4,
-    "passOff": 234.7,
-    "rushOff": 188.9,
-    "passDef": 229.4,
-    "rushDef": 130.4,
-    "to": -1.09,
+    "record": "6-6",
+    "ppg": 28.4,
+    "pa": 25.0,
+    "passOff": 225.5,
+    "rushOff": 187.2,
+    "passDef": 226.7,
+    "rushDef": 135.1,
+    "to": -0.92,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1401,6 +1465,14 @@
         "teamScore": 6,
         "oppScore": 34,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Clemson",
+        "teamScore": 17,
+        "oppScore": 21,
+        "result": "L"
       }
     ],
     "prevPpg": 22.7,
@@ -1409,24 +1481,24 @@
     "homePpg": 31.4,
     "homePa": 21.7,
     "homeGames": 7,
-    "awayPpg": 26.0,
-    "awayPa": 31.8,
-    "awayGames": 4,
+    "awayPpg": 24.2,
+    "awayPa": 29.6,
+    "awayGames": 5,
     "spPlus": 11.3,
-    "srs": 6.7
+    "srs": 6.1
   },
   "Tennessee": {
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "9-2",
-    "ppg": 31.0,
-    "pa": 14.2,
-    "passOff": 165.5,
-    "rushOff": 213.0,
-    "passDef": 169.5,
-    "rushDef": 113.5,
-    "to": 0.73,
+    "record": "10-2",
+    "ppg": 30.6,
+    "pa": 14.0,
+    "passOff": 165.4,
+    "rushOff": 214.5,
+    "passDef": 169.6,
+    "rushDef": 106.6,
+    "to": 0.58,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1517,6 +1589,14 @@
         "teamScore": 27,
         "oppScore": 13,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Vanderbilt",
+        "teamScore": 26,
+        "oppScore": 12,
+        "result": "W"
       }
     ],
     "prevPpg": 40.8,
@@ -1525,11 +1605,11 @@
     "homePpg": 32.3,
     "homePa": 11.6,
     "homeGames": 7,
-    "awayPpg": 28.8,
-    "awayPa": 18.8,
-    "awayGames": 4,
+    "awayPpg": 28.2,
+    "awayPa": 17.4,
+    "awayGames": 5,
     "spPlus": 21.5,
-    "srs": 21.4
+    "srs": 20.9
   },
   "Texas": {
     "league": "CFB",
@@ -1653,7 +1733,7 @@
     "awayPa": 18.2,
     "awayGames": 5,
     "spPlus": 22.4,
-    "srs": 22.6
+    "srs": 22.3
   },
   "Texas A&M": {
     "league": "CFB",
@@ -1777,20 +1857,20 @@
     "awayPa": 27.6,
     "awayGames": 5,
     "spPlus": 6.9,
-    "srs": 6.5
+    "srs": 6.3
   },
   "Vanderbilt": {
     "league": "CFB",
     "conf": "SEC",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 21.8,
-    "pa": 29.1,
-    "passOff": 225.8,
-    "rushOff": 109.1,
-    "passDef": 222.7,
-    "rushDef": 136.5,
-    "to": -0.45,
+    "record": "4-8",
+    "ppg": 21.0,
+    "pa": 28.8,
+    "passOff": 221.2,
+    "rushOff": 102.5,
+    "passDef": 217.9,
+    "rushDef": 144.4,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1881,32 +1961,40 @@
         "teamScore": 27,
         "oppScore": 34,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Tennessee",
+        "teamScore": 12,
+        "oppScore": 26,
+        "result": "L"
       }
     ],
     "prevPpg": 39.4,
     "prevPa": 21.9,
     "prevTo": 0.23,
-    "homePpg": 23.7,
-    "homePa": 28.3,
-    "homeGames": 6,
+    "homePpg": 22.0,
+    "homePa": 28.0,
+    "homeGames": 7,
     "awayPpg": 19.6,
     "awayPa": 30.0,
     "awayGames": 5,
     "spPlus": -2.1,
-    "srs": 0.4
+    "srs": 0.6
   },
   "Illinois": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 26.1,
-    "pa": 23.9,
-    "passOff": 238.7,
-    "rushOff": 135.5,
-    "passDef": 236.5,
-    "rushDef": 141.1,
-    "to": -0.27,
+    "record": "6-6",
+    "ppg": 25.3,
+    "pa": 24.5,
+    "passOff": 233.4,
+    "rushOff": 137.2,
+    "passDef": 227.8,
+    "rushDef": 145.4,
+    "to": -0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1997,6 +2085,14 @@
         "teamScore": 17,
         "oppScore": 34,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Northwestern",
+        "teamScore": 17,
+        "oppScore": 31,
+        "result": "L"
       }
     ],
     "prevPpg": 29.3,
@@ -2005,24 +2101,24 @@
     "homePpg": 28.0,
     "homePa": 20.7,
     "homeGames": 7,
-    "awayPpg": 22.8,
-    "awayPa": 29.5,
-    "awayGames": 4,
+    "awayPpg": 21.6,
+    "awayPa": 29.8,
+    "awayGames": 5,
     "spPlus": 6.9,
-    "srs": 6.3
+    "srs": 5.5
   },
   "Indiana": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "9-2",
-    "ppg": 31.2,
+    "record": "10-2",
+    "ppg": 32.0,
     "pa": 13.8,
-    "passOff": 240.5,
-    "rushOff": 179.5,
-    "passDef": 201.5,
-    "rushDef": 87.9,
-    "to": 0.55,
+    "passOff": 244.1,
+    "rushOff": 175.7,
+    "passDef": 199.4,
+    "rushDef": 92.2,
+    "to": 0.67,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2113,19 +2209,27 @@
         "teamScore": 24,
         "oppScore": 27,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Purdue",
+        "teamScore": 41,
+        "oppScore": 14,
+        "result": "W"
       }
     ],
     "prevPpg": 41.9,
     "prevPa": 10.8,
     "prevTo": 1.38,
-    "homePpg": 34.1,
-    "homePa": 12.4,
-    "homeGames": 7,
+    "homePpg": 35.0,
+    "homePa": 12.6,
+    "homeGames": 8,
     "awayPpg": 26.0,
     "awayPa": 16.2,
     "awayGames": 4,
     "spPlus": 23.1,
-    "srs": 14.7
+    "srs": 15.8
   },
   "Iowa": {
     "league": "CFB",
@@ -2249,20 +2353,20 @@
     "awayPa": 16.6,
     "awayGames": 5,
     "spPlus": 17.4,
-    "srs": 16.2
+    "srs": 17.8
   },
   "Maryland": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "4-7",
+    "record": "4-8",
     "ppg": 26.7,
-    "pa": 30.7,
-    "passOff": 235.5,
-    "rushOff": 124.9,
-    "passDef": 216.4,
+    "pa": 30.4,
+    "passOff": 237.9,
+    "rushOff": 124.0,
+    "passDef": 218.2,
     "rushDef": 149.1,
-    "to": 0.09,
+    "to": 0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2353,32 +2457,40 @@
         "teamScore": 21,
         "oppScore": 35,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Penn State",
+        "teamScore": 26,
+        "oppScore": 27,
+        "result": "L"
       }
     ],
     "prevPpg": 23.5,
     "prevPa": 26.5,
     "prevTo": 0.58,
-    "homePpg": 27.0,
-    "homePa": 27.8,
-    "homeGames": 6,
+    "homePpg": 26.9,
+    "homePa": 27.7,
+    "homeGames": 7,
     "awayPpg": 26.4,
     "awayPa": 34.2,
     "awayGames": 5,
     "spPlus": -0.9,
-    "srs": -2.1
+    "srs": -1.8
   },
   "Michigan": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 18.3,
-    "pa": 17.5,
-    "passOff": 160.3,
-    "rushOff": 135.7,
-    "passDef": 174.8,
-    "rushDef": 103.5,
-    "to": -0.73,
+    "record": "6-6",
+    "ppg": 16.8,
+    "pa": 19.8,
+    "passOff": 154.1,
+    "rushOff": 129.8,
+    "passDef": 181.3,
+    "rushDef": 114.1,
+    "to": -0.75,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2469,6 +2581,14 @@
         "teamScore": 18,
         "oppScore": 16,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Ohio State",
+        "teamScore": 0,
+        "oppScore": 45,
+        "result": "L"
       }
     ],
     "prevPpg": 27.6,
@@ -2477,24 +2597,24 @@
     "homePpg": 19.0,
     "homePa": 15.1,
     "homeGames": 8,
-    "awayPpg": 16.3,
-    "awayPa": 24.0,
-    "awayGames": 3,
+    "awayPpg": 12.2,
+    "awayPa": 29.2,
+    "awayGames": 4,
     "spPlus": 7.0,
-    "srs": 3.7
+    "srs": 2.3
   },
   "Michigan State": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 17.7,
-    "pa": 25.3,
-    "passOff": 181.8,
-    "rushOff": 106.5,
-    "passDef": 206.5,
-    "rushDef": 137.8,
-    "to": -0.45,
+    "record": "4-8",
+    "ppg": 18.3,
+    "pa": 24.9,
+    "passOff": 187.4,
+    "rushOff": 109.8,
+    "passDef": 204.4,
+    "rushDef": 133.3,
+    "to": -0.58,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2585,6 +2705,14 @@
         "teamScore": 7,
         "oppScore": 45,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Rutgers",
+        "teamScore": 25,
+        "oppScore": 21,
+        "result": "W"
       }
     ],
     "prevPpg": 24.6,
@@ -2593,11 +2721,11 @@
     "homePpg": 22.4,
     "homePa": 26.6,
     "homeGames": 7,
-    "awayPpg": 9.5,
-    "awayPa": 23.0,
-    "awayGames": 4,
+    "awayPpg": 12.6,
+    "awayPa": 22.6,
+    "awayGames": 5,
     "spPlus": -2.9,
-    "srs": 0.7
+    "srs": 0.3
   },
   "Minnesota": {
     "league": "CFB",
@@ -2721,7 +2849,7 @@
     "awayPa": 31.6,
     "awayGames": 5,
     "spPlus": -1.5,
-    "srs": 0.7
+    "srs": -0.2
   },
   "Nebraska": {
     "league": "CFB",
@@ -2845,20 +2973,20 @@
     "awayPa": 17.0,
     "awayGames": 5,
     "spPlus": 16.8,
-    "srs": 12.7
+    "srs": 11.5
   },
   "Northwestern": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 28.6,
-    "pa": 20.2,
-    "passOff": 224.8,
-    "rushOff": 178.3,
-    "passDef": 215.5,
-    "rushDef": 151.5,
-    "to": 1.18,
+    "record": "7-5",
+    "ppg": 28.8,
+    "pa": 19.9,
+    "passOff": 217.2,
+    "rushOff": 179.5,
+    "passDef": 212.1,
+    "rushDef": 151.9,
+    "to": 1.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2949,32 +3077,40 @@
         "teamScore": 17,
         "oppScore": 20,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Illinois",
+        "teamScore": 31,
+        "oppScore": 17,
+        "result": "W"
       }
     ],
     "prevPpg": 22.5,
     "prevPa": 20.9,
     "prevTo": -0.08,
-    "homePpg": 34.3,
-    "homePa": 15.0,
-    "homeGames": 6,
+    "homePpg": 33.9,
+    "homePa": 15.3,
+    "homeGames": 7,
     "awayPpg": 21.8,
     "awayPa": 26.4,
     "awayGames": 5,
     "spPlus": 10.7,
-    "srs": 11.6
+    "srs": 12.3
   },
   "Ohio State": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 34.3,
-    "pa": 19.5,
-    "passOff": 303.8,
-    "rushOff": 143.0,
-    "passDef": 194.0,
-    "rushDef": 100.3,
-    "to": -0.27,
+    "record": "8-4",
+    "ppg": 35.2,
+    "pa": 17.9,
+    "passOff": 299.6,
+    "rushOff": 150.3,
+    "passDef": 185.0,
+    "rushDef": 97.2,
+    "to": -0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3065,32 +3201,40 @@
         "teamScore": 28,
         "oppScore": 31,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Michigan",
+        "teamScore": 45,
+        "oppScore": 0,
+        "result": "W"
       }
     ],
     "prevPpg": 34.9,
     "prevPa": 8.2,
     "prevTo": 0.21,
-    "homePpg": 43.0,
-    "homePa": 16.8,
-    "homeGames": 6,
+    "homePpg": 43.3,
+    "homePa": 14.4,
+    "homeGames": 7,
     "awayPpg": 23.8,
     "awayPa": 22.8,
     "awayGames": 5,
     "spPlus": 24.1,
-    "srs": 16.5
+    "srs": 18.0
   },
   "Oregon": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "8-3",
-    "ppg": 34.8,
-    "pa": 19.4,
-    "passOff": 285.8,
-    "rushOff": 139.0,
-    "passDef": 201.4,
-    "rushDef": 128.9,
-    "to": 0.36,
+    "record": "8-4",
+    "ppg": 34.2,
+    "pa": 20.5,
+    "passOff": 280.7,
+    "rushOff": 135.4,
+    "passDef": 209.2,
+    "rushDef": 124.5,
+    "to": 0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3181,32 +3325,40 @@
         "teamScore": 45,
         "oppScore": 7,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Washington",
+        "teamScore": 27,
+        "oppScore": 33,
+        "result": "L"
       }
     ],
     "prevPpg": 38.2,
     "prevPa": 14.8,
     "prevTo": 0.47,
-    "homePpg": 35.8,
-    "homePa": 15.2,
-    "homeGames": 6,
+    "homePpg": 34.6,
+    "homePa": 17.7,
+    "homeGames": 7,
     "awayPpg": 33.6,
     "awayPa": 24.4,
     "awayGames": 5,
     "spPlus": 18.3,
-    "srs": 17.9
+    "srs": 16.3
   },
   "Penn State": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 29.6,
-    "pa": 19.4,
-    "passOff": 232.5,
-    "rushOff": 158.3,
-    "passDef": 151.5,
-    "rushDef": 136.3,
-    "to": 0.55,
+    "record": "7-5",
+    "ppg": 29.4,
+    "pa": 19.9,
+    "passOff": 233.0,
+    "rushOff": 157.5,
+    "passDef": 160.9,
+    "rushDef": 134.4,
+    "to": 0.42,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3297,6 +3449,14 @@
         "teamScore": 24,
         "oppScore": 25,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Maryland",
+        "teamScore": 27,
+        "oppScore": 26,
+        "result": "W"
       }
     ],
     "prevPpg": 31.8,
@@ -3305,24 +3465,24 @@
     "homePpg": 34.3,
     "homePa": 17.7,
     "homeGames": 7,
-    "awayPpg": 21.5,
-    "awayPa": 22.2,
-    "awayGames": 4,
+    "awayPpg": 22.6,
+    "awayPa": 23.0,
+    "awayGames": 5,
     "spPlus": 12.2,
-    "srs": 6.6
+    "srs": 6.7
   },
   "Purdue": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 25.6,
-    "pa": 32.8,
-    "passOff": 249.1,
-    "rushOff": 111.5,
-    "passDef": 228.8,
-    "rushDef": 196.7,
-    "to": 0.0,
+    "record": "3-9",
+    "ppg": 24.7,
+    "pa": 33.5,
+    "passOff": 243.0,
+    "rushOff": 113.8,
+    "passDef": 233.4,
+    "rushDef": 191.5,
+    "to": -0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3413,6 +3573,14 @@
         "teamScore": 10,
         "oppScore": 42,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Indiana",
+        "teamScore": 14,
+        "oppScore": 41,
+        "result": "L"
       }
     ],
     "prevPpg": 18.8,
@@ -3421,24 +3589,24 @@
     "homePpg": 28.0,
     "homePa": 33.3,
     "homeGames": 7,
-    "awayPpg": 21.5,
-    "awayPa": 32.0,
-    "awayGames": 4,
+    "awayPpg": 20.0,
+    "awayPa": 33.8,
+    "awayGames": 5,
     "spPlus": -3.6,
-    "srs": -0.3
+    "srs": -0.9
   },
   "Rutgers": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 23.4,
-    "pa": 31.5,
-    "passOff": 199.9,
-    "rushOff": 134.4,
-    "passDef": 223.2,
-    "rushDef": 188.0,
-    "to": -0.55,
+    "record": "3-9",
+    "ppg": 23.2,
+    "pa": 31.0,
+    "passOff": 198.4,
+    "rushOff": 130.2,
+    "passDef": 225.3,
+    "rushDef": 184.6,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3529,32 +3697,40 @@
         "teamScore": 25,
         "oppScore": 24,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Michigan State",
+        "teamScore": 21,
+        "oppScore": 25,
+        "result": "L"
       }
     ],
     "prevPpg": 28.7,
     "prevPa": 31.8,
     "prevTo": 0.08,
-    "homePpg": 25.0,
-    "homePa": 32.0,
-    "homeGames": 6,
+    "homePpg": 24.4,
+    "homePa": 31.0,
+    "homeGames": 7,
     "awayPpg": 21.4,
     "awayPa": 31.0,
     "awayGames": 5,
     "spPlus": -11.2,
-    "srs": -7.4
+    "srs": -7.0
   },
   "UCLA": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "10-1",
-    "ppg": 30.9,
-    "pa": 14.5,
-    "passOff": 219.1,
-    "rushOff": 194.0,
-    "passDef": 172.4,
-    "rushDef": 88.5,
-    "to": 1.27,
+    "record": "10-2",
+    "ppg": 29.2,
+    "pa": 17.0,
+    "passOff": 217.2,
+    "rushOff": 181.8,
+    "passDef": 172.9,
+    "rushDef": 100.2,
+    "to": 0.83,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3645,32 +3821,40 @@
         "teamScore": 16,
         "oppScore": 18,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "USC",
+        "teamScore": 10,
+        "oppScore": 45,
+        "result": "L"
       }
     ],
     "prevPpg": 18.2,
     "prevPa": 33.4,
     "prevTo": -0.25,
-    "homePpg": 29.0,
-    "homePa": 13.2,
-    "homeGames": 6,
+    "homePpg": 26.3,
+    "homePa": 17.7,
+    "homeGames": 7,
     "awayPpg": 33.2,
     "awayPa": 16.0,
     "awayGames": 5,
     "spPlus": 21.1,
-    "srs": 15.1
+    "srs": 12.3
   },
   "USC": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "8-3",
-    "ppg": 30.9,
-    "pa": 24.2,
-    "passOff": 290.8,
-    "rushOff": 131.5,
-    "passDef": 231.5,
-    "rushDef": 124.5,
-    "to": -0.09,
+    "record": "9-3",
+    "ppg": 32.1,
+    "pa": 23.0,
+    "passOff": 281.5,
+    "rushOff": 139.8,
+    "passDef": 228.6,
+    "rushDef": 118.1,
+    "to": 0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3761,6 +3945,14 @@
         "teamScore": 35,
         "oppScore": 21,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "UCLA",
+        "teamScore": 45,
+        "oppScore": 10,
+        "result": "W"
       }
     ],
     "prevPpg": 36.5,
@@ -3769,24 +3961,24 @@
     "homePpg": 35.3,
     "homePa": 22.4,
     "homeGames": 7,
-    "awayPpg": 23.2,
-    "awayPa": 27.2,
-    "awayGames": 4,
+    "awayPpg": 27.6,
+    "awayPa": 23.8,
+    "awayGames": 5,
     "spPlus": 14.0,
-    "srs": 9.8
+    "srs": 12.6
   },
   "Washington": {
     "league": "CFB",
     "conf": "Big Ten",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 25.9,
-    "pa": 21.4,
-    "passOff": 266.2,
-    "rushOff": 102.5,
-    "passDef": 219.3,
-    "rushDef": 134.2,
-    "to": 0.36,
+    "record": "8-4",
+    "ppg": 26.5,
+    "pa": 21.8,
+    "passOff": 268.7,
+    "rushOff": 100.2,
+    "passDef": 219.7,
+    "rushDef": 131.0,
+    "to": 0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3877,6 +4069,14 @@
         "teamScore": 27,
         "oppScore": 24,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Oregon",
+        "teamScore": 33,
+        "oppScore": 27,
+        "result": "W"
       }
     ],
     "prevPpg": 33.8,
@@ -3885,11 +4085,11 @@
     "homePpg": 26.9,
     "homePa": 22.9,
     "homeGames": 7,
-    "awayPpg": 24.2,
-    "awayPa": 18.8,
-    "awayGames": 4,
+    "awayPpg": 26.0,
+    "awayPa": 20.4,
+    "awayGames": 5,
     "spPlus": 9.7,
-    "srs": 5.6
+    "srs": 7.7
   },
   "Wisconsin": {
     "league": "CFB",
@@ -4013,20 +4213,20 @@
     "awayPa": 23.7,
     "awayGames": 6,
     "spPlus": 8.3,
-    "srs": 9.6
+    "srs": 10.4
   },
   "Arizona": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "8-3",
-    "ppg": 34.7,
-    "pa": 22.5,
-    "passOff": 324.4,
-    "rushOff": 122.0,
-    "passDef": 194.9,
-    "rushDef": 151.1,
-    "to": 0.09,
+    "record": "9-3",
+    "ppg": 35.3,
+    "pa": 22.3,
+    "passOff": 316.7,
+    "rushOff": 115.0,
+    "passDef": 209.4,
+    "rushDef": 147.9,
+    "to": 0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4117,32 +4317,40 @@
         "teamScore": 35,
         "oppScore": 28,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Arizona State",
+        "teamScore": 42,
+        "oppScore": 21,
+        "result": "W"
       }
     ],
     "prevPpg": 32.6,
     "prevPa": 18.9,
     "prevTo": 1.38,
-    "homePpg": 36.3,
-    "homePa": 17.0,
-    "homeGames": 6,
+    "homePpg": 37.1,
+    "homePa": 17.6,
+    "homeGames": 7,
     "awayPpg": 32.8,
     "awayPa": 29.0,
     "awayGames": 5,
     "spPlus": 15.0,
-    "srs": 14.4
+    "srs": 15.5
   },
   "Arizona State": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 28.1,
-    "pa": 26.3,
-    "passOff": 244.5,
-    "rushOff": 137.7,
-    "passDef": 229.7,
-    "rushDef": 118.5,
-    "to": -0.09,
+    "record": "6-6",
+    "ppg": 27.5,
+    "pa": 27.6,
+    "passOff": 254.9,
+    "rushOff": 135.7,
+    "passDef": 229.9,
+    "rushDef": 111.8,
+    "to": -0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4233,6 +4441,14 @@
         "teamScore": 27,
         "oppScore": 30,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Arizona",
+        "teamScore": 21,
+        "oppScore": 42,
+        "result": "L"
       }
     ],
     "prevPpg": 24.7,
@@ -4241,24 +4457,24 @@
     "homePpg": 32.3,
     "homePa": 21.8,
     "homeGames": 6,
-    "awayPpg": 23.0,
-    "awayPa": 31.6,
-    "awayGames": 5,
+    "awayPpg": 22.7,
+    "awayPa": 33.3,
+    "awayGames": 6,
     "spPlus": 3.1,
-    "srs": 4.2
+    "srs": 3.7
   },
   "Baylor": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "6-5",
+    "record": "6-6",
     "ppg": 27.6,
-    "pa": 18.3,
-    "passOff": 262.0,
-    "rushOff": 138.5,
-    "passDef": 219.7,
-    "rushDef": 130.1,
-    "to": 0.64,
+    "pa": 19.2,
+    "passOff": 262.3,
+    "rushOff": 143.7,
+    "passDef": 223.5,
+    "rushDef": 142.2,
+    "to": 0.58,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4349,6 +4565,14 @@
         "teamScore": 10,
         "oppScore": 20,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Houston",
+        "teamScore": 27,
+        "oppScore": 30,
+        "result": "L"
       }
     ],
     "prevPpg": 31.1,
@@ -4357,23 +4581,23 @@
     "homePpg": 26.8,
     "homePa": 17.2,
     "homeGames": 6,
-    "awayPpg": 28.6,
-    "awayPa": 19.6,
-    "awayGames": 5,
+    "awayPpg": 28.3,
+    "awayPa": 21.3,
+    "awayGames": 6,
     "spPlus": 10.7,
-    "srs": 11.4
+    "srs": 11.7
   },
   "BYU": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "9-2",
-    "ppg": 30.7,
-    "pa": 19.5,
-    "passOff": 213.5,
-    "rushOff": 174.5,
-    "passDef": 196.4,
-    "rushDef": 105.2,
+    "record": "10-2",
+    "ppg": 31.7,
+    "pa": 18.7,
+    "passOff": 223.3,
+    "rushOff": 174.8,
+    "passDef": 188.3,
+    "rushDef": 114.8,
     "to": 0.0,
     "ats": "",
     "wk1": true,
@@ -4465,32 +4689,40 @@
         "teamScore": 31,
         "oppScore": 29,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Cincinnati",
+        "teamScore": 42,
+        "oppScore": 10,
+        "result": "W"
       }
     ],
     "prevPpg": 31.9,
     "prevPa": 19.0,
     "prevTo": 0.57,
-    "homePpg": 33.0,
-    "homePa": 14.2,
-    "homeGames": 6,
+    "homePpg": 34.3,
+    "homePa": 13.6,
+    "homeGames": 7,
     "awayPpg": 28.0,
     "awayPa": 25.8,
     "awayGames": 5,
     "spPlus": 18.0,
-    "srs": 16.0
+    "srs": 17.5
   },
   "Cincinnati": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 31.4,
-    "pa": 30.4,
-    "passOff": 214.6,
-    "rushOff": 226.8,
-    "passDef": 278.4,
-    "rushDef": 175.5,
-    "to": 0.64,
+    "record": "6-6",
+    "ppg": 29.6,
+    "pa": 31.3,
+    "passOff": 205.1,
+    "rushOff": 226.3,
+    "passDef": 282.8,
+    "rushDef": 175.7,
+    "to": 0.58,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4581,6 +4813,14 @@
         "teamScore": 35,
         "oppScore": 28,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "BYU",
+        "teamScore": 10,
+        "oppScore": 42,
+        "result": "L"
       }
     ],
     "prevPpg": 31.8,
@@ -4589,24 +4829,24 @@
     "homePpg": 37.0,
     "homePa": 26.1,
     "homeGames": 7,
-    "awayPpg": 21.5,
-    "awayPa": 37.8,
-    "awayGames": 4,
+    "awayPpg": 19.2,
+    "awayPa": 38.6,
+    "awayGames": 5,
     "spPlus": 0.5,
-    "srs": 3.5
+    "srs": 2.8
   },
   "Colorado": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 22.5,
-    "pa": 29.3,
-    "passOff": 257.1,
-    "rushOff": 141.3,
-    "passDef": 242.5,
-    "rushDef": 148.6,
-    "to": -1.18,
+    "record": "5-7",
+    "ppg": 24.6,
+    "pa": 29.2,
+    "passOff": 248.2,
+    "rushOff": 155.0,
+    "passDef": 239.2,
+    "rushDef": 145.4,
+    "to": -0.92,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4697,32 +4937,40 @@
         "teamScore": 28,
         "oppScore": 35,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "UCF",
+        "teamScore": 47,
+        "oppScore": 28,
+        "result": "W"
       }
     ],
     "prevPpg": 20.9,
     "prevPa": 30.5,
     "prevTo": -0.08,
-    "homePpg": 30.4,
-    "homePa": 26.6,
-    "homeGames": 5,
+    "homePpg": 33.2,
+    "homePa": 26.8,
+    "homeGames": 6,
     "awayPpg": 16.0,
     "awayPa": 31.5,
     "awayGames": 6,
     "spPlus": -3.9,
-    "srs": 0.7
+    "srs": 2.7
   },
   "Houston": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "8-3",
-    "ppg": 35.0,
-    "pa": 24.1,
-    "passOff": 263.8,
-    "rushOff": 208.8,
-    "passDef": 238.5,
-    "rushDef": 140.4,
-    "to": 0.55,
+    "record": "9-3",
+    "ppg": 34.6,
+    "pa": 24.3,
+    "passOff": 263.9,
+    "rushOff": 214.3,
+    "passDef": 240.8,
+    "rushDef": 145.3,
+    "to": 0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4813,32 +5061,40 @@
         "teamScore": 34,
         "oppScore": 31,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Baylor",
+        "teamScore": 30,
+        "oppScore": 27,
+        "result": "W"
       }
     ],
     "prevPpg": 28.3,
     "prevPa": 21.8,
     "prevTo": 0.31,
-    "homePpg": 40.6,
-    "homePa": 19.8,
-    "homeGames": 5,
+    "homePpg": 38.8,
+    "homePa": 21.0,
+    "homeGames": 6,
     "awayPpg": 30.3,
     "awayPa": 27.7,
     "awayGames": 6,
     "spPlus": 12.7,
-    "srs": 13.2
+    "srs": 13.5
   },
   "Iowa State": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "5-6",
-    "ppg": 29.2,
-    "pa": 29.2,
-    "passOff": 198.0,
-    "rushOff": 191.2,
-    "passDef": 223.8,
-    "rushDef": 176.9,
-    "to": -0.09,
+    "record": "6-6",
+    "ppg": 29.9,
+    "pa": 28.4,
+    "passOff": 200.6,
+    "rushOff": 202.2,
+    "passDef": 222.3,
+    "rushDef": 176.3,
+    "to": 0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4929,32 +5185,40 @@
         "teamScore": 17,
         "oppScore": 48,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Kansas State",
+        "teamScore": 38,
+        "oppScore": 20,
+        "result": "W"
       }
     ],
     "prevPpg": 27.4,
     "prevPa": 20.2,
     "prevTo": 0.33,
-    "homePpg": 41.2,
-    "homePa": 25.3,
-    "homeGames": 6,
+    "homePpg": 40.7,
+    "homePa": 24.6,
+    "homeGames": 7,
     "awayPpg": 14.8,
     "awayPa": 33.8,
     "awayGames": 5,
     "spPlus": 0.1,
-    "srs": 4.7
+    "srs": 5.8
   },
   "Kansas": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 30.1,
-    "pa": 24.4,
-    "passOff": 229.0,
-    "rushOff": 205.6,
-    "passDef": 188.5,
-    "rushDef": 151.2,
-    "to": -0.45,
+    "record": "4-8",
+    "ppg": 31.5,
+    "pa": 26.4,
+    "passOff": 226.2,
+    "rushOff": 218.5,
+    "passDef": 205.6,
+    "rushDef": 152.2,
+    "to": -0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -5045,6 +5309,14 @@
         "teamScore": 29,
         "oppScore": 31,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Oklahoma State",
+        "teamScore": 47,
+        "oppScore": 49,
+        "result": "L"
       }
     ],
     "prevPpg": 28.1,
@@ -5053,24 +5325,24 @@
     "homePpg": 32.9,
     "homePa": 22.3,
     "homeGames": 7,
-    "awayPpg": 25.2,
-    "awayPa": 28.0,
-    "awayGames": 4,
+    "awayPpg": 29.6,
+    "awayPa": 32.2,
+    "awayGames": 5,
     "spPlus": 4.8,
-    "srs": 6.4
+    "srs": 6.9
   },
   "Kansas State": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 29.1,
-    "pa": 26.9,
-    "passOff": 211.2,
-    "rushOff": 188.0,
-    "passDef": 191.4,
-    "rushDef": 157.9,
-    "to": -0.36,
+    "record": "4-8",
+    "ppg": 28.3,
+    "pa": 27.8,
+    "passOff": 210.8,
+    "rushOff": 186.5,
+    "passDef": 194.5,
+    "rushDef": 171.7,
+    "to": -0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -5161,6 +5433,14 @@
         "teamScore": 28,
         "oppScore": 35,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Iowa State",
+        "teamScore": 20,
+        "oppScore": 38,
+        "result": "L"
       }
     ],
     "prevPpg": 29.4,
@@ -5169,24 +5449,24 @@
     "homePpg": 34.7,
     "homePa": 27.1,
     "homeGames": 7,
-    "awayPpg": 19.2,
-    "awayPa": 26.5,
-    "awayGames": 4,
+    "awayPpg": 19.4,
+    "awayPa": 28.8,
+    "awayGames": 5,
     "spPlus": 4.5,
-    "srs": 2.1
+    "srs": 1.3
   },
   "Oklahoma State": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 41.1,
-    "pa": 29.5,
-    "passOff": 331.2,
-    "rushOff": 184.7,
-    "passDef": 235.8,
-    "rushDef": 150.5,
-    "to": -0.18,
+    "record": "8-4",
+    "ppg": 41.8,
+    "pa": 30.9,
+    "passOff": 336.3,
+    "rushOff": 183.0,
+    "passDef": 232.5,
+    "rushDef": 168.0,
+    "to": -0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -5277,19 +5557,27 @@
         "teamScore": 30,
         "oppScore": 27,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Kansas",
+        "teamScore": 49,
+        "oppScore": 47,
+        "result": "W"
       }
     ],
     "prevPpg": 14.2,
     "prevPa": 33.3,
     "prevTo": -0.33,
-    "homePpg": 44.8,
-    "homePa": 27.0,
-    "homeGames": 5,
+    "homePpg": 45.5,
+    "homePa": 30.3,
+    "homeGames": 6,
     "awayPpg": 38.0,
     "awayPa": 31.5,
     "awayGames": 6,
     "spPlus": 12.7,
-    "srs": 13.8
+    "srs": 13.1
   },
   "TCU": {
     "league": "CFB",
@@ -5413,7 +5701,7 @@
     "awayPa": 26.0,
     "awayGames": 4,
     "spPlus": 7.9,
-    "srs": 7.8
+    "srs": 7.3
   },
   "Texas Tech": {
     "league": "CFB",
@@ -5537,20 +5825,20 @@
     "awayPa": 21.0,
     "awayGames": 5,
     "spPlus": 19.4,
-    "srs": 15.9
+    "srs": 17.1
   },
   "UCF": {
     "league": "CFB",
     "conf": "Big 12",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 30.2,
-    "pa": 25.2,
-    "passOff": 220.6,
-    "rushOff": 143.2,
-    "passDef": 230.9,
-    "rushDef": 141.6,
-    "to": 0.55,
+    "record": "6-6",
+    "ppg": 30.0,
+    "pa": 27.0,
+    "passOff": 219.2,
+    "rushOff": 140.4,
+    "passDef": 224.2,
+    "rushDef": 155.3,
+    "to": 0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -5641,6 +5929,14 @@
         "teamScore": 48,
         "oppScore": 17,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Colorado",
+        "teamScore": 28,
+        "oppScore": 47,
+        "result": "L"
       }
     ],
     "prevPpg": 24.3,
@@ -5649,11 +5945,11 @@
     "homePpg": 35.3,
     "homePa": 23.4,
     "homeGames": 7,
-    "awayPpg": 21.2,
-    "awayPa": 28.2,
-    "awayGames": 4,
+    "awayPpg": 22.6,
+    "awayPa": 32.0,
+    "awayGames": 5,
     "spPlus": 0.5,
-    "srs": 6.4
+    "srs": 4.5
   },
   "Utah": {
     "league": "CFB",
@@ -5777,7 +6073,7 @@
     "awayPa": 24.4,
     "awayGames": 5,
     "spPlus": 21.7,
-    "srs": 22.8
+    "srs": 23.5
   },
   "West Virginia": {
     "league": "CFB",
@@ -5901,20 +6197,20 @@
     "awayPa": 39.4,
     "awayGames": 5,
     "spPlus": -2.3,
-    "srs": 2.6
+    "srs": 2.8
   },
   "Boston College": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "5-6",
-    "ppg": 21.0,
-    "pa": 27.2,
-    "passOff": 168.4,
-    "rushOff": 167.8,
-    "passDef": 210.5,
-    "rushDef": 164.5,
-    "to": 0.09,
+    "record": "5-7",
+    "ppg": 20.2,
+    "pa": 28.7,
+    "passOff": 159.3,
+    "rushOff": 160.0,
+    "passDef": 228.9,
+    "rushDef": 159.2,
+    "to": 0.0,
     "ats": "",
     "wk1": true,
     "games": [
@@ -6005,6 +6301,14 @@
         "teamScore": 27,
         "oppScore": 15,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Miami",
+        "teamScore": 11,
+        "oppScore": 45,
+        "result": "L"
       }
     ],
     "prevPpg": 25.4,
@@ -6013,24 +6317,24 @@
     "homePpg": 23.7,
     "homePa": 20.8,
     "homeGames": 6,
-    "awayPpg": 17.8,
-    "awayPa": 34.8,
-    "awayGames": 5,
+    "awayPpg": 16.7,
+    "awayPa": 36.5,
+    "awayGames": 6,
     "spPlus": -8.2,
-    "srs": -6.0
+    "srs": -7.1
   },
   "California": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 21.1,
-    "pa": 33.1,
-    "passOff": 258.3,
-    "rushOff": 88.2,
-    "passDef": 210.5,
+    "record": "4-8",
+    "ppg": 22.8,
+    "pa": 31.8,
+    "passOff": 269.5,
+    "rushOff": 82.0,
+    "passDef": 208.0,
     "rushDef": 187.0,
-    "to": -0.27,
+    "to": -0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -6121,32 +6425,40 @@
         "teamScore": 28,
         "oppScore": 44,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Pittsburgh",
+        "teamScore": 41,
+        "oppScore": 17,
+        "result": "W"
       }
     ],
     "prevPpg": 24.8,
     "prevPa": 26.5,
     "prevTo": -0.15,
-    "homePpg": 23.8,
-    "homePa": 30.2,
-    "homeGames": 6,
+    "homePpg": 26.3,
+    "homePa": 28.3,
+    "homeGames": 7,
     "awayPpg": 17.8,
     "awayPa": 36.6,
     "awayGames": 5,
     "spPlus": -12.9,
-    "srs": -12.0
+    "srs": -9.4
   },
   "Clemson": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "7-4",
+    "record": "8-4",
     "ppg": 20.9,
-    "pa": 19.6,
-    "passOff": 179.3,
-    "rushOff": 152.9,
-    "passDef": 200.0,
-    "rushDef": 133.5,
-    "to": 0.0,
+    "pa": 19.4,
+    "passOff": 180.8,
+    "rushOff": 155.8,
+    "passDef": 193.7,
+    "rushDef": 136.3,
+    "to": -0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -6237,32 +6549,40 @@
         "teamScore": 20,
         "oppScore": 10,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "South Carolina",
+        "teamScore": 21,
+        "oppScore": 17,
+        "result": "W"
       }
     ],
     "prevPpg": 28.7,
     "prevPa": 20.4,
     "prevTo": 0.15,
-    "homePpg": 20.3,
-    "homePa": 18.0,
-    "homeGames": 6,
+    "homePpg": 20.4,
+    "homePa": 17.9,
+    "homeGames": 7,
     "awayPpg": 21.6,
     "awayPa": 21.6,
     "awayGames": 5,
     "spPlus": 1.5,
-    "srs": 2.8
+    "srs": 3.3
   },
   "Duke": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 30.2,
-    "pa": 15.7,
-    "passOff": 224.6,
-    "rushOff": 176.6,
-    "passDef": 202.3,
-    "rushDef": 111.8,
-    "to": 0.36,
+    "record": "7-5",
+    "ppg": 28.2,
+    "pa": 17.0,
+    "passOff": 219.2,
+    "rushOff": 167.8,
+    "passDef": 203.4,
+    "rushDef": 114.8,
+    "to": 0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -6353,6 +6673,14 @@
         "teamScore": 10,
         "oppScore": 20,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Wake Forest",
+        "teamScore": 7,
+        "oppScore": 31,
+        "result": "L"
       }
     ],
     "prevPpg": 34.0,
@@ -6361,11 +6689,11 @@
     "homePpg": 31.8,
     "homePa": 10.5,
     "homeGames": 6,
-    "awayPpg": 28.2,
-    "awayPa": 22.0,
-    "awayGames": 5,
+    "awayPpg": 24.7,
+    "awayPa": 23.5,
+    "awayGames": 6,
     "spPlus": 11.6,
-    "srs": 9.0
+    "srs": 7.9
   },
   "Florida State": {
     "league": "CFB",
@@ -6489,20 +6817,20 @@
     "awayPa": 34.2,
     "awayGames": 5,
     "spPlus": 6.3,
-    "srs": 2.4
+    "srs": 1.0
   },
   "Georgia Tech": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 24.0,
-    "pa": 31.5,
-    "passOff": 219.0,
-    "rushOff": 147.8,
-    "passDef": 205.1,
-    "rushDef": 213.5,
-    "to": -0.73,
+    "record": "3-9",
+    "ppg": 22.0,
+    "pa": 34.1,
+    "passOff": 202.7,
+    "rushOff": 147.1,
+    "passDef": 215.2,
+    "rushDef": 218.5,
+    "to": -0.75,
     "ats": "",
     "wk1": true,
     "games": [
@@ -6593,6 +6921,14 @@
         "teamScore": 29,
         "oppScore": 50,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Georgia",
+        "teamScore": 0,
+        "oppScore": 63,
+        "result": "L"
       }
     ],
     "prevPpg": 33.1,
@@ -6601,9 +6937,9 @@
     "homePpg": 26.0,
     "homePa": 34.0,
     "homeGames": 7,
-    "awayPpg": 20.5,
-    "awayPa": 27.0,
-    "awayGames": 4,
+    "awayPpg": 16.4,
+    "awayPa": 34.2,
+    "awayGames": 5,
     "spPlus": -5.8,
     "srs": -4.9
   },
@@ -6611,14 +6947,14 @@
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "8-3",
-    "ppg": 38.6,
+    "record": "8-4",
+    "ppg": 37.2,
     "pa": 23.4,
-    "passOff": 254.9,
-    "rushOff": 207.9,
-    "passDef": 243.1,
-    "rushDef": 128.1,
-    "to": 0.91,
+    "passOff": 246.2,
+    "rushOff": 207.5,
+    "passDef": 233.2,
+    "rushDef": 130.2,
+    "to": 0.92,
     "ats": "",
     "wk1": true,
     "games": [
@@ -6709,6 +7045,14 @@
         "teamScore": 42,
         "oppScore": 10,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Kentucky",
+        "teamScore": 21,
+        "oppScore": 24,
+        "result": "L"
       }
     ],
     "prevPpg": 30.2,
@@ -6717,24 +7061,24 @@
     "homePpg": 44.2,
     "homePa": 21.3,
     "homeGames": 6,
-    "awayPpg": 32.0,
-    "awayPa": 25.8,
-    "awayGames": 5,
+    "awayPpg": 30.2,
+    "awayPa": 25.5,
+    "awayGames": 6,
     "spPlus": 17.1,
-    "srs": 15.5
+    "srs": 14.7
   },
   "NC State": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "5-6",
-    "ppg": 29.0,
-    "pa": 26.5,
-    "passOff": 243.9,
-    "rushOff": 152.5,
-    "passDef": 234.7,
-    "rushDef": 136.5,
-    "to": -0.09,
+    "record": "5-7",
+    "ppg": 27.1,
+    "pa": 27.2,
+    "passOff": 239.2,
+    "rushOff": 145.9,
+    "passDef": 246.2,
+    "rushDef": 133.8,
+    "to": -0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -6825,6 +7169,14 @@
         "teamScore": 28,
         "oppScore": 10,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "North Carolina",
+        "teamScore": 6,
+        "oppScore": 35,
+        "result": "L"
       }
     ],
     "prevPpg": 30.2,
@@ -6833,24 +7185,24 @@
     "homePpg": 32.0,
     "homePa": 26.0,
     "homeGames": 7,
-    "awayPpg": 23.8,
-    "awayPa": 27.5,
-    "awayGames": 4,
+    "awayPpg": 20.2,
+    "awayPa": 29.0,
+    "awayGames": 5,
     "spPlus": -1.7,
-    "srs": -0.1
+    "srs": -1.6
   },
   "North Carolina": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "5-6",
-    "ppg": 25.6,
-    "pa": 23.8,
-    "passOff": 243.7,
-    "rushOff": 124.5,
-    "passDef": 226.9,
-    "rushDef": 151.2,
-    "to": -0.45,
+    "record": "6-6",
+    "ppg": 26.4,
+    "pa": 22.3,
+    "passOff": 254.5,
+    "rushOff": 122.8,
+    "passDef": 223.7,
+    "rushDef": 144.8,
+    "to": -0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -6941,32 +7293,40 @@
         "teamScore": 24,
         "oppScore": 41,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "NC State",
+        "teamScore": 35,
+        "oppScore": 6,
+        "result": "W"
       }
     ],
     "prevPpg": 19.2,
     "prevPa": 24.5,
     "prevTo": -0.25,
-    "homePpg": 28.0,
-    "homePa": 25.0,
-    "homeGames": 5,
+    "homePpg": 29.2,
+    "homePa": 21.8,
+    "homeGames": 6,
     "awayPpg": 23.7,
     "awayPa": 22.8,
     "awayGames": 6,
     "spPlus": 4.8,
-    "srs": 6.8
+    "srs": 8.0
   },
   "Pittsburgh": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 27.9,
-    "pa": 21.5,
-    "passOff": 251.4,
-    "rushOff": 155.1,
-    "passDef": 248.8,
-    "rushDef": 73.4,
-    "to": 0.0,
+    "record": "6-6",
+    "ppg": 27.0,
+    "pa": 23.1,
+    "passOff": 245.4,
+    "rushOff": 157.8,
+    "passDef": 260.8,
+    "rushDef": 68.4,
+    "to": -0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -7057,6 +7417,14 @@
         "teamScore": 10,
         "oppScore": 42,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "California",
+        "teamScore": 17,
+        "oppScore": 41,
+        "result": "L"
       }
     ],
     "prevPpg": 35.1,
@@ -7065,24 +7433,24 @@
     "homePpg": 31.1,
     "homePa": 11.7,
     "homeGames": 7,
-    "awayPpg": 22.2,
-    "awayPa": 38.5,
-    "awayGames": 4,
+    "awayPpg": 21.2,
+    "awayPa": 39.0,
+    "awayGames": 5,
     "spPlus": 8.8,
-    "srs": 2.7
+    "srs": -0.6
   },
   "SMU": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 31.2,
-    "pa": 25.4,
-    "passOff": 303.5,
-    "rushOff": 142.8,
-    "passDef": 209.6,
-    "rushDef": 142.8,
-    "to": -0.55,
+    "record": "7-5",
+    "ppg": 31.4,
+    "pa": 26.2,
+    "passOff": 305.2,
+    "rushOff": 142.1,
+    "passDef": 224.6,
+    "rushDef": 140.7,
+    "to": -0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -7173,6 +7541,14 @@
         "teamScore": 3,
         "oppScore": 24,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Stanford",
+        "teamScore": 34,
+        "oppScore": 35,
+        "result": "L"
       }
     ],
     "prevPpg": 32.9,
@@ -7181,24 +7557,24 @@
     "homePpg": 36.4,
     "homePa": 22.9,
     "homeGames": 7,
-    "awayPpg": 22.0,
-    "awayPa": 29.8,
-    "awayGames": 4,
+    "awayPpg": 24.4,
+    "awayPa": 30.8,
+    "awayGames": 5,
     "spPlus": 11.6,
-    "srs": 5.9
+    "srs": 5.3
   },
   "Stanford": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 24.3,
-    "pa": 35.1,
-    "passOff": 242.5,
-    "rushOff": 129.5,
-    "passDef": 251.3,
-    "rushDef": 191.6,
-    "to": 0.27,
+    "record": "7-5",
+    "ppg": 25.2,
+    "pa": 35.0,
+    "passOff": 254.7,
+    "rushOff": 128.4,
+    "passDef": 257.4,
+    "rushDef": 186.8,
+    "to": 0.0,
     "ats": "",
     "wk1": true,
     "games": [
@@ -7289,32 +7665,40 @@
         "teamScore": 44,
         "oppScore": 28,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "SMU",
+        "teamScore": 35,
+        "oppScore": 34,
+        "result": "W"
       }
     ],
     "prevPpg": 18.8,
     "prevPa": 29.2,
     "prevTo": -0.33,
-    "homePpg": 28.4,
-    "homePa": 26.8,
-    "homeGames": 5,
+    "homePpg": 29.5,
+    "homePa": 28.0,
+    "homeGames": 6,
     "awayPpg": 20.8,
     "awayPa": 42.0,
     "awayGames": 6,
     "spPlus": -9.3,
-    "srs": -4.2
+    "srs": -3.7
   },
   "Syracuse": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "5-6",
-    "ppg": 28.5,
-    "pa": 26.1,
-    "passOff": 285.1,
-    "rushOff": 152.2,
-    "passDef": 210.2,
-    "rushDef": 149.1,
-    "to": 0.18,
+    "record": "5-7",
+    "ppg": 27.5,
+    "pa": 28.2,
+    "passOff": 278.9,
+    "rushOff": 151.7,
+    "passDef": 217.1,
+    "rushDef": 155.6,
+    "to": -0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -7405,32 +7789,40 @@
         "teamScore": 15,
         "oppScore": 27,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Notre Dame",
+        "teamScore": 17,
+        "oppScore": 52,
+        "result": "L"
       }
     ],
     "prevPpg": 20.2,
     "prevPa": 34.9,
     "prevTo": -1.08,
-    "homePpg": 30.6,
-    "homePa": 20.6,
-    "homeGames": 5,
+    "homePpg": 28.3,
+    "homePa": 25.8,
+    "homeGames": 6,
     "awayPpg": 26.7,
     "awayPa": 30.7,
     "awayGames": 6,
     "spPlus": -2.5,
-    "srs": -0.1
+    "srs": -0.6
   },
   "Virginia": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 28.2,
-    "pa": 21.7,
-    "passOff": 221.3,
-    "rushOff": 152.5,
-    "passDef": 201.4,
-    "rushDef": 156.2,
-    "to": 0.73,
+    "record": "7-5",
+    "ppg": 28.9,
+    "pa": 21.0,
+    "passOff": 212.1,
+    "rushOff": 159.2,
+    "passDef": 206.2,
+    "rushDef": 146.5,
+    "to": 0.92,
     "ats": "",
     "wk1": true,
     "games": [
@@ -7521,6 +7913,14 @@
         "teamScore": 41,
         "oppScore": 24,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Virginia Tech",
+        "teamScore": 37,
+        "oppScore": 13,
+        "result": "W"
       }
     ],
     "prevPpg": 32.2,
@@ -7529,24 +7929,24 @@
     "homePpg": 35.4,
     "homePa": 15.9,
     "homeGames": 8,
-    "awayPpg": 9.0,
-    "awayPa": 37.3,
-    "awayGames": 3,
+    "awayPpg": 16.0,
+    "awayPa": 31.2,
+    "awayGames": 4,
     "spPlus": 4.1,
-    "srs": 4.8
+    "srs": 6.2
   },
   "Virginia Tech": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 31.8,
-    "pa": 25.7,
-    "passOff": 273.1,
-    "rushOff": 128.4,
-    "passDef": 230.7,
-    "rushDef": 123.1,
-    "to": -0.55,
+    "record": "6-6",
+    "ppg": 30.2,
+    "pa": 26.7,
+    "passOff": 272.0,
+    "rushOff": 121.0,
+    "passDef": 220.8,
+    "rushDef": 132.3,
+    "to": -0.75,
     "ats": "",
     "wk1": true,
     "games": [
@@ -7637,32 +8037,40 @@
         "teamScore": 20,
         "oppScore": 28,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Virginia",
+        "teamScore": 13,
+        "oppScore": 37,
+        "result": "L"
       }
     ],
     "prevPpg": 21.4,
     "prevPa": 30.2,
     "prevTo": -0.75,
-    "homePpg": 41.2,
-    "homePa": 24.6,
-    "homeGames": 5,
+    "homePpg": 36.5,
+    "homePa": 26.7,
+    "homeGames": 6,
     "awayPpg": 24.0,
     "awayPa": 26.7,
     "awayGames": 6,
     "spPlus": 3.9,
-    "srs": -0.9
+    "srs": -2.8
   },
   "Wake Forest": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "10-1",
-    "ppg": 44.5,
-    "pa": 16.3,
-    "passOff": 309.5,
-    "rushOff": 193.3,
-    "passDef": 212.2,
-    "rushDef": 101.8,
-    "to": 0.73,
+    "record": "11-1",
+    "ppg": 43.3,
+    "pa": 15.5,
+    "passOff": 301.8,
+    "rushOff": 189.5,
+    "passDef": 207.8,
+    "rushDef": 99.2,
+    "to": 0.75,
     "ats": "",
     "wk1": true,
     "games": [
@@ -7753,32 +8161,40 @@
         "teamScore": 50,
         "oppScore": 29,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Duke",
+        "teamScore": 31,
+        "oppScore": 7,
+        "result": "W"
       }
     ],
     "prevPpg": 26.8,
     "prevPa": 21.5,
     "prevTo": -0.46,
-    "homePpg": 48.6,
-    "homePa": 11.8,
-    "homeGames": 5,
+    "homePpg": 45.7,
+    "homePa": 11.0,
+    "homeGames": 6,
     "awayPpg": 41.0,
     "awayPa": 20.0,
     "awayGames": 6,
     "spPlus": 22.6,
-    "srs": 17.2
+    "srs": 18.3
   },
   "Notre Dame": {
     "league": "CFB",
     "conf": "FBS Independents",
     "division": "fbs",
-    "record": "10-1",
-    "ppg": 38.1,
-    "pa": 12.8,
-    "passOff": 264.5,
-    "rushOff": 182.6,
-    "passDef": 159.0,
-    "rushDef": 89.1,
-    "to": 1.36,
+    "record": "11-1",
+    "ppg": 39.2,
+    "pa": 13.2,
+    "passOff": 266.8,
+    "rushOff": 186.3,
+    "passDef": 163.3,
+    "rushDef": 93.8,
+    "to": 1.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -7869,6 +8285,14 @@
         "teamScore": 24,
         "oppScore": 3,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Syracuse",
+        "teamScore": 52,
+        "oppScore": 17,
+        "result": "W"
       }
     ],
     "prevPpg": 42.0,
@@ -7877,24 +8301,24 @@
     "homePpg": 39.1,
     "homePa": 9.1,
     "homeGames": 7,
-    "awayPpg": 36.2,
-    "awayPa": 19.2,
-    "awayGames": 4,
+    "awayPpg": 39.4,
+    "awayPa": 18.8,
+    "awayGames": 5,
     "spPlus": 25.6,
-    "srs": 22.0
+    "srs": 22.4
   },
   "Miami": {
     "league": "CFB",
     "conf": "ACC",
     "division": "fbs",
-    "record": "10-1",
-    "ppg": 42.6,
-    "pa": 19.8,
-    "passOff": 323.5,
-    "rushOff": 184.2,
-    "passDef": 246.6,
-    "rushDef": 68.1,
-    "to": 0.27,
+    "record": "11-1",
+    "ppg": 42.8,
+    "pa": 19.1,
+    "passOff": 332.4,
+    "rushOff": 177.3,
+    "passDef": 231.1,
+    "rushDef": 68.6,
+    "to": 0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -7985,19 +8409,27 @@
         "teamScore": 28,
         "oppScore": 20,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Boston College",
+        "teamScore": 45,
+        "oppScore": 11,
+        "result": "W"
       }
     ],
     "prevPpg": 34.1,
     "prevPa": 13.8,
     "prevTo": 0.62,
-    "homePpg": 48.0,
-    "homePa": 18.8,
-    "homeGames": 6,
+    "homePpg": 47.6,
+    "homePa": 17.7,
+    "homeGames": 7,
     "awayPpg": 36.2,
     "awayPa": 21.0,
     "awayGames": 5,
     "spPlus": 24.4,
-    "srs": 18.2
+    "srs": 18.1
   },
   "Air Force": {
     "league": "CFB",
@@ -8121,7 +8553,7 @@
     "awayPa": 26.2,
     "awayGames": 5,
     "spPlus": 2.9,
-    "srs": -0.8
+    "srs": -2.0
   },
   "Akron": {
     "league": "CFB",
@@ -8245,7 +8677,7 @@
     "awayPa": 37.0,
     "awayGames": 6,
     "spPlus": -26.3,
-    "srs": -22.6
+    "srs": -22.1
   },
   "App State": {
     "league": "CFB",
@@ -8369,20 +8801,20 @@
     "awayPa": 25.3,
     "awayGames": 6,
     "spPlus": -4.2,
-    "srs": -10.8
+    "srs": -11.1
   },
   "Arkansas State": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 24.6,
-    "pa": 28.5,
-    "passOff": 232.6,
-    "rushOff": 122.3,
-    "passDef": 197.9,
-    "rushDef": 187.2,
-    "to": 0.0,
+    "record": "5-7",
+    "ppg": 24.3,
+    "pa": 26.7,
+    "passOff": 231.2,
+    "rushOff": 121.8,
+    "passDef": 192.5,
+    "rushDef": 179.8,
+    "to": 0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -8473,32 +8905,40 @@
         "teamScore": 3,
         "oppScore": 48,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Troy",
+        "teamScore": 21,
+        "oppScore": 7,
+        "result": "W"
       }
     ],
     "prevPpg": 24.4,
     "prevPa": 27.3,
     "prevTo": -0.46,
-    "homePpg": 34.6,
-    "homePa": 25.6,
-    "homeGames": 5,
+    "homePpg": 32.3,
+    "homePa": 22.5,
+    "homeGames": 6,
     "awayPpg": 16.3,
     "awayPa": 30.8,
     "awayGames": 6,
     "spPlus": -7.3,
-    "srs": -11.4
+    "srs": -11.2
   },
   "Army": {
     "league": "CFB",
     "conf": "American Athletic",
     "division": "fbs",
-    "record": "5-5",
-    "ppg": 29.6,
-    "pa": 23.8,
-    "passOff": 69.1,
-    "rushOff": 310.2,
-    "passDef": 217.4,
-    "rushDef": 166.0,
-    "to": 0.1,
+    "record": "6-5",
+    "ppg": 30.1,
+    "pa": 23.2,
+    "passOff": 63.6,
+    "rushOff": 311.5,
+    "passDef": 207.6,
+    "rushDef": 171.7,
+    "to": 0.27,
     "ats": "",
     "wk1": true,
     "games": [
@@ -8581,6 +9021,14 @@
         "teamScore": 6,
         "oppScore": 10,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Rice",
+        "teamScore": 35,
+        "oppScore": 17,
+        "result": "W"
       }
     ],
     "prevPpg": 22.4,
@@ -8589,24 +9037,24 @@
     "homePpg": 31.0,
     "homePa": 17.7,
     "homeGames": 6,
-    "awayPpg": 27.5,
-    "awayPa": 33.0,
-    "awayGames": 4,
+    "awayPpg": 29.0,
+    "awayPa": 29.8,
+    "awayGames": 5,
     "spPlus": -1.9,
-    "srs": -1.2
+    "srs": -1.0
   },
   "Ball State": {
     "league": "CFB",
     "conf": "Mid-American",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 21.9,
-    "pa": 34.2,
-    "passOff": 195.0,
-    "rushOff": 152.5,
-    "passDef": 222.5,
-    "rushDef": 191.5,
-    "to": -0.18,
+    "record": "3-9",
+    "ppg": 20.9,
+    "pa": 32.8,
+    "passOff": 187.7,
+    "rushOff": 147.5,
+    "passDef": 216.2,
+    "rushDef": 195.2,
+    "to": -0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -8697,32 +9145,40 @@
         "teamScore": 28,
         "oppScore": 35,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Central Michigan",
+        "teamScore": 10,
+        "oppScore": 17,
+        "result": "L"
       }
     ],
     "prevPpg": 15.8,
     "prevPa": 29.8,
     "prevTo": -0.25,
-    "homePpg": 26.5,
-    "homePa": 25.2,
-    "homeGames": 4,
+    "homePpg": 23.2,
+    "homePa": 23.6,
+    "homeGames": 5,
     "awayPpg": 19.3,
     "awayPa": 39.3,
     "awayGames": 7,
     "spPlus": -20.8,
-    "srs": -18.4
+    "srs": -18.2
   },
   "Boise State": {
     "league": "CFB",
     "conf": "Pac-12",
     "division": "fbs",
-    "record": "9-2",
-    "ppg": 37.9,
-    "pa": 26.4,
-    "passOff": 255.5,
-    "rushOff": 216.7,
-    "passDef": 274.1,
-    "rushDef": 117.5,
-    "to": 0.09,
+    "record": "10-2",
+    "ppg": 38.8,
+    "pa": 26.5,
+    "passOff": 262.6,
+    "rushOff": 217.1,
+    "passDef": 272.8,
+    "rushDef": 122.8,
+    "to": 0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -8813,6 +9269,14 @@
         "teamScore": 20,
         "oppScore": 22,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Colorado State",
+        "teamScore": 49,
+        "oppScore": 28,
+        "result": "W"
       }
     ],
     "prevPpg": 31.4,
@@ -8821,24 +9285,24 @@
     "homePpg": 37.5,
     "homePa": 28.3,
     "homeGames": 6,
-    "awayPpg": 38.4,
-    "awayPa": 24.0,
-    "awayGames": 5,
+    "awayPpg": 40.2,
+    "awayPa": 24.7,
+    "awayGames": 6,
     "spPlus": 13.4,
-    "srs": 11.0
+    "srs": 11.8
   },
   "Bowling Green": {
     "league": "CFB",
     "conf": "Mid-American",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 17.5,
-    "pa": 28.0,
+    "record": "3-9",
+    "ppg": 17.2,
+    "pa": 27.0,
     "passOff": 178.2,
     "rushOff": 104.8,
     "passDef": 183.3,
     "rushDef": 189.5,
-    "to": -0.18,
+    "to": -0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -8929,19 +9393,27 @@
         "teamScore": 0,
         "oppScore": 19,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Massachusetts",
+        "teamScore": 13,
+        "oppScore": 16,
+        "result": "L"
       }
     ],
     "prevPpg": 20.5,
     "prevPa": 24.2,
     "prevTo": 0.17,
-    "homePpg": 24.2,
-    "homePa": 20.8,
-    "homeGames": 5,
+    "homePpg": 22.3,
+    "homePa": 20.0,
+    "homeGames": 6,
     "awayPpg": 12.0,
     "awayPa": 34.0,
     "awayGames": 6,
     "spPlus": -17.0,
-    "srs": -15.5
+    "srs": -15.9
   },
   "Buffalo": {
     "league": "CFB",
@@ -9071,14 +9543,14 @@
     "league": "CFB",
     "conf": "Mid-American",
     "division": "fbs",
-    "record": "5-6",
-    "ppg": 20.6,
-    "pa": 23.7,
-    "passOff": 126.7,
-    "rushOff": 191.3,
-    "passDef": 163.5,
-    "rushDef": 172.4,
-    "to": 0.09,
+    "record": "6-6",
+    "ppg": 20.3,
+    "pa": 22.6,
+    "passOff": 128.5,
+    "rushOff": 195.1,
+    "passDef": 158.8,
+    "rushDef": 165.7,
+    "to": 0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -9169,6 +9641,14 @@
         "teamScore": 21,
         "oppScore": 40,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Ball State",
+        "teamScore": 17,
+        "oppScore": 10,
+        "result": "W"
       }
     ],
     "prevPpg": 23.8,
@@ -9177,24 +9657,24 @@
     "homePpg": 24.5,
     "homePa": 15.5,
     "homeGames": 6,
-    "awayPpg": 16.0,
-    "awayPa": 33.6,
-    "awayGames": 5,
+    "awayPpg": 16.2,
+    "awayPa": 29.7,
+    "awayGames": 6,
     "spPlus": -11.0,
-    "srs": -12.2
+    "srs": -11.7
   },
   "Charlotte": {
     "league": "CFB",
     "conf": "American Athletic",
     "division": "fbs",
-    "record": "1-10",
-    "ppg": 18.8,
-    "pa": 36.7,
-    "passOff": 187.3,
-    "rushOff": 114.9,
-    "passDef": 254.5,
-    "rushDef": 184.7,
-    "to": -0.36,
+    "record": "1-11",
+    "ppg": 19.4,
+    "pa": 36.0,
+    "passOff": 199.6,
+    "rushOff": 109.9,
+    "passDef": 240.8,
+    "rushDef": 192.0,
+    "to": -0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -9285,32 +9765,40 @@
         "teamScore": 14,
         "oppScore": 42,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Navy",
+        "teamScore": 26,
+        "oppScore": 28,
+        "result": "L"
       }
     ],
     "prevPpg": 14.3,
     "prevPa": 36.3,
     "prevTo": -0.67,
-    "homePpg": 20.6,
-    "homePa": 38.2,
-    "homeGames": 5,
+    "homePpg": 21.5,
+    "homePa": 36.5,
+    "homeGames": 6,
     "awayPpg": 17.3,
     "awayPa": 35.5,
     "awayGames": 6,
     "spPlus": -24.9,
-    "srs": -20.2
+    "srs": -19.7
   },
   "Coastal Carolina": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 24.9,
-    "pa": 25.5,
-    "passOff": 244.3,
-    "rushOff": 117.6,
-    "passDef": 216.9,
-    "rushDef": 169.8,
-    "to": -0.27,
+    "record": "4-8",
+    "ppg": 23.7,
+    "pa": 28.9,
+    "passOff": 234.2,
+    "rushOff": 113.8,
+    "passDef": 221.1,
+    "rushDef": 181.8,
+    "to": -0.42,
     "ats": "",
     "wk1": true,
     "games": [
@@ -9401,6 +9889,14 @@
         "teamScore": 24,
         "oppScore": 38,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "James Madison",
+        "teamScore": 10,
+        "oppScore": 66,
+        "result": "L"
       }
     ],
     "prevPpg": 22.8,
@@ -9409,24 +9905,24 @@
     "homePpg": 25.7,
     "homePa": 24.8,
     "homeGames": 6,
-    "awayPpg": 24.0,
-    "awayPa": 26.4,
-    "awayGames": 5,
+    "awayPpg": 21.7,
+    "awayPa": 33.0,
+    "awayGames": 6,
     "spPlus": -7.4,
-    "srs": -10.0
+    "srs": -11.1
   },
   "Colorado State": {
     "league": "CFB",
     "conf": "Pac-12",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 33.7,
-    "pa": 47.7,
-    "passOff": 281.8,
-    "rushOff": 158.4,
-    "passDef": 244.6,
-    "rushDef": 292.1,
-    "to": 0.36,
+    "record": "3-9",
+    "ppg": 33.2,
+    "pa": 47.8,
+    "passOff": 279.9,
+    "rushOff": 160.3,
+    "passDef": 252.6,
+    "rushDef": 286.2,
+    "to": 0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -9517,32 +10013,40 @@
         "teamScore": 42,
         "oppScore": 49,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Boise State",
+        "teamScore": 28,
+        "oppScore": 49,
+        "result": "L"
       }
     ],
     "prevPpg": 18.5,
     "prevPa": 30.8,
     "prevTo": -0.33,
-    "homePpg": 39.3,
-    "homePa": 41.2,
-    "homeGames": 6,
+    "homePpg": 37.7,
+    "homePa": 42.3,
+    "homeGames": 7,
     "awayPpg": 27.0,
     "awayPa": 55.6,
     "awayGames": 5,
     "spPlus": -13.0,
-    "srs": -10.4
+    "srs": -11.0
   },
   "Delaware": {
     "league": "CFB",
     "conf": "Conference USA",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 30.8,
+    "record": "6-6",
+    "ppg": 29.4,
     "pa": 28.0,
-    "passOff": 302.4,
-    "rushOff": 108.4,
-    "passDef": 277.5,
-    "rushDef": 134.2,
-    "to": 0.45,
+    "passOff": 300.7,
+    "rushOff": 108.1,
+    "passDef": 274.6,
+    "rushDef": 132.5,
+    "to": 0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -9633,32 +10137,40 @@
         "teamScore": 42,
         "oppScore": 30,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Jacksonville State",
+        "teamScore": 14,
+        "oppScore": 28,
+        "result": "L"
       }
     ],
     "prevPpg": 29.8,
     "prevPa": 32.5,
     "prevTo": 0.0,
-    "homePpg": 32.6,
-    "homePa": 21.0,
-    "homeGames": 5,
+    "homePpg": 29.5,
+    "homePa": 22.2,
+    "homeGames": 6,
     "awayPpg": 29.3,
     "awayPa": 33.8,
     "awayGames": 6,
     "spPlus": -7.2,
-    "srs": -6.9
+    "srs": -7.9
   },
   "East Carolina": {
     "league": "CFB",
     "conf": "American Athletic",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 21.7,
-    "pa": 21.1,
-    "passOff": 181.4,
-    "rushOff": 163.7,
-    "passDef": 181.5,
-    "rushDef": 135.3,
-    "to": -0.45,
+    "record": "7-5",
+    "ppg": 21.2,
+    "pa": 22.8,
+    "passOff": 189.8,
+    "rushOff": 158.3,
+    "passDef": 187.5,
+    "rushDef": 135.5,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -9749,19 +10261,27 @@
         "teamScore": 10,
         "oppScore": 6,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Florida Atlantic",
+        "teamScore": 16,
+        "oppScore": 42,
+        "result": "L"
       }
     ],
     "prevPpg": 33.5,
     "prevPa": 20.3,
     "prevTo": 0.77,
-    "homePpg": 26.2,
-    "homePa": 14.8,
-    "homeGames": 5,
+    "homePpg": 24.5,
+    "homePa": 19.3,
+    "homeGames": 6,
     "awayPpg": 18.0,
     "awayPa": 26.3,
     "awayGames": 6,
     "spPlus": -3.0,
-    "srs": -7.8
+    "srs": -10.0
   },
   "Eastern Michigan": {
     "league": "CFB",
@@ -9885,20 +10405,20 @@
     "awayPa": 30.7,
     "awayGames": 6,
     "spPlus": -17.4,
-    "srs": -16.6
+    "srs": -16.5
   },
   "Florida Atlantic": {
     "league": "CFB",
     "conf": "American Athletic",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 38.0,
-    "pa": 33.4,
-    "passOff": 326.5,
-    "rushOff": 128.5,
-    "passDef": 242.6,
-    "rushDef": 221.6,
-    "to": 0.64,
+    "record": "8-4",
+    "ppg": 38.3,
+    "pa": 31.9,
+    "passOff": 320.4,
+    "rushOff": 129.2,
+    "passDef": 245.9,
+    "rushDef": 211.4,
+    "to": 0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -9989,6 +10509,14 @@
         "teamScore": 35,
         "oppScore": 14,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "East Carolina",
+        "teamScore": 42,
+        "oppScore": 16,
+        "result": "W"
       }
     ],
     "prevPpg": 29.5,
@@ -9997,24 +10525,24 @@
     "homePpg": 44.3,
     "homePa": 23.7,
     "homeGames": 6,
-    "awayPpg": 30.4,
-    "awayPa": 45.0,
-    "awayGames": 5,
+    "awayPpg": 32.3,
+    "awayPa": 40.2,
+    "awayGames": 6,
     "spPlus": -2.9,
-    "srs": -2.6
+    "srs": -1.0
   },
   "Florida International": {
     "league": "CFB",
     "conf": "Conference USA",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 19.5,
-    "pa": 22.0,
-    "passOff": 244.8,
-    "rushOff": 129.0,
-    "passDef": 192.5,
-    "rushDef": 124.1,
-    "to": -0.36,
+    "record": "5-7",
+    "ppg": 20.2,
+    "pa": 21.5,
+    "passOff": 243.9,
+    "rushOff": 131.9,
+    "passDef": 191.8,
+    "rushDef": 122.0,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -10105,32 +10633,40 @@
         "teamScore": 24,
         "oppScore": 35,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Sam Houston",
+        "teamScore": 28,
+        "oppScore": 16,
+        "result": "W"
       }
     ],
     "prevPpg": 29.2,
     "prevPa": 27.8,
     "prevTo": 0.0,
-    "homePpg": 24.2,
-    "homePa": 14.4,
-    "homeGames": 5,
+    "homePpg": 24.8,
+    "homePa": 14.7,
+    "homeGames": 6,
     "awayPpg": 15.5,
     "awayPa": 28.3,
     "awayGames": 6,
     "spPlus": -9.9,
-    "srs": -11.8
+    "srs": -11.5
   },
   "Fresno State": {
     "league": "CFB",
     "conf": "Pac-12",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 29.5,
-    "pa": 24.0,
-    "passOff": 219.0,
-    "rushOff": 137.6,
-    "passDef": 250.3,
-    "rushDef": 161.5,
-    "to": 0.73,
+    "record": "6-6",
+    "ppg": 27.9,
+    "pa": 25.2,
+    "passOff": 221.2,
+    "rushOff": 133.9,
+    "passDef": 250.9,
+    "rushDef": 159.3,
+    "to": 0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -10221,32 +10757,40 @@
         "teamScore": 49,
         "oppScore": 42,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Oregon State",
+        "teamScore": 10,
+        "oppScore": 38,
+        "result": "L"
       }
     ],
     "prevPpg": 26.4,
     "prevPa": 20.1,
     "prevTo": 0.46,
-    "homePpg": 41.0,
-    "homePa": 25.8,
-    "homeGames": 5,
+    "homePpg": 35.8,
+    "homePa": 27.8,
+    "homeGames": 6,
     "awayPpg": 20.0,
     "awayPa": 22.5,
     "awayGames": 6,
     "spPlus": 4.1,
-    "srs": 1.5
+    "srs": -0.3
   },
   "Georgia Southern": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 28.9,
-    "pa": 18.3,
-    "passOff": 279.4,
-    "rushOff": 131.8,
-    "passDef": 180.2,
-    "rushDef": 116.3,
-    "to": 0.55,
+    "record": "8-4",
+    "ppg": 29.9,
+    "pa": 17.0,
+    "passOff": 275.1,
+    "rushOff": 137.3,
+    "passDef": 183.1,
+    "rushDef": 112.9,
+    "to": 0.75,
     "ats": "",
     "wk1": true,
     "games": [
@@ -10337,32 +10881,40 @@
         "teamScore": 45,
         "oppScore": 7,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Louisiana Tech",
+        "teamScore": 41,
+        "oppScore": 3,
+        "result": "W"
       }
     ],
     "prevPpg": 27.8,
     "prevPa": 34.2,
     "prevTo": 0.46,
-    "homePpg": 30.2,
-    "homePa": 17.0,
-    "homeGames": 5,
+    "homePpg": 32.0,
+    "homePa": 14.7,
+    "homeGames": 6,
     "awayPpg": 27.8,
     "awayPa": 19.3,
     "awayGames": 6,
     "spPlus": 3.1,
-    "srs": 0.7
+    "srs": 3.2
   },
   "Georgia State": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "5-6",
-    "ppg": 32.2,
-    "pa": 27.1,
-    "passOff": 213.4,
-    "rushOff": 201.5,
-    "passDef": 226.0,
-    "rushDef": 139.3,
-    "to": 0.09,
+    "record": "5-7",
+    "ppg": 32.7,
+    "pa": 28.2,
+    "passOff": 223.1,
+    "rushOff": 202.7,
+    "passDef": 216.4,
+    "rushDef": 146.0,
+    "to": -0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -10453,32 +11005,40 @@
         "teamScore": 27,
         "oppScore": 28,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Louisiana",
+        "teamScore": 38,
+        "oppScore": 40,
+        "result": "L"
       }
     ],
     "prevPpg": 19.8,
     "prevPa": 37.8,
     "prevTo": -0.92,
-    "homePpg": 34.6,
-    "homePa": 19.8,
-    "homeGames": 5,
+    "homePpg": 35.2,
+    "homePa": 23.2,
+    "homeGames": 6,
     "awayPpg": 30.2,
     "awayPa": 33.2,
     "awayGames": 6,
     "spPlus": -8.3,
-    "srs": -6.1
+    "srs": -6.0
   },
   "Hawai'i": {
     "league": "CFB",
     "conf": "Mountain West",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 18.5,
-    "pa": 22.5,
-    "passOff": 261.6,
-    "rushOff": 82.7,
-    "passDef": 172.5,
-    "rushDef": 167.7,
-    "to": -0.09,
+    "record": "4-8",
+    "ppg": 18.3,
+    "pa": 21.7,
+    "passOff": 263.8,
+    "rushOff": 83.6,
+    "passDef": 170.8,
+    "rushDef": 163.9,
+    "to": -0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -10569,32 +11129,40 @@
         "teamScore": 8,
         "oppScore": 16,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Sacramento State",
+        "teamScore": 16,
+        "oppScore": 13,
+        "result": "W"
       }
     ],
     "prevPpg": 28.5,
     "prevPa": 23.5,
     "prevTo": -0.15,
-    "homePpg": 14.8,
-    "homePa": 20.4,
-    "homeGames": 5,
+    "homePpg": 15.0,
+    "homePa": 19.2,
+    "homeGames": 6,
     "awayPpg": 21.7,
     "awayPa": 24.2,
     "awayGames": 6,
     "spPlus": -10.1,
-    "srs": -12.5
+    "srs": -13.5
   },
   "Jacksonville State": {
     "league": "CFB",
     "conf": "Conference USA",
     "division": "fbs",
-    "record": "8-3",
-    "ppg": 28.3,
-    "pa": 20.6,
-    "passOff": 227.6,
-    "rushOff": 161.0,
-    "passDef": 173.5,
-    "rushDef": 150.1,
-    "to": -0.55,
+    "record": "9-3",
+    "ppg": 28.2,
+    "pa": 20.1,
+    "passOff": 228.9,
+    "rushOff": 157.1,
+    "passDef": 182.5,
+    "rushDef": 146.3,
+    "to": -0.42,
     "ats": "",
     "wk1": true,
     "games": [
@@ -10685,6 +11253,14 @@
         "teamScore": 25,
         "oppScore": 20,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Delaware",
+        "teamScore": 28,
+        "oppScore": 14,
+        "result": "W"
       }
     ],
     "prevPpg": 29.0,
@@ -10693,24 +11269,24 @@
     "homePpg": 33.7,
     "homePa": 17.5,
     "homeGames": 6,
-    "awayPpg": 21.8,
-    "awayPa": 24.4,
-    "awayGames": 5,
+    "awayPpg": 22.8,
+    "awayPa": 22.7,
+    "awayGames": 6,
     "spPlus": 2.9,
-    "srs": -5.2
+    "srs": -3.8
   },
   "James Madison": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "8-3",
-    "ppg": 38.9,
-    "pa": 21.7,
-    "passOff": 254.5,
-    "rushOff": 189.8,
-    "passDef": 241.7,
-    "rushDef": 124.5,
-    "to": 0.09,
+    "record": "9-3",
+    "ppg": 41.2,
+    "pa": 20.8,
+    "passOff": 255.5,
+    "rushOff": 200.2,
+    "passDef": 231.9,
+    "rushDef": 120.0,
+    "to": 0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -10801,31 +11377,39 @@
         "teamScore": 22,
         "oppScore": 46,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Coastal Carolina",
+        "teamScore": 66,
+        "oppScore": 10,
+        "result": "W"
       }
     ],
     "prevPpg": 37.3,
     "prevPa": 15.8,
     "prevTo": 0.07,
-    "homePpg": 44.4,
-    "homePa": 15.8,
-    "homeGames": 5,
+    "homePpg": 48.0,
+    "homePa": 14.8,
+    "homeGames": 6,
     "awayPpg": 34.3,
     "awayPa": 26.7,
     "awayGames": 6,
     "spPlus": 10.6,
-    "srs": 2.7
+    "srs": 4.2
   },
   "Kennesaw State": {
     "league": "CFB",
     "conf": "Conference USA",
     "division": "fbs",
-    "record": "5-6",
-    "ppg": 26.1,
-    "pa": 24.9,
-    "passOff": 226.5,
-    "rushOff": 130.9,
-    "passDef": 227.1,
-    "rushDef": 142.7,
+    "record": "6-6",
+    "ppg": 26.8,
+    "pa": 25.4,
+    "passOff": 233.6,
+    "rushOff": 129.8,
+    "passDef": 230.8,
+    "rushDef": 147.5,
     "to": 0.0,
     "ats": "",
     "wk1": true,
@@ -10917,6 +11501,14 @@
         "teamScore": 35,
         "oppScore": 24,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Western Kentucky",
+        "teamScore": 35,
+        "oppScore": 31,
+        "result": "W"
       }
     ],
     "prevPpg": 28.3,
@@ -10925,11 +11517,11 @@
     "homePpg": 28.8,
     "homePa": 26.0,
     "homeGames": 6,
-    "awayPpg": 22.8,
-    "awayPa": 23.6,
-    "awayGames": 5,
+    "awayPpg": 24.8,
+    "awayPa": 24.8,
+    "awayGames": 6,
     "spPlus": -7.8,
-    "srs": -8.0
+    "srs": -7.9
   },
   "Kent State": {
     "league": "CFB",
@@ -11053,20 +11645,20 @@
     "awayPa": 37.7,
     "awayGames": 7,
     "spPlus": -22.1,
-    "srs": -20.8
+    "srs": -20.4
   },
   "Liberty": {
     "league": "CFB",
     "conf": "Conference USA",
     "division": "fbs",
-    "record": "10-1",
-    "ppg": 33.9,
-    "pa": 14.5,
-    "passOff": 204.5,
-    "rushOff": 221.0,
-    "passDef": 195.2,
-    "rushDef": 93.4,
-    "to": 0.55,
+    "record": "11-1",
+    "ppg": 35.4,
+    "pa": 15.7,
+    "passOff": 217.6,
+    "rushOff": 229.0,
+    "passDef": 200.8,
+    "rushDef": 94.2,
+    "to": 0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -11157,6 +11749,14 @@
         "teamScore": 45,
         "oppScore": 14,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Missouri State",
+        "teamScore": 52,
+        "oppScore": 29,
+        "result": "W"
       }
     ],
     "prevPpg": 25.6,
@@ -11165,24 +11765,24 @@
     "homePpg": 38.7,
     "homePa": 14.7,
     "homeGames": 6,
-    "awayPpg": 28.2,
-    "awayPa": 14.2,
-    "awayGames": 5,
+    "awayPpg": 32.2,
+    "awayPa": 16.7,
+    "awayGames": 6,
     "spPlus": 15.2,
-    "srs": 4.6
+    "srs": 5.1
   },
   "Louisiana": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "8-3",
-    "ppg": 31.7,
-    "pa": 21.9,
-    "passOff": 180.7,
-    "rushOff": 203.6,
-    "passDef": 194.0,
-    "rushDef": 140.0,
-    "to": 0.82,
+    "record": "9-3",
+    "ppg": 32.4,
+    "pa": 23.2,
+    "passOff": 174.9,
+    "rushOff": 205.0,
+    "passDef": 205.3,
+    "rushDef": 146.2,
+    "to": 0.92,
     "ats": "",
     "wk1": true,
     "games": [
@@ -11273,6 +11873,14 @@
         "teamScore": 38,
         "oppScore": 24,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Georgia State",
+        "teamScore": 40,
+        "oppScore": 38,
+        "result": "W"
       }
     ],
     "prevPpg": 27.1,
@@ -11281,24 +11889,24 @@
     "homePpg": 30.2,
     "homePa": 16.2,
     "homeGames": 6,
-    "awayPpg": 33.6,
-    "awayPa": 28.8,
-    "awayGames": 5,
+    "awayPpg": 34.7,
+    "awayPa": 30.3,
+    "awayGames": 6,
     "spPlus": 4.2,
-    "srs": -0.9
+    "srs": -1.0
   },
   "Louisiana Tech": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "9-2",
-    "ppg": 37.5,
-    "pa": 19.8,
-    "passOff": 259.0,
-    "rushOff": 145.1,
-    "passDef": 202.0,
-    "rushDef": 122.0,
-    "to": 1.45,
+    "record": "9-3",
+    "ppg": 34.7,
+    "pa": 21.6,
+    "passOff": 255.3,
+    "rushOff": 139.3,
+    "passDef": 204.2,
+    "rushDef": 128.3,
+    "to": 1.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -11389,6 +11997,14 @@
         "teamScore": 48,
         "oppScore": 3,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Georgia Southern",
+        "teamScore": 3,
+        "oppScore": 41,
+        "result": "L"
       }
     ],
     "prevPpg": 27.7,
@@ -11397,24 +12013,24 @@
     "homePpg": 46.7,
     "homePa": 16.7,
     "homeGames": 6,
-    "awayPpg": 26.6,
-    "awayPa": 23.6,
-    "awayGames": 5,
+    "awayPpg": 22.7,
+    "awayPa": 26.5,
+    "awayGames": 6,
     "spPlus": 4.4,
-    "srs": 4.9
+    "srs": 2.3
   },
   "Marshall": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 22.3,
-    "pa": 30.4,
-    "passOff": 210.5,
-    "rushOff": 173.4,
-    "passDef": 242.4,
-    "rushDef": 180.3,
-    "to": -0.45,
+    "record": "7-5",
+    "ppg": 22.7,
+    "pa": 29.2,
+    "passOff": 205.0,
+    "rushOff": 179.9,
+    "passDef": 237.2,
+    "rushDef": 175.5,
+    "to": -0.42,
     "ats": "",
     "wk1": true,
     "games": [
@@ -11505,6 +12121,14 @@
         "teamScore": 28,
         "oppScore": 27,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "UL Monroe",
+        "teamScore": 27,
+        "oppScore": 17,
+        "result": "W"
       }
     ],
     "prevPpg": 30.8,
@@ -11513,24 +12137,24 @@
     "homePpg": 24.8,
     "homePa": 24.7,
     "homeGames": 6,
-    "awayPpg": 19.2,
-    "awayPa": 37.2,
-    "awayGames": 5,
+    "awayPpg": 20.5,
+    "awayPa": 33.8,
+    "awayGames": 6,
     "spPlus": -11.9,
-    "srs": -15.2
+    "srs": -14.6
   },
   "Massachusetts": {
     "league": "CFB",
     "conf": "Mid-American",
     "division": "fbs",
-    "record": "5-6",
-    "ppg": 25.1,
-    "pa": 23.4,
+    "record": "6-6",
+    "ppg": 24.3,
+    "pa": 22.5,
     "passOff": 184.5,
     "rushOff": 151.2,
     "passDef": 181.7,
     "rushDef": 160.2,
-    "to": 0.45,
+    "to": 0.42,
     "ats": "",
     "wk1": true,
     "games": [
@@ -11621,6 +12245,14 @@
         "teamScore": 33,
         "oppScore": 34,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Bowling Green",
+        "teamScore": 16,
+        "oppScore": 13,
+        "result": "W"
       }
     ],
     "prevPpg": 11.1,
@@ -11629,11 +12261,11 @@
     "homePpg": 28.3,
     "homePa": 24.3,
     "homeGames": 6,
-    "awayPpg": 21.2,
-    "awayPa": 22.2,
-    "awayGames": 5,
+    "awayPpg": 20.3,
+    "awayPa": 20.7,
+    "awayGames": 6,
     "spPlus": -10.1,
-    "srs": -16.4
+    "srs": -15.6
   },
   "Memphis": {
     "league": "CFB",
@@ -11757,7 +12389,7 @@
     "awayPa": 29.5,
     "awayGames": 6,
     "spPlus": 9.9,
-    "srs": 1.4
+    "srs": -0.5
   },
   "Miami (OH)": {
     "league": "CFB",
@@ -11881,20 +12513,20 @@
     "awayPa": 27.8,
     "awayGames": 6,
     "spPlus": -2.8,
-    "srs": -8.0
+    "srs": -7.3
   },
   "Middle Tennessee": {
     "league": "CFB",
     "conf": "Conference USA",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 26.9,
-    "pa": 30.5,
-    "passOff": 208.2,
-    "rushOff": 154.8,
-    "passDef": 201.5,
-    "rushDef": 198.8,
-    "to": 0.18,
+    "record": "7-5",
+    "ppg": 28.8,
+    "pa": 30.8,
+    "passOff": 216.2,
+    "rushOff": 157.2,
+    "passDef": 214.7,
+    "rushDef": 192.8,
+    "to": 0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -11985,32 +12617,40 @@
         "teamScore": 31,
         "oppScore": 28,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "New Mexico State",
+        "teamScore": 49,
+        "oppScore": 35,
+        "result": "W"
       }
     ],
     "prevPpg": 22.4,
     "prevPa": 30.9,
     "prevTo": 0.25,
-    "homePpg": 35.4,
-    "homePa": 30.0,
-    "homeGames": 5,
+    "homePpg": 37.7,
+    "homePa": 30.8,
+    "homeGames": 6,
     "awayPpg": 19.8,
     "awayPa": 30.8,
     "awayGames": 6,
     "spPlus": -13.7,
-    "srs": -11.0
+    "srs": -10.6
   },
   "Missouri State": {
     "league": "CFB",
     "conf": "Conference USA",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 23.8,
-    "pa": 28.7,
-    "passOff": 222.0,
-    "rushOff": 127.1,
-    "passDef": 238.9,
-    "rushDef": 181.5,
-    "to": 0.18,
+    "record": "4-8",
+    "ppg": 24.2,
+    "pa": 30.7,
+    "passOff": 225.3,
+    "rushOff": 125.2,
+    "passDef": 249.1,
+    "rushDef": 192.8,
+    "to": 0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -12101,32 +12741,40 @@
         "teamScore": 20,
         "oppScore": 25,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Liberty",
+        "teamScore": 29,
+        "oppScore": 52,
+        "result": "L"
       }
     ],
     "prevPpg": 25.4,
     "prevPa": 28.3,
     "prevTo": -0.15,
-    "homePpg": 29.4,
-    "homePa": 17.8,
-    "homeGames": 5,
+    "homePpg": 29.3,
+    "homePa": 23.5,
+    "homeGames": 6,
     "awayPpg": 19.2,
     "awayPa": 37.8,
     "awayGames": 6,
     "spPlus": -13.1,
-    "srs": -13.5
+    "srs": -14.2
   },
   "Navy": {
     "league": "CFB",
     "conf": "American Athletic",
     "division": "fbs",
-    "record": "4-6",
-    "ppg": 30.1,
-    "pa": 30.8,
-    "passOff": 115.7,
-    "rushOff": 301.8,
-    "passDef": 238.8,
-    "rushDef": 134.0,
-    "to": -0.4,
+    "record": "5-6",
+    "ppg": 29.9,
+    "pa": 30.4,
+    "passOff": 113.4,
+    "rushOff": 299.1,
+    "passDef": 247.5,
+    "rushDef": 126.8,
+    "to": -0.45,
     "ats": "",
     "wk1": true,
     "games": [
@@ -12209,6 +12857,14 @@
         "teamScore": 38,
         "oppScore": 34,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Charlotte",
+        "teamScore": 28,
+        "oppScore": 26,
+        "result": "W"
       }
     ],
     "prevPpg": 31.2,
@@ -12217,24 +12873,24 @@
     "homePpg": 34.7,
     "homePa": 32.3,
     "homeGames": 6,
-    "awayPpg": 23.2,
-    "awayPa": 28.5,
-    "awayGames": 4,
+    "awayPpg": 24.2,
+    "awayPa": 28.0,
+    "awayGames": 5,
     "spPlus": -3.0,
-    "srs": -4.4
+    "srs": -5.5
   },
   "Nevada": {
     "league": "CFB",
     "conf": "Mountain West",
     "division": "fbs",
-    "record": "5-6",
-    "ppg": 21.0,
-    "pa": 20.6,
-    "passOff": 150.9,
-    "rushOff": 165.7,
-    "passDef": 158.6,
-    "rushDef": 147.1,
-    "to": -1.09,
+    "record": "5-7",
+    "ppg": 20.4,
+    "pa": 21.8,
+    "passOff": 152.1,
+    "rushOff": 161.1,
+    "passDef": 164.9,
+    "rushDef": 151.1,
+    "to": -1.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -12325,6 +12981,14 @@
         "teamScore": 16,
         "oppScore": 8,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "UNLV",
+        "teamScore": 14,
+        "oppScore": 34,
+        "result": "L"
       }
     ],
     "prevPpg": 17.6,
@@ -12333,11 +12997,11 @@
     "homePpg": 22.7,
     "homePa": 20.3,
     "homeGames": 6,
-    "awayPpg": 19.0,
-    "awayPa": 21.0,
-    "awayGames": 5,
+    "awayPpg": 18.2,
+    "awayPa": 23.2,
+    "awayGames": 6,
     "spPlus": -3.7,
-    "srs": -7.3
+    "srs": -8.7
   },
   "New Mexico": {
     "league": "CFB",
@@ -12461,20 +13125,20 @@
     "awayPa": 13.0,
     "awayGames": 6,
     "spPlus": 13.2,
-    "srs": 5.1
+    "srs": 6.2
   },
   "New Mexico State": {
     "league": "CFB",
     "conf": "Conference USA",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 21.5,
-    "pa": 27.4,
-    "passOff": 198.9,
-    "rushOff": 151.9,
-    "passDef": 228.3,
-    "rushDef": 132.9,
-    "to": -0.91,
+    "record": "3-9",
+    "ppg": 22.7,
+    "pa": 29.2,
+    "passOff": 212.3,
+    "rushOff": 149.8,
+    "passDef": 234.7,
+    "rushDef": 137.2,
+    "to": -1.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -12565,6 +13229,14 @@
         "teamScore": 30,
         "oppScore": 42,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Middle Tennessee",
+        "teamScore": 35,
+        "oppScore": 49,
+        "result": "L"
       }
     ],
     "prevPpg": 21.6,
@@ -12573,11 +13245,11 @@
     "homePpg": 24.5,
     "homePa": 27.5,
     "homeGames": 6,
-    "awayPpg": 18.0,
-    "awayPa": 27.2,
-    "awayGames": 5,
+    "awayPpg": 20.8,
+    "awayPa": 30.8,
+    "awayGames": 6,
     "spPlus": -15.5,
-    "srs": -16.5
+    "srs": -17.1
   },
   "North Dakota State": {
     "league": "CFB",
@@ -12700,20 +13372,20 @@
     "awayPa": 20.0,
     "awayGames": 6,
     "spPlus": 10.8,
-    "srs": 1.1
+    "srs": 0.9
   },
   "Northern Illinois": {
     "league": "CFB",
     "conf": "Mountain West",
     "division": "fbs",
-    "record": "0-11",
-    "ppg": 16.5,
-    "pa": 35.5,
-    "passOff": 216.1,
-    "rushOff": 120.3,
-    "passDef": 211.0,
-    "rushDef": 207.0,
-    "to": -0.73,
+    "record": "1-11",
+    "ppg": 17.7,
+    "pa": 34.5,
+    "passOff": 215.8,
+    "rushOff": 121.7,
+    "passDef": 209.6,
+    "rushDef": 203.0,
+    "to": -0.75,
     "ats": "",
     "wk1": true,
     "games": [
@@ -12804,32 +13476,40 @@
         "teamScore": 25,
         "oppScore": 31,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "UTEP",
+        "teamScore": 31,
+        "oppScore": 24,
+        "result": "W"
       }
     ],
     "prevPpg": 17.1,
     "prevPa": 24.3,
     "prevTo": 0.17,
-    "homePpg": 14.8,
-    "homePa": 35.0,
-    "homeGames": 4,
+    "homePpg": 18.0,
+    "homePa": 32.8,
+    "homeGames": 5,
     "awayPpg": 17.4,
     "awayPa": 35.7,
     "awayGames": 7,
     "spPlus": -28.3,
-    "srs": -20.1
+    "srs": -20.0
   },
   "North Texas": {
     "league": "CFB",
     "conf": "American Athletic",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 40.2,
-    "pa": 31.0,
-    "passOff": 315.2,
-    "rushOff": 191.4,
-    "passDef": 219.5,
-    "rushDef": 173.2,
-    "to": 0.27,
+    "record": "8-4",
+    "ppg": 38.8,
+    "pa": 29.1,
+    "passOff": 299.1,
+    "rushOff": 195.9,
+    "passDef": 212.2,
+    "rushDef": 168.8,
+    "to": 0.42,
     "ats": "",
     "wk1": true,
     "games": [
@@ -12920,14 +13600,22 @@
         "teamScore": 24,
         "oppScore": 28,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "UAB",
+        "teamScore": 23,
+        "oppScore": 8,
+        "result": "W"
       }
     ],
     "prevPpg": 44.8,
     "prevPa": 24.9,
     "prevTo": 0.64,
-    "homePpg": 51.4,
-    "homePa": 18.8,
-    "homeGames": 5,
+    "homePpg": 46.7,
+    "homePa": 17.0,
+    "homeGames": 6,
     "awayPpg": 30.8,
     "awayPa": 41.2,
     "awayGames": 6,
@@ -13056,20 +13744,20 @@
     "awayPa": 26.8,
     "awayGames": 6,
     "spPlus": -2.4,
-    "srs": -10.8
+    "srs": -10.2
   },
   "Old Dominion": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "3-8",
-    "ppg": 17.2,
-    "pa": 26.1,
-    "passOff": 188.3,
-    "rushOff": 90.8,
-    "passDef": 210.4,
-    "rushDef": 141.8,
-    "to": -0.09,
+    "record": "3-9",
+    "ppg": 16.6,
+    "pa": 26.2,
+    "passOff": 202.2,
+    "rushOff": 86.2,
+    "passDef": 216.9,
+    "rushDef": 136.2,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -13160,32 +13848,40 @@
         "teamScore": 21,
         "oppScore": 29,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Southern Miss",
+        "teamScore": 10,
+        "oppScore": 27,
+        "result": "L"
       }
     ],
     "prevPpg": 32.7,
     "prevPa": 19.2,
     "prevTo": 0.15,
-    "homePpg": 21.2,
+    "homePpg": 19.3,
     "homePa": 27.0,
-    "homeGames": 5,
+    "homeGames": 6,
     "awayPpg": 13.8,
     "awayPa": 25.3,
     "awayGames": 6,
     "spPlus": -14.7,
-    "srs": -16.2
+    "srs": -18.0
   },
   "Oregon State": {
     "league": "CFB",
     "conf": "Pac-12",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 37.6,
-    "pa": 28.4,
-    "passOff": 355.5,
-    "rushOff": 119.9,
-    "passDef": 228.8,
-    "rushDef": 163.5,
-    "to": 0.36,
+    "record": "7-5",
+    "ppg": 37.7,
+    "pa": 26.8,
+    "passOff": 347.4,
+    "rushOff": 121.2,
+    "passDef": 230.2,
+    "rushDef": 157.6,
+    "to": 0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -13276,6 +13972,14 @@
         "teamScore": 31,
         "oppScore": 24,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Fresno State",
+        "teamScore": 38,
+        "oppScore": 10,
+        "result": "W"
       }
     ],
     "prevPpg": 18.2,
@@ -13284,24 +13988,24 @@
     "homePpg": 40.3,
     "homePa": 27.0,
     "homeGames": 6,
-    "awayPpg": 34.4,
-    "awayPa": 30.0,
-    "awayGames": 5,
+    "awayPpg": 35.0,
+    "awayPa": 26.7,
+    "awayGames": 6,
     "spPlus": 4.0,
-    "srs": 5.3
+    "srs": 7.5
   },
   "Rice": {
     "league": "CFB",
     "conf": "American Athletic",
     "division": "fbs",
-    "record": "2-9",
-    "ppg": 21.7,
-    "pa": 32.1,
-    "passOff": 96.2,
-    "rushOff": 266.1,
-    "passDef": 205.7,
-    "rushDef": 187.2,
-    "to": -0.55,
+    "record": "2-10",
+    "ppg": 21.3,
+    "pa": 32.3,
+    "passOff": 97.3,
+    "rushOff": 263.0,
+    "passDef": 189.3,
+    "rushDef": 198.6,
+    "to": -0.67,
     "ats": "",
     "wk1": true,
     "games": [
@@ -13392,32 +14096,40 @@
         "teamScore": 31,
         "oppScore": 27,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Army",
+        "teamScore": 17,
+        "oppScore": 35,
+        "result": "L"
       }
     ],
     "prevPpg": 19.8,
     "prevPa": 32.2,
     "prevTo": -0.31,
-    "homePpg": 20.0,
-    "homePa": 21.0,
-    "homeGames": 5,
+    "homePpg": 19.5,
+    "homePa": 23.3,
+    "homeGames": 6,
     "awayPpg": 23.2,
     "awayPa": 41.3,
     "awayGames": 6,
     "spPlus": -16.0,
-    "srs": -12.1
+    "srs": -13.1
   },
   "Sacramento State": {
     "league": "CFB",
     "conf": "Mid-American",
     "division": "fbs",
-    "record": "2-9",
-    "ppg": 16.1,
-    "pa": 29.2,
-    "passOff": 182.8,
-    "rushOff": 98.5,
-    "passDef": 175.5,
-    "rushDef": 187.1,
-    "to": -0.45,
+    "record": "2-10",
+    "ppg": 15.8,
+    "pa": 28.1,
+    "passOff": 180.2,
+    "rushOff": 100.5,
+    "passDef": 184.8,
+    "rushDef": 179.2,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -13508,6 +14220,14 @@
         "teamScore": 7,
         "oppScore": 28,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Hawai'i",
+        "teamScore": 13,
+        "oppScore": 16,
+        "result": "L"
       }
     ],
     "prevPpg": 33.8,
@@ -13515,24 +14235,24 @@
     "homePpg": 20.5,
     "homePa": 24.0,
     "homeGames": 6,
-    "awayPpg": 10.8,
-    "awayPa": 35.4,
-    "awayGames": 5,
+    "awayPpg": 11.2,
+    "awayPa": 32.2,
+    "awayGames": 6,
     "spPlus": -26.4,
-    "srs": -25.7
+    "srs": -24.7
   },
   "Sam Houston": {
     "league": "CFB",
     "conf": "Conference USA",
     "division": "fbs",
-    "record": "1-10",
-    "ppg": 17.5,
-    "pa": 27.7,
-    "passOff": 223.8,
-    "rushOff": 80.7,
-    "passDef": 165.7,
-    "rushDef": 187.7,
-    "to": 0.18,
+    "record": "1-11",
+    "ppg": 17.4,
+    "pa": 27.8,
+    "passOff": 220.5,
+    "rushOff": 82.2,
+    "passDef": 171.4,
+    "rushDef": 185.8,
+    "to": 0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -13623,6 +14343,14 @@
         "teamScore": 28,
         "oppScore": 31,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Florida International",
+        "teamScore": 16,
+        "oppScore": 28,
+        "result": "L"
       }
     ],
     "prevPpg": 17.8,
@@ -13631,9 +14359,9 @@
     "homePpg": 23.0,
     "homePa": 21.0,
     "homeGames": 6,
-    "awayPpg": 11.0,
-    "awayPa": 35.8,
-    "awayGames": 5,
+    "awayPpg": 11.8,
+    "awayPa": 34.5,
+    "awayGames": 6,
     "spPlus": -21.9,
     "srs": -19.3
   },
@@ -13641,14 +14369,14 @@
     "league": "CFB",
     "conf": "Pac-12",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 26.4,
-    "pa": 31.1,
-    "passOff": 176.3,
-    "rushOff": 163.5,
-    "passDef": 274.4,
-    "rushDef": 150.3,
-    "to": -0.09,
+    "record": "6-6",
+    "ppg": 25.3,
+    "pa": 30.2,
+    "passOff": 171.0,
+    "rushOff": 158.9,
+    "passDef": 254.5,
+    "rushDef": 165.9,
+    "to": -0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -13739,6 +14467,14 @@
         "teamScore": 22,
         "oppScore": 20,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Washington State",
+        "teamScore": 14,
+        "oppScore": 20,
+        "result": "L"
       }
     ],
     "prevPpg": 24.7,
@@ -13747,11 +14483,11 @@
     "homePpg": 29.8,
     "homePa": 21.8,
     "homeGames": 6,
-    "awayPpg": 22.2,
-    "awayPa": 42.2,
-    "awayGames": 5,
+    "awayPpg": 20.8,
+    "awayPa": 38.5,
+    "awayGames": 6,
     "spPlus": -5.1,
-    "srs": -4.2
+    "srs": -3.9
   },
   "San Jos\u00e9 State": {
     "league": "CFB",
@@ -13883,7 +14619,7 @@
     "awayPa": 23.7,
     "awayGames": 6,
     "spPlus": -12.1,
-    "srs": -12.1
+    "srs": -11.7
   },
   "South Alabama": {
     "league": "CFB",
@@ -14007,20 +14743,20 @@
     "awayPa": 34.2,
     "awayGames": 6,
     "spPlus": -9.7,
-    "srs": -8.1
+    "srs": -8.2
   },
   "Southern Miss": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "3-8",
+    "record": "4-8",
     "ppg": 27.6,
-    "pa": 36.8,
-    "passOff": 239.9,
-    "rushOff": 157.5,
-    "passDef": 237.2,
-    "rushDef": 214.0,
-    "to": -0.36,
+    "pa": 34.6,
+    "passOff": 244.0,
+    "rushOff": 150.6,
+    "passDef": 247.1,
+    "rushDef": 199.1,
+    "to": -0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -14111,6 +14847,14 @@
         "teamScore": 35,
         "oppScore": 40,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Old Dominion",
+        "teamScore": 27,
+        "oppScore": 10,
+        "result": "W"
       }
     ],
     "prevPpg": 29.8,
@@ -14119,24 +14863,24 @@
     "homePpg": 29.2,
     "homePa": 33.2,
     "homeGames": 6,
-    "awayPpg": 25.8,
-    "awayPa": 41.2,
-    "awayGames": 5,
+    "awayPpg": 26.0,
+    "awayPa": 36.0,
+    "awayGames": 6,
     "spPlus": -17.4,
-    "srs": -16.4
+    "srs": -15.0
   },
   "South Florida": {
     "league": "CFB",
     "conf": "American Athletic",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 26.2,
-    "pa": 20.3,
-    "passOff": 197.1,
-    "rushOff": 150.9,
-    "passDef": 213.5,
-    "rushDef": 140.7,
-    "to": 0.36,
+    "record": "7-5",
+    "ppg": 26.8,
+    "pa": 20.6,
+    "passOff": 198.6,
+    "rushOff": 145.9,
+    "passDef": 215.4,
+    "rushDef": 140.8,
+    "to": 0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -14227,19 +14971,27 @@
         "teamScore": 14,
         "oppScore": 35,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Tulane",
+        "teamScore": 34,
+        "oppScore": 24,
+        "result": "W"
       }
     ],
     "prevPpg": 43.0,
     "prevPa": 23.3,
     "prevTo": 0.38,
-    "homePpg": 31.8,
-    "homePa": 17.8,
-    "homeGames": 6,
+    "homePpg": 32.1,
+    "homePa": 18.7,
+    "homeGames": 7,
     "awayPpg": 19.4,
     "awayPa": 23.2,
     "awayGames": 5,
     "spPlus": 3.4,
-    "srs": -5.6
+    "srs": -5.3
   },
   "Temple": {
     "league": "CFB",
@@ -14363,20 +15115,20 @@
     "awayPa": 30.4,
     "awayGames": 5,
     "spPlus": -11.7,
-    "srs": -14.8
+    "srs": -13.3
   },
   "Texas State": {
     "league": "CFB",
     "conf": "Pac-12",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 38.7,
-    "pa": 29.6,
-    "passOff": 248.9,
-    "rushOff": 262.4,
-    "passDef": 275.3,
-    "rushDef": 106.0,
-    "to": -0.36,
+    "record": "7-5",
+    "ppg": 38.1,
+    "pa": 30.2,
+    "passOff": 261.0,
+    "rushOff": 251.0,
+    "passDef": 279.5,
+    "rushDef": 110.0,
+    "to": -0.42,
     "ats": "",
     "wk1": true,
     "games": [
@@ -14467,6 +15219,14 @@
         "teamScore": 42,
         "oppScore": 14,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Utah State",
+        "teamScore": 31,
+        "oppScore": 37,
+        "result": "L"
       }
     ],
     "prevPpg": 36.1,
@@ -14476,10 +15236,10 @@
     "homePa": 24.1,
     "homeGames": 7,
     "awayPpg": 30.8,
-    "awayPa": 39.2,
-    "awayGames": 4,
+    "awayPa": 38.8,
+    "awayGames": 5,
     "spPlus": 6.8,
-    "srs": 9.4
+    "srs": 8.6
   },
   "Toledo": {
     "league": "CFB",
@@ -14609,14 +15369,14 @@
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 20.2,
-    "pa": 28.0,
-    "passOff": 181.3,
-    "rushOff": 155.8,
-    "passDef": 210.5,
-    "rushDef": 142.2,
-    "to": -0.27,
+    "record": "4-8",
+    "ppg": 19.1,
+    "pa": 27.4,
+    "passOff": 177.2,
+    "rushOff": 151.1,
+    "passDef": 210.9,
+    "rushDef": 140.0,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -14707,6 +15467,14 @@
         "teamScore": 7,
         "oppScore": 45,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Arkansas State",
+        "teamScore": 7,
+        "oppScore": 21,
+        "result": "L"
       }
     ],
     "prevPpg": 24.3,
@@ -14715,24 +15483,24 @@
     "homePpg": 25.2,
     "homePa": 29.8,
     "homeGames": 6,
-    "awayPpg": 14.2,
-    "awayPa": 25.8,
-    "awayGames": 5,
+    "awayPpg": 13.0,
+    "awayPa": 25.0,
+    "awayGames": 6,
     "spPlus": -13.8,
-    "srs": -14.9
+    "srs": -15.4
   },
   "Tulane": {
     "league": "CFB",
     "conf": "American Athletic",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 21.6,
-    "pa": 27.6,
-    "passOff": 201.1,
-    "rushOff": 139.1,
-    "passDef": 201.6,
-    "rushDef": 224.0,
-    "to": -0.55,
+    "record": "6-6",
+    "ppg": 21.8,
+    "pa": 28.2,
+    "passOff": 204.0,
+    "rushOff": 139.2,
+    "passDef": 202.8,
+    "rushDef": 212.9,
+    "to": -0.67,
     "ats": "",
     "wk1": true,
     "games": [
@@ -14823,6 +15591,14 @@
         "teamScore": 28,
         "oppScore": 24,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "South Florida",
+        "teamScore": 24,
+        "oppScore": 34,
+        "result": "L"
       }
     ],
     "prevPpg": 29.1,
@@ -14831,11 +15607,11 @@
     "homePpg": 23.3,
     "homePa": 31.3,
     "homeGames": 6,
-    "awayPpg": 19.6,
-    "awayPa": 23.2,
-    "awayGames": 5,
+    "awayPpg": 20.3,
+    "awayPa": 25.0,
+    "awayGames": 6,
     "spPlus": -10.4,
-    "srs": -7.6
+    "srs": -8.3
   },
   "Tulsa": {
     "league": "CFB",
@@ -14959,20 +15735,20 @@
     "awayPa": 23.3,
     "awayGames": 6,
     "spPlus": 3.0,
-    "srs": 2.4
+    "srs": 1.8
   },
   "UAB": {
     "league": "CFB",
     "conf": "American Athletic",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 22.6,
-    "pa": 22.1,
-    "passOff": 159.0,
-    "rushOff": 167.8,
-    "passDef": 120.6,
-    "rushDef": 176.5,
-    "to": -0.45,
+    "record": "6-6",
+    "ppg": 21.4,
+    "pa": 22.2,
+    "passOff": 156.8,
+    "rushOff": 163.9,
+    "passDef": 120.8,
+    "rushDef": 182.3,
+    "to": -0.58,
     "ats": "",
     "wk1": true,
     "games": [
@@ -15063,6 +15839,14 @@
         "teamScore": 17,
         "oppScore": 19,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "North Texas",
+        "teamScore": 8,
+        "oppScore": 23,
+        "result": "L"
       }
     ],
     "prevPpg": 26.4,
@@ -15071,24 +15855,24 @@
     "homePpg": 25.5,
     "homePa": 17.0,
     "homeGames": 6,
-    "awayPpg": 19.2,
-    "awayPa": 28.2,
-    "awayGames": 5,
+    "awayPpg": 17.3,
+    "awayPa": 27.3,
+    "awayGames": 6,
     "spPlus": -4.4,
-    "srs": -8.5
+    "srs": -9.0
   },
   "UConn": {
     "league": "CFB",
     "conf": "FBS Independents",
     "division": "fbs",
-    "record": "6-5",
-    "ppg": 33.7,
-    "pa": 25.7,
-    "passOff": 248.5,
-    "rushOff": 194.6,
-    "passDef": 256.6,
-    "rushDef": 130.3,
-    "to": -0.18,
+    "record": "7-5",
+    "ppg": 32.3,
+    "pa": 24.4,
+    "passOff": 243.9,
+    "rushOff": 199.2,
+    "passDef": 248.9,
+    "rushDef": 126.9,
+    "to": -0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -15179,6 +15963,14 @@
         "teamScore": 29,
         "oppScore": 21,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Wyoming",
+        "teamScore": 17,
+        "oppScore": 10,
+        "result": "W"
       }
     ],
     "prevPpg": 36.9,
@@ -15187,24 +15979,24 @@
     "homePpg": 34.6,
     "homePa": 26.3,
     "homeGames": 7,
-    "awayPpg": 32.2,
-    "awayPa": 24.8,
-    "awayGames": 4,
+    "awayPpg": 29.2,
+    "awayPa": 21.8,
+    "awayGames": 5,
     "spPlus": 1.2,
-    "srs": -2.7
+    "srs": -2.2
   },
   "UL Monroe": {
     "league": "CFB",
     "conf": "Sun Belt",
     "division": "fbs",
-    "record": "2-9",
-    "ppg": 19.8,
-    "pa": 33.8,
-    "passOff": 189.4,
-    "rushOff": 145.9,
-    "passDef": 194.9,
-    "rushDef": 212.3,
-    "to": -0.73,
+    "record": "2-10",
+    "ppg": 19.6,
+    "pa": 33.2,
+    "passOff": 188.6,
+    "rushOff": 144.0,
+    "passDef": 190.7,
+    "rushDef": 215.6,
+    "to": -0.67,
     "ats": "",
     "wk1": true,
     "games": [
@@ -15295,32 +16087,40 @@
         "teamScore": 16,
         "oppScore": 17,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Marshall",
+        "teamScore": 17,
+        "oppScore": 27,
+        "result": "L"
       }
     ],
     "prevPpg": 16.6,
     "prevPa": 31.9,
     "prevTo": -0.83,
-    "homePpg": 18.8,
-    "homePa": 36.8,
-    "homeGames": 5,
+    "homePpg": 18.5,
+    "homePa": 35.2,
+    "homeGames": 6,
     "awayPpg": 20.7,
     "awayPa": 31.3,
     "awayGames": 6,
     "spPlus": -24.3,
-    "srs": -20.6
+    "srs": -21.3
   },
   "UNLV": {
     "league": "CFB",
     "conf": "Mountain West",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 25.5,
-    "pa": 24.5,
-    "passOff": 201.5,
-    "rushOff": 166.6,
-    "passDef": 193.7,
-    "rushDef": 193.5,
-    "to": -0.27,
+    "record": "8-4",
+    "ppg": 26.2,
+    "pa": 23.7,
+    "passOff": 204.2,
+    "rushOff": 169.0,
+    "passDef": 191.3,
+    "rushDef": 186.5,
+    "to": -0.17,
     "ats": "",
     "wk1": true,
     "games": [
@@ -15411,32 +16211,40 @@
         "teamScore": 24,
         "oppScore": 22,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Nevada",
+        "teamScore": 34,
+        "oppScore": 14,
+        "result": "W"
       }
     ],
     "prevPpg": 35.9,
     "prevPa": 28.8,
     "prevTo": 0.5,
-    "homePpg": 27.8,
-    "homePa": 26.0,
-    "homeGames": 5,
+    "homePpg": 28.8,
+    "homePa": 24.0,
+    "homeGames": 6,
     "awayPpg": 23.5,
     "awayPa": 23.3,
     "awayGames": 6,
     "spPlus": -2.6,
-    "srs": -5.6
+    "srs": -4.4
   },
   "Utah State": {
     "league": "CFB",
     "conf": "Pac-12",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 17.2,
-    "pa": 22.4,
-    "passOff": 193.3,
-    "rushOff": 122.3,
-    "passDef": 218.5,
-    "rushDef": 119.6,
-    "to": -0.18,
+    "record": "5-7",
+    "ppg": 18.8,
+    "pa": 23.1,
+    "passOff": 204.3,
+    "rushOff": 124.9,
+    "passDef": 233.2,
+    "rushDef": 120.2,
+    "to": -0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -15527,32 +16335,40 @@
         "teamScore": 24,
         "oppScore": 31,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Texas State",
+        "teamScore": 37,
+        "oppScore": 31,
+        "result": "W"
       }
     ],
     "prevPpg": 31.8,
     "prevPa": 28.2,
     "prevTo": 0.46,
-    "homePpg": 20.6,
-    "homePa": 15.8,
-    "homeGames": 5,
+    "homePpg": 23.3,
+    "homePa": 18.3,
+    "homeGames": 6,
     "awayPpg": 14.3,
     "awayPa": 27.8,
     "awayGames": 6,
     "spPlus": -6.8,
-    "srs": -4.6
+    "srs": -3.4
   },
   "UTEP": {
     "league": "CFB",
     "conf": "Mountain West",
     "division": "fbs",
-    "record": "1-10",
-    "ppg": 13.2,
-    "pa": 35.3,
-    "passOff": 131.1,
-    "rushOff": 137.2,
-    "passDef": 220.5,
-    "rushDef": 199.6,
-    "to": -0.36,
+    "record": "1-11",
+    "ppg": 14.1,
+    "pa": 34.9,
+    "passOff": 136.3,
+    "rushOff": 139.0,
+    "passDef": 219.8,
+    "rushDef": 194.4,
+    "to": -0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -15643,6 +16459,14 @@
         "teamScore": 3,
         "oppScore": 52,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Northern Illinois",
+        "teamScore": 24,
+        "oppScore": 31,
+        "result": "L"
       }
     ],
     "prevPpg": 23.3,
@@ -15651,11 +16475,11 @@
     "homePpg": 18.5,
     "homePa": 23.5,
     "homeGames": 6,
-    "awayPpg": 6.8,
-    "awayPa": 49.4,
-    "awayGames": 5,
+    "awayPpg": 9.7,
+    "awayPa": 46.3,
+    "awayGames": 6,
     "spPlus": -26.3,
-    "srs": -22.3
+    "srs": -22.6
   },
   "UTSA": {
     "league": "CFB",
@@ -15779,20 +16603,20 @@
     "awayPa": 27.7,
     "awayGames": 6,
     "spPlus": 3.3,
-    "srs": 0.4
+    "srs": 0.6
   },
   "Washington State": {
     "league": "CFB",
     "conf": "Pac-12",
     "division": "fbs",
-    "record": "2-9",
-    "ppg": 23.5,
-    "pa": 26.9,
-    "passOff": 183.8,
-    "rushOff": 151.9,
-    "passDef": 196.5,
-    "rushDef": 175.3,
-    "to": -0.45,
+    "record": "3-9",
+    "ppg": 23.2,
+    "pa": 25.8,
+    "passOff": 171.5,
+    "rushOff": 167.4,
+    "passDef": 189.6,
+    "rushDef": 169.8,
+    "to": -0.42,
     "ats": "",
     "wk1": true,
     "games": [
@@ -15883,32 +16707,40 @@
         "teamScore": 14,
         "oppScore": 42,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "San Diego State",
+        "teamScore": 20,
+        "oppScore": 14,
+        "result": "W"
       }
     ],
     "prevPpg": 21.6,
     "prevPa": 20.2,
     "prevTo": -0.77,
-    "homePpg": 32.2,
-    "homePa": 21.0,
-    "homeGames": 5,
+    "homePpg": 30.2,
+    "homePa": 19.8,
+    "homeGames": 6,
     "awayPpg": 16.2,
     "awayPa": 31.8,
     "awayGames": 6,
     "spPlus": -10.3,
-    "srs": -6.7
+    "srs": -5.5
   },
   "Western Kentucky": {
     "league": "CFB",
     "conf": "Conference USA",
     "division": "fbs",
-    "record": "4-7",
-    "ppg": 23.6,
-    "pa": 33.5,
-    "passOff": 227.9,
-    "rushOff": 144.7,
-    "passDef": 233.6,
-    "rushDef": 166.8,
-    "to": -0.27,
+    "record": "4-8",
+    "ppg": 24.2,
+    "pa": 33.7,
+    "passOff": 231.6,
+    "rushOff": 149.3,
+    "passDef": 240.1,
+    "rushDef": 162.7,
+    "to": -0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -15999,19 +16831,27 @@
         "teamScore": 14,
         "oppScore": 45,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Kennesaw State",
+        "teamScore": 31,
+        "oppScore": 35,
+        "result": "L"
       }
     ],
     "prevPpg": 29.8,
     "prevPa": 23.4,
     "prevTo": -0.54,
-    "homePpg": 35.2,
-    "homePa": 19.8,
-    "homeGames": 4,
+    "homePpg": 34.4,
+    "homePa": 22.8,
+    "homeGames": 5,
     "awayPpg": 17.0,
     "awayPa": 41.4,
     "awayGames": 7,
     "spPlus": -11.9,
-    "srs": -13.4
+    "srs": -13.5
   },
   "Western Michigan": {
     "league": "CFB",
@@ -16135,20 +16975,20 @@
     "awayPa": 20.7,
     "awayGames": 6,
     "spPlus": 1.5,
-    "srs": -2.8
+    "srs": -3.7
   },
   "Wyoming": {
     "league": "CFB",
     "conf": "Mountain West",
     "division": "fbs",
-    "record": "7-4",
-    "ppg": 21.9,
-    "pa": 21.3,
-    "passOff": 154.9,
-    "rushOff": 184.9,
-    "passDef": 173.2,
-    "rushDef": 189.9,
-    "to": -0.27,
+    "record": "7-5",
+    "ppg": 20.9,
+    "pa": 20.9,
+    "passOff": 155.7,
+    "rushOff": 177.0,
+    "passDef": 174.9,
+    "rushDef": 194.9,
+    "to": -0.25,
     "ats": "",
     "wk1": true,
     "games": [
@@ -16239,19 +17079,27 @@
         "teamScore": 17,
         "oppScore": 24,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "UConn",
+        "teamScore": 10,
+        "oppScore": 17,
+        "result": "L"
       }
     ],
     "prevPpg": 16.0,
     "prevPa": 20.5,
     "prevTo": -0.17,
-    "homePpg": 26.8,
+    "homePpg": 24.0,
     "homePa": 16.8,
-    "homeGames": 5,
+    "homeGames": 6,
     "awayPpg": 17.8,
     "awayPa": 25.0,
     "awayGames": 6,
     "spPlus": -3.2,
-    "srs": -9.8
+    "srs": -9.9
   },
   "Abilene Christian": {
     "league": "CFB",
@@ -16373,7 +17221,7 @@
     "awayPpg": 26.2,
     "awayPa": 32.0,
     "awayGames": 6,
-    "srs": -24.2
+    "srs": -24.0
   },
   "Alcorn State": {
     "league": "CFB",
@@ -16495,7 +17343,7 @@
     "awayPpg": 33.3,
     "awayPa": 41.5,
     "awayGames": 6,
-    "srs": -42.4
+    "srs": -42.3
   },
   "Arkansas-Pine Bluff": {
     "league": "CFB",
@@ -16609,19 +17457,19 @@
     "awayPpg": 35.7,
     "awayPa": 32.3,
     "awayGames": 6,
-    "srs": -32.2
+    "srs": -32.3
   },
   "Austin Peay": {
     "league": "CFB",
     "conf": "UAC",
     "division": "fcs",
-    "record": "8-4",
-    "ppg": 34.0,
-    "pa": 21.4,
-    "passOff": 228.5,
-    "rushOff": 164.1,
-    "passDef": 241.9,
-    "rushDef": 112.2,
+    "record": "9-4",
+    "ppg": 34.2,
+    "pa": 22.1,
+    "passOff": 226.7,
+    "rushOff": 168.3,
+    "passDef": 240.4,
+    "rushDef": 113.2,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -16721,17 +17569,25 @@
         "teamScore": 17,
         "oppScore": 24,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Illinois State",
+        "teamScore": 37,
+        "oppScore": 30,
+        "result": "W"
       }
     ],
     "prevPpg": 35.1,
     "prevPa": 27.3,
-    "homePpg": 41.9,
-    "homePa": 22.6,
-    "homeGames": 7,
+    "homePpg": 41.2,
+    "homePa": 23.5,
+    "homeGames": 8,
     "awayPpg": 23.0,
     "awayPa": 19.8,
     "awayGames": 5,
-    "srs": -20.7
+    "srs": -20.1
   },
   "Bethune-Cookman": {
     "league": "CFB",
@@ -16853,7 +17709,7 @@
     "awayPpg": 19.0,
     "awayPa": 50.0,
     "awayGames": 5,
-    "srs": -49.1
+    "srs": -49.3
   },
   "Bryant": {
     "league": "CFB",
@@ -17097,7 +17953,7 @@
     "awayPpg": 13.3,
     "awayPa": 22.5,
     "awayGames": 6,
-    "srs": -33.7
+    "srs": -33.9
   },
   "Duquesne": {
     "league": "CFB",
@@ -17211,7 +18067,7 @@
     "awayPpg": 16.5,
     "awayPa": 31.7,
     "awayGames": 6,
-    "srs": -33.2
+    "srs": -33.1
   },
   "Eastern Illinois": {
     "league": "CFB",
@@ -17333,7 +18189,7 @@
     "awayPpg": 19.0,
     "awayPa": 28.6,
     "awayGames": 7,
-    "srs": -33.7
+    "srs": -34.4
   },
   "Eastern Kentucky": {
     "league": "CFB",
@@ -17455,7 +18311,7 @@
     "awayPpg": 24.5,
     "awayPa": 41.8,
     "awayGames": 6,
-    "srs": -33.3
+    "srs": -33.2
   },
   "Fordham": {
     "league": "CFB",
@@ -17577,7 +18433,7 @@
     "awayPpg": 17.8,
     "awayPa": 29.5,
     "awayGames": 6,
-    "srs": -41.0
+    "srs": -41.4
   },
   "Furman": {
     "league": "CFB",
@@ -17699,7 +18555,7 @@
     "awayPpg": 18.7,
     "awayPa": 19.8,
     "awayGames": 6,
-    "srs": -30.2
+    "srs": -30.3
   },
   "Hampton": {
     "league": "CFB",
@@ -17943,7 +18799,7 @@
     "awayPpg": 16.9,
     "awayPa": 35.0,
     "awayGames": 7,
-    "srs": -36.0
+    "srs": -36.5
   },
   "Idaho": {
     "league": "CFB",
@@ -18065,19 +18921,19 @@
     "awayPpg": 26.7,
     "awayPa": 35.0,
     "awayGames": 6,
-    "srs": -22.0
+    "srs": -20.7
   },
   "Idaho State": {
     "league": "CFB",
     "conf": "Big Sky",
     "division": "fcs",
-    "record": "7-5",
-    "ppg": 31.3,
-    "pa": 22.0,
-    "passOff": 286.4,
-    "rushOff": 119.8,
-    "passDef": 195.8,
-    "rushDef": 161.4,
+    "record": "7-6",
+    "ppg": 31.8,
+    "pa": 23.5,
+    "passOff": 295.2,
+    "rushOff": 117.5,
+    "passDef": 198.8,
+    "rushDef": 174.0,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -18177,6 +19033,14 @@
         "teamScore": 19,
         "oppScore": 5,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "North Dakota",
+        "teamScore": 38,
+        "oppScore": 41,
+        "result": "L"
       }
     ],
     "prevPpg": 33.0,
@@ -18184,10 +19048,10 @@
     "homePpg": 33.6,
     "homePa": 18.7,
     "homeGames": 7,
-    "awayPpg": 28.2,
-    "awayPa": 26.6,
-    "awayGames": 5,
-    "srs": -17.9
+    "awayPpg": 29.8,
+    "awayPa": 29.0,
+    "awayGames": 6,
+    "srs": -16.2
   },
   "Indiana State": {
     "league": "CFB",
@@ -18309,7 +19173,7 @@
     "awayPpg": 20.2,
     "awayPa": 39.5,
     "awayGames": 6,
-    "srs": -33.8
+    "srs": -34.1
   },
   "Lafayette": {
     "league": "CFB",
@@ -18423,7 +19287,7 @@
     "awayPpg": 19.7,
     "awayPa": 25.5,
     "awayGames": 6,
-    "srs": -42.3
+    "srs": -42.4
   },
   "Lamar": {
     "league": "CFB",
@@ -18545,19 +19409,19 @@
     "awayPpg": 30.2,
     "awayPa": 24.5,
     "awayGames": 6,
-    "srs": -18.3
+    "srs": -18.5
   },
   "Long Island University": {
     "league": "CFB",
     "conf": "NEC",
     "division": "fcs",
-    "record": "5-7",
+    "record": "5-8",
     "ppg": 15.6,
-    "pa": 23.8,
-    "passOff": 123.0,
-    "rushOff": 139.1,
-    "passDef": 236.7,
-    "rushDef": 119.6,
+    "pa": 25.8,
+    "passOff": 123.6,
+    "rushOff": 140.8,
+    "passDef": 241.1,
+    "rushDef": 131.1,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -18657,6 +19521,14 @@
         "teamScore": 26,
         "oppScore": 22,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Northern Arizona",
+        "teamScore": 16,
+        "oppScore": 49,
+        "result": "L"
       }
     ],
     "prevPpg": 16.4,
@@ -18664,10 +19536,10 @@
     "homePpg": 18.0,
     "homePa": 22.2,
     "homeGames": 5,
-    "awayPpg": 13.9,
-    "awayPa": 25.0,
-    "awayGames": 7,
-    "srs": -37.7
+    "awayPpg": 14.1,
+    "awayPa": 28.0,
+    "awayGames": 8,
+    "srs": -38.0
   },
   "Maine": {
     "league": "CFB",
@@ -18781,7 +19653,7 @@
     "awayPpg": 12.2,
     "awayPa": 31.5,
     "awayGames": 6,
-    "srs": -45.5
+    "srs": -45.6
   },
   "Mercyhurst": {
     "league": "CFB",
@@ -18903,7 +19775,7 @@
     "awayPpg": 14.2,
     "awayPa": 40.6,
     "awayGames": 8,
-    "srs": -44.8
+    "srs": -44.7
   },
   "Merrimack": {
     "league": "CFB",
@@ -19147,7 +20019,7 @@
     "awayPpg": 13.8,
     "awayPa": 37.5,
     "awayGames": 6,
-    "srs": -60.3
+    "srs": -60.4
   },
   "Morgan State": {
     "league": "CFB",
@@ -19269,7 +20141,7 @@
     "awayPpg": 23.4,
     "awayPa": 32.6,
     "awayGames": 7,
-    "srs": -41.4
+    "srs": -41.6
   },
   "Murray State": {
     "league": "CFB",
@@ -19391,7 +20263,7 @@
     "awayPpg": 18.2,
     "awayPa": 40.5,
     "awayGames": 6,
-    "srs": -33.5
+    "srs": -33.7
   },
   "New Hampshire": {
     "league": "CFB",
@@ -19513,7 +20385,7 @@
     "awayPpg": 16.3,
     "awayPa": 31.5,
     "awayGames": 6,
-    "srs": -42.6
+    "srs": -42.7
   },
   "Nicholls": {
     "league": "CFB",
@@ -19635,7 +20507,7 @@
     "awayPpg": 10.5,
     "awayPa": 38.5,
     "awayGames": 6,
-    "srs": -45.6
+    "srs": -46.0
   },
   "Norfolk State": {
     "league": "CFB",
@@ -19757,7 +20629,7 @@
     "awayPpg": 16.8,
     "awayPa": 30.3,
     "awayGames": 6,
-    "srs": -39.2
+    "srs": -39.3
   },
   "North Alabama": {
     "league": "CFB",
@@ -19879,7 +20751,7 @@
     "awayPpg": 20.2,
     "awayPa": 18.6,
     "awayGames": 5,
-    "srs": -24.3
+    "srs": -24.5
   },
   "North Carolina A&T": {
     "league": "CFB",
@@ -20001,19 +20873,19 @@
     "awayPpg": 22.3,
     "awayPa": 32.8,
     "awayGames": 6,
-    "srs": -41.9
+    "srs": -42.0
   },
   "Northern Arizona": {
     "league": "CFB",
     "conf": "Big Sky",
     "division": "fcs",
-    "record": "9-3",
-    "ppg": 31.8,
-    "pa": 27.4,
-    "passOff": 250.3,
-    "rushOff": 164.4,
-    "passDef": 250.8,
-    "rushDef": 164.6,
+    "record": "10-3",
+    "ppg": 33.1,
+    "pa": 26.5,
+    "passOff": 253.7,
+    "rushOff": 172.5,
+    "passDef": 241.5,
+    "rushDef": 164.3,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -20113,17 +20985,25 @@
         "teamScore": 35,
         "oppScore": 26,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Long Island University",
+        "teamScore": 49,
+        "oppScore": 16,
+        "result": "W"
       }
     ],
     "prevPpg": 31.7,
     "prevPa": 31.2,
-    "homePpg": 35.8,
-    "homePa": 29.2,
-    "homeGames": 6,
+    "homePpg": 37.7,
+    "homePa": 27.3,
+    "homeGames": 7,
     "awayPpg": 27.7,
     "awayPa": 25.7,
     "awayGames": 6,
-    "srs": -17.1
+    "srs": -15.3
   },
   "Northwestern State": {
     "league": "CFB",
@@ -20245,7 +21125,7 @@
     "awayPpg": 11.3,
     "awayPa": 56.8,
     "awayGames": 6,
-    "srs": -49.5
+    "srs": -49.8
   },
   "Portland State": {
     "league": "CFB",
@@ -20367,7 +21247,7 @@
     "awayPpg": 23.0,
     "awayPa": 49.9,
     "awayGames": 7,
-    "srs": -34.1
+    "srs": -32.9
   },
   "Rhode Island": {
     "league": "CFB",
@@ -20611,7 +21491,7 @@
     "awayPpg": 25.1,
     "awayPa": 24.7,
     "awayGames": 7,
-    "srs": -29.3
+    "srs": -29.7
   },
   "South Dakota State": {
     "league": "CFB",
@@ -20733,7 +21613,7 @@
     "awayPpg": 30.4,
     "awayPa": 20.0,
     "awayGames": 5,
-    "srs": -7.3
+    "srs": -7.5
   },
   "Southeast Missouri State": {
     "league": "CFB",
@@ -20855,7 +21735,7 @@
     "awayPpg": 26.7,
     "awayPa": 23.0,
     "awayGames": 7,
-    "srs": -26.0
+    "srs": -26.4
   },
   "Tarleton State": {
     "league": "CFB",
@@ -21099,7 +21979,7 @@
     "awayPpg": 12.0,
     "awayPa": 31.0,
     "awayGames": 6,
-    "srs": -40.8
+    "srs": -41.3
   },
   "The Citadel": {
     "league": "CFB",
@@ -21343,19 +22223,19 @@
     "awayPpg": 24.9,
     "awayPa": 34.4,
     "awayGames": 7,
-    "srs": -37.1
+    "srs": -37.3
   },
   "UAlbany": {
     "league": "CFB",
     "conf": "Coastal Athletic",
     "division": "fcs",
-    "record": "8-4",
-    "ppg": 27.2,
-    "pa": 19.1,
-    "passOff": 181.5,
-    "rushOff": 163.5,
-    "passDef": 196.2,
-    "rushDef": 106.9,
+    "record": "8-5",
+    "ppg": 26.2,
+    "pa": 18.9,
+    "passOff": 174.3,
+    "rushOff": 163.1,
+    "passDef": 193.9,
+    "rushDef": 110.5,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -21455,6 +22335,14 @@
         "teamScore": 24,
         "oppScore": 7,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Lehigh",
+        "teamScore": 14,
+        "oppScore": 17,
+        "result": "L"
       }
     ],
     "prevPpg": 16.8,
@@ -21462,10 +22350,10 @@
     "homePpg": 31.6,
     "homePa": 16.6,
     "homeGames": 5,
-    "awayPpg": 24.1,
-    "awayPa": 20.9,
-    "awayGames": 7,
-    "srs": -26.5
+    "awayPpg": 22.9,
+    "awayPa": 20.4,
+    "awayGames": 8,
+    "srs": -26.6
   },
   "Utah Tech": {
     "league": "CFB",
@@ -21587,7 +22475,7 @@
     "awayPpg": 18.9,
     "awayPa": 35.1,
     "awayGames": 7,
-    "srs": -34.6
+    "srs": -33.0
   },
   "UT Rio Grande Valley": {
     "league": "CFB",
@@ -21709,7 +22597,7 @@
     "awayPpg": 26.4,
     "awayPa": 26.4,
     "awayGames": 7,
-    "srs": -31.8
+    "srs": -32.1
   },
   "VMI": {
     "league": "CFB",
@@ -21831,7 +22719,7 @@
     "awayPpg": 11.7,
     "awayPa": 44.9,
     "awayGames": 7,
-    "srs": -52.3
+    "srs": -52.4
   },
   "West Georgia": {
     "league": "CFB",
@@ -21953,7 +22841,7 @@
     "awayPpg": 11.3,
     "awayPa": 43.0,
     "awayGames": 6,
-    "srs": -44.7
+    "srs": -44.6
   },
   "Youngstown State": {
     "league": "CFB",
@@ -22067,7 +22955,7 @@
     "awayPpg": 36.0,
     "awayPa": 29.4,
     "awayGames": 5,
-    "srs": -10.4
+    "srs": -10.6
   },
   "Alabama A&M": {
     "league": "CFB",
@@ -22189,7 +23077,7 @@
     "awayPpg": 30.6,
     "awayPa": 26.6,
     "awayGames": 5,
-    "srs": -31.4
+    "srs": -31.5
   },
   "Alabama State": {
     "league": "CFB",
@@ -22311,7 +23199,7 @@
     "awayPpg": 22.0,
     "awayPa": 25.4,
     "awayGames": 5,
-    "srs": -39.1
+    "srs": -39.3
   },
   "Albany State": {
     "league": "CFB",
@@ -22659,7 +23547,7 @@
     "awayPpg": 14.1,
     "awayPa": 32.0,
     "awayGames": 7,
-    "srs": -49.9
+    "srs": -50.4
   },
   "Butler": {
     "league": "CFB",
@@ -22781,7 +23669,7 @@
     "awayPpg": 29.0,
     "awayPa": 22.0,
     "awayGames": 5,
-    "srs": -29.4
+    "srs": -29.0
   },
   "Cal Poly": {
     "league": "CFB",
@@ -22903,7 +23791,7 @@
     "awayPpg": 24.0,
     "awayPa": 35.7,
     "awayGames": 6,
-    "srs": -32.2
+    "srs": -30.8
   },
   "Campbell": {
     "league": "CFB",
@@ -23147,7 +24035,7 @@
     "awayPpg": 23.2,
     "awayPa": 31.5,
     "awayGames": 6,
-    "srs": -30.7
+    "srs": -30.9
   },
   "Central Connecticut": {
     "league": "CFB",
@@ -23261,7 +24149,7 @@
     "awayPpg": 24.7,
     "awayPa": 37.3,
     "awayGames": 6,
-    "srs": -29.8
+    "srs": -29.6
   },
   "Central State": {
     "league": "CFB",
@@ -23380,9 +24268,9 @@
     "league": "CFB",
     "conf": "Lone Star",
     "division": "fcs",
-    "record": "10-2",
-    "ppg": 41.0,
-    "pa": 23.0,
+    "record": "10-3",
+    "ppg": 39.2,
+    "pa": 22.9,
     "passOff": 262.0,
     "rushOff": 168.0,
     "passDef": 204.0,
@@ -23486,6 +24374,14 @@
         "teamScore": 24,
         "oppScore": 17,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "CSU Pueblo",
+        "teamScore": 17,
+        "oppScore": 22,
+        "result": "L"
       }
     ],
     "prevPpg": 45.1,
@@ -23493,9 +24389,9 @@
     "homePpg": 40.3,
     "homePa": 22.1,
     "homeGames": 7,
-    "awayPpg": 42.0,
-    "awayPa": 24.2,
-    "awayGames": 5
+    "awayPpg": 37.8,
+    "awayPa": 23.8,
+    "awayGames": 6
   },
   "Chattanooga": {
     "league": "CFB",
@@ -23617,7 +24513,7 @@
     "awayPpg": 18.4,
     "awayPa": 18.4,
     "awayGames": 7,
-    "srs": -24.0
+    "srs": -24.1
   },
   "Chicago State": {
     "league": "CFB",
@@ -23729,7 +24625,7 @@
     "awayPpg": 12.0,
     "awayPa": 46.8,
     "awayGames": 6,
-    "srs": -56.4
+    "srs": -56.3
   },
   "Clark Atlanta": {
     "league": "CFB",
@@ -23956,7 +24852,7 @@
     "awayPpg": 16.1,
     "awayPa": 19.1,
     "awayGames": 7,
-    "srs": -30.9
+    "srs": -31.0
   },
   "Concord": {
     "league": "CFB",
@@ -24191,19 +25087,19 @@
     "awayPpg": 11.2,
     "awayPa": 42.5,
     "awayGames": 4,
-    "srs": -61.4
+    "srs": -61.2
   },
   "Dayton": {
     "league": "CFB",
     "conf": "Pioneer",
     "division": "fcs",
-    "record": "10-1",
-    "ppg": 32.7,
-    "pa": 18.9,
-    "passOff": 216.3,
-    "rushOff": 161.2,
-    "passDef": 252.5,
-    "rushDef": 91.2,
+    "record": "10-2",
+    "ppg": 31.1,
+    "pa": 19.9,
+    "passOff": 211.3,
+    "rushOff": 152.2,
+    "passDef": 259.4,
+    "rushDef": 90.8,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -24295,6 +25191,14 @@
         "teamScore": 27,
         "oppScore": 11,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Tennessee Tech",
+        "teamScore": 13,
+        "oppScore": 31,
+        "result": "L"
       }
     ],
     "prevPpg": 27.8,
@@ -24302,10 +25206,10 @@
     "homePpg": 38.5,
     "homePa": 18.3,
     "homeGames": 6,
-    "awayPpg": 25.8,
-    "awayPa": 19.6,
-    "awayGames": 5,
-    "srs": -34.6
+    "awayPpg": 23.7,
+    "awayPa": 21.5,
+    "awayGames": 6,
+    "srs": -34.4
   },
   "Delaware State": {
     "league": "CFB",
@@ -24427,7 +25331,7 @@
     "awayPpg": 18.5,
     "awayPa": 33.0,
     "awayGames": 6,
-    "srs": -42.7
+    "srs": -42.9
   },
   "Drake": {
     "league": "CFB",
@@ -24541,7 +25445,7 @@
     "awayPpg": 28.0,
     "awayPa": 40.7,
     "awayGames": 6,
-    "srs": -47.6
+    "srs": -47.2
   },
   "Eastern Washington": {
     "league": "CFB",
@@ -24663,7 +25567,7 @@
     "awayPpg": 27.7,
     "awayPa": 43.7,
     "awayGames": 6,
-    "srs": -30.9
+    "srs": -29.6
   },
   "East Tennessee State": {
     "league": "CFB",
@@ -24785,7 +25689,7 @@
     "awayPpg": 24.0,
     "awayPa": 19.2,
     "awayGames": 5,
-    "srs": -25.2
+    "srs": -25.1
   },
   "East Texas A&M": {
     "league": "CFB",
@@ -24907,7 +25811,7 @@
     "awayPpg": 18.1,
     "awayPa": 36.6,
     "awayGames": 7,
-    "srs": -37.9
+    "srs": -38.3
   },
   "Edward Waters": {
     "league": "CFB",
@@ -25490,7 +26394,7 @@
     "awayPpg": 19.8,
     "awayPa": 36.6,
     "awayGames": 5,
-    "srs": -47.7
+    "srs": -47.8
   },
   "Franklin Pierce": {
     "league": "CFB",
@@ -25717,7 +26621,7 @@
     "awayPpg": 18.4,
     "awayPa": 24.2,
     "awayGames": 8,
-    "srs": -29.7
+    "srs": -30.1
   },
   "Georgetown": {
     "league": "CFB",
@@ -25823,7 +26727,7 @@
     "awayPpg": 20.8,
     "awayPa": 27.8,
     "awayGames": 5,
-    "srs": -45.7
+    "srs": -45.9
   },
   "Glenville State": {
     "league": "CFB",
@@ -25942,13 +26846,13 @@
     "league": "CFB",
     "conf": "SWAC",
     "division": "fcs",
-    "record": "5-5",
-    "ppg": 34.1,
-    "pa": 35.4,
-    "passOff": 227.3,
-    "rushOff": 170.5,
-    "passDef": 249.9,
-    "rushDef": 195.7,
+    "record": "5-6",
+    "ppg": 33.6,
+    "pa": 35.0,
+    "passOff": 226.5,
+    "rushOff": 168.9,
+    "passDef": 248.9,
+    "rushDef": 203.2,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -26032,6 +26936,14 @@
         "teamScore": 32,
         "oppScore": 21,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Southern",
+        "teamScore": 29,
+        "oppScore": 31,
+        "result": "L"
       }
     ],
     "prevPpg": 24.1,
@@ -26039,10 +26951,10 @@
     "homePpg": 41.8,
     "homePa": 31.0,
     "homeGames": 6,
-    "awayPpg": 22.5,
-    "awayPa": 42.0,
-    "awayGames": 4,
-    "srs": -42.7
+    "awayPpg": 23.8,
+    "awayPa": 39.8,
+    "awayGames": 5,
+    "srs": -42.6
   },
   "Holy Cross": {
     "league": "CFB",
@@ -26164,7 +27076,7 @@
     "awayPpg": 21.7,
     "awayPa": 29.7,
     "awayGames": 6,
-    "srs": -36.2
+    "srs": -36.4
   },
   "Howard": {
     "league": "CFB",
@@ -26292,13 +27204,13 @@
     "league": "CFB",
     "conf": "MVFC",
     "division": "fcs",
-    "record": "8-4",
-    "ppg": 31.2,
-    "pa": 19.7,
-    "passOff": 212.1,
-    "rushOff": 173.3,
-    "passDef": 200.1,
-    "rushDef": 117.1,
+    "record": "8-5",
+    "ppg": 31.1,
+    "pa": 21.0,
+    "passOff": 212.8,
+    "rushOff": 169.5,
+    "passDef": 200.5,
+    "rushDef": 124.9,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -26398,6 +27310,14 @@
         "teamScore": 3,
         "oppScore": 10,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Austin Peay",
+        "teamScore": 30,
+        "oppScore": 37,
+        "result": "L"
       }
     ],
     "prevPpg": 30.6,
@@ -26406,9 +27326,9 @@
     "homePa": 13.0,
     "homeGames": 6,
     "awayPpg": 30.0,
-    "awayPa": 26.3,
-    "awayGames": 6,
-    "srs": -16.2
+    "awayPa": 27.9,
+    "awayGames": 7,
+    "srs": -17.3
   },
   "Jackson State": {
     "league": "CFB",
@@ -26522,7 +27442,7 @@
     "awayPpg": 30.4,
     "awayPa": 30.6,
     "awayGames": 5,
-    "srs": -36.3
+    "srs": -36.5
   },
   "Kentucky State": {
     "league": "CFB",
@@ -26754,13 +27674,13 @@
     "league": "CFB",
     "conf": "Patriot",
     "division": "fcs",
-    "record": "10-2",
-    "ppg": 32.8,
-    "pa": 20.2,
-    "passOff": 146.7,
-    "rushOff": 245.5,
-    "passDef": 240.7,
-    "rushDef": 108.8,
+    "record": "11-2",
+    "ppg": 31.6,
+    "pa": 19.7,
+    "passOff": 148.2,
+    "rushOff": 238.5,
+    "passDef": 228.9,
+    "rushDef": 112.5,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -26860,17 +27780,25 @@
         "teamScore": 51,
         "oppScore": 48,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "UAlbany",
+        "teamScore": 17,
+        "oppScore": 14,
+        "result": "W"
       }
     ],
     "prevPpg": 31.8,
     "prevPa": 13.9,
-    "homePpg": 33.2,
-    "homePa": 15.4,
-    "homeGames": 5,
+    "homePpg": 30.5,
+    "homePa": 15.2,
+    "homeGames": 6,
     "awayPpg": 32.6,
     "awayPa": 23.6,
     "awayGames": 7,
-    "srs": -26.3
+    "srs": -26.5
   },
   "Lindenwood": {
     "league": "CFB",
@@ -26984,7 +27912,7 @@
     "awayPpg": 22.3,
     "awayPa": 30.8,
     "awayGames": 6,
-    "srs": -33.1
+    "srs": -33.6
   },
   "Marist": {
     "league": "CFB",
@@ -27106,7 +28034,7 @@
     "awayPpg": 26.7,
     "awayPa": 19.8,
     "awayGames": 6,
-    "srs": -45.2
+    "srs": -45.0
   },
   "McNeese": {
     "league": "CFB",
@@ -27228,7 +28156,7 @@
     "awayPpg": 13.5,
     "awayPa": 28.3,
     "awayGames": 6,
-    "srs": -33.1
+    "srs": -33.5
   },
   "Mercer": {
     "league": "CFB",
@@ -27350,7 +28278,7 @@
     "awayPpg": 30.3,
     "awayPa": 20.5,
     "awayGames": 6,
-    "srs": -23.7
+    "srs": -23.8
   },
   "Miles": {
     "league": "CFB",
@@ -27461,13 +28389,13 @@
     "league": "CFB",
     "conf": "Coastal Athletic",
     "division": "fcs",
-    "record": "9-3",
-    "ppg": 32.3,
-    "pa": 29.1,
-    "passOff": 253.2,
-    "rushOff": 190.7,
-    "passDef": 230.1,
-    "rushDef": 145.5,
+    "record": "9-4",
+    "ppg": 32.5,
+    "pa": 30.0,
+    "passOff": 253.6,
+    "rushOff": 184.4,
+    "passDef": 226.5,
+    "rushDef": 154.1,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -27567,29 +28495,37 @@
         "teamScore": 55,
         "oppScore": 49,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Harvard",
+        "teamScore": 34,
+        "oppScore": 41,
+        "result": "L"
       }
     ],
     "prevPpg": 40.0,
     "prevPa": 27.8,
-    "homePpg": 31.0,
-    "homePa": 26.2,
-    "homeGames": 5,
+    "homePpg": 31.5,
+    "homePa": 28.7,
+    "homeGames": 6,
     "awayPpg": 33.3,
     "awayPa": 31.1,
     "awayGames": 7,
-    "srs": -30.8
+    "srs": -30.9
   },
   "Montana": {
     "league": "CFB",
     "conf": "Big Sky",
     "division": "fcs",
-    "record": "8-4",
-    "ppg": 37.9,
-    "pa": 29.4,
-    "passOff": 299.1,
-    "rushOff": 175.6,
-    "passDef": 281.7,
-    "rushDef": 143.8,
+    "record": "9-4",
+    "ppg": 38.7,
+    "pa": 29.6,
+    "passOff": 299.0,
+    "rushOff": 177.3,
+    "passDef": 298.0,
+    "rushDef": 141.8,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -27689,17 +28625,25 @@
         "teamScore": 16,
         "oppScore": 42,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Incarnate Word",
+        "teamScore": 48,
+        "oppScore": 32,
+        "result": "W"
       }
     ],
     "prevPpg": 42.3,
     "prevPa": 23.8,
-    "homePpg": 39.1,
-    "homePa": 22.1,
-    "homeGames": 7,
+    "homePpg": 40.2,
+    "homePa": 23.4,
+    "homeGames": 8,
     "awayPpg": 36.2,
     "awayPa": 39.6,
     "awayGames": 5,
-    "srs": -17.8
+    "srs": -15.7
   },
   "Montana State": {
     "league": "CFB",
@@ -27821,7 +28765,7 @@
     "awayPpg": 37.2,
     "awayPa": 18.2,
     "awayGames": 6,
-    "srs": -8.8
+    "srs": -7.5
   },
   "Morehead State": {
     "league": "CFB",
@@ -28292,19 +29236,19 @@
     "awayPpg": 23.8,
     "awayPa": 34.3,
     "awayGames": 6,
-    "srs": -38.7
+    "srs": -39.0
   },
   "North Dakota": {
     "league": "CFB",
     "conf": "MVFC",
     "division": "fcs",
-    "record": "8-4",
-    "ppg": 35.1,
-    "pa": 25.2,
-    "passOff": 247.6,
-    "rushOff": 185.7,
-    "passDef": 206.1,
-    "rushDef": 123.2,
+    "record": "9-4",
+    "ppg": 35.5,
+    "pa": 26.2,
+    "passOff": 246.7,
+    "rushOff": 196.4,
+    "passDef": 221.0,
+    "rushDef": 120.6,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -28404,17 +29348,25 @@
         "teamScore": 28,
         "oppScore": 23,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Idaho State",
+        "teamScore": 41,
+        "oppScore": 38,
+        "result": "W"
       }
     ],
     "prevPpg": 32.9,
     "prevPa": 19.9,
-    "homePpg": 42.8,
-    "homePa": 21.5,
-    "homeGames": 6,
+    "homePpg": 42.6,
+    "homePa": 23.9,
+    "homeGames": 7,
     "awayPpg": 27.3,
     "awayPa": 28.8,
     "awayGames": 6,
-    "srs": -12.0
+    "srs": -12.4
   },
   "Northern Colorado": {
     "league": "CFB",
@@ -28536,7 +29488,7 @@
     "awayPpg": 17.5,
     "awayPa": 31.2,
     "awayGames": 6,
-    "srs": -28.0
+    "srs": -26.6
   },
   "Northern Iowa": {
     "league": "CFB",
@@ -28885,7 +29837,7 @@
     "awayPpg": 24.1,
     "awayPa": 24.9,
     "awayGames": 7,
-    "srs": -32.4
+    "srs": -32.5
   },
   "Presbyterian": {
     "league": "CFB",
@@ -28999,7 +29951,7 @@
     "awayPpg": 17.2,
     "awayPa": 42.8,
     "awayGames": 6,
-    "srs": -50.3
+    "srs": -50.2
   },
   "Richmond": {
     "league": "CFB",
@@ -29121,7 +30073,7 @@
     "awayPpg": 16.0,
     "awayPa": 34.7,
     "awayGames": 6,
-    "srs": -41.1
+    "srs": -41.5
   },
   "Robert Morris": {
     "league": "CFB",
@@ -29706,7 +30658,7 @@
     "awayPpg": 25.7,
     "awayPa": 39.8,
     "awayGames": 6,
-    "srs": -40.2
+    "srs": -39.7
   },
   "Savannah State": {
     "league": "CFB",
@@ -29933,7 +30885,7 @@
     "awayPpg": 34.5,
     "awayPa": 23.0,
     "awayGames": 6,
-    "srs": -31.4
+    "srs": -31.5
   },
   "South Dakota": {
     "league": "CFB",
@@ -30055,7 +31007,7 @@
     "awayPpg": 28.2,
     "awayPa": 27.0,
     "awayGames": 6,
-    "srs": -10.3
+    "srs": -10.2
   },
   "South Dakota Mines": {
     "league": "CFB",
@@ -30174,13 +31126,13 @@
     "league": "CFB",
     "conf": "SWAC",
     "division": "fcs",
-    "record": "6-5",
-    "ppg": 28.3,
+    "record": "7-5",
+    "ppg": 28.5,
     "pa": 29.6,
-    "passOff": 157.7,
-    "rushOff": 216.9,
-    "passDef": 183.2,
-    "rushDef": 194.1,
+    "passOff": 164.5,
+    "rushOff": 222.0,
+    "passDef": 186.2,
+    "rushDef": 190.7,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -30272,17 +31224,25 @@
         "teamScore": 41,
         "oppScore": 28,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Grambling",
+        "teamScore": 31,
+        "oppScore": 29,
+        "result": "W"
       }
     ],
     "prevPpg": 18.6,
     "prevPa": 36.1,
-    "homePpg": 36.0,
-    "homePa": 26.4,
-    "homeGames": 5,
+    "homePpg": 35.2,
+    "homePa": 26.8,
+    "homeGames": 6,
     "awayPpg": 21.8,
     "awayPa": 32.3,
     "awayGames": 6,
-    "srs": -38.8
+    "srs": -39.0
   },
   "Southern Connecticut State": {
     "league": "CFB",
@@ -30509,7 +31469,7 @@
     "awayPpg": 25.6,
     "awayPa": 26.4,
     "awayGames": 7,
-    "srs": -24.0
+    "srs": -24.2
   },
   "Southern Utah": {
     "league": "CFB",
@@ -30631,7 +31591,7 @@
     "awayPpg": 28.0,
     "awayPa": 33.2,
     "awayGames": 6,
-    "srs": -25.2
+    "srs": -23.9
   },
   "Stephen F. Austin": {
     "league": "CFB",
@@ -30753,7 +31713,7 @@
     "awayPpg": 37.8,
     "awayPa": 14.8,
     "awayGames": 6,
-    "srs": -14.2
+    "srs": -14.5
   },
   "Stetson": {
     "league": "CFB",
@@ -30875,7 +31835,7 @@
     "awayPpg": 17.0,
     "awayPa": 50.3,
     "awayGames": 7,
-    "srs": -58.9
+    "srs": -58.7
   },
   "Stonehill": {
     "league": "CFB",
@@ -30997,7 +31957,7 @@
     "awayPpg": 18.0,
     "awayPa": 21.6,
     "awayGames": 7,
-    "srs": -40.7
+    "srs": -40.6
   },
   "Stony Brook": {
     "league": "CFB",
@@ -31119,7 +32079,7 @@
     "awayPpg": 27.4,
     "awayPa": 29.6,
     "awayGames": 7,
-    "srs": -35.0
+    "srs": -35.1
   },
   "St. Thomas (MN)": {
     "league": "CFB",
@@ -31241,19 +32201,19 @@
     "awayPpg": 21.8,
     "awayPa": 35.6,
     "awayGames": 5,
-    "srs": -36.3
+    "srs": -36.0
   },
   "Tennessee Tech": {
     "league": "CFB",
     "conf": "Southern",
     "division": "fcs",
-    "record": "9-3",
-    "ppg": 33.6,
-    "pa": 22.9,
-    "passOff": 267.3,
-    "rushOff": 121.2,
-    "passDef": 151.0,
-    "rushDef": 184.2,
+    "record": "10-3",
+    "ppg": 33.4,
+    "pa": 22.2,
+    "passOff": 272.5,
+    "rushOff": 118.6,
+    "passDef": 151.5,
+    "rushDef": 174.1,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -31353,13 +32313,21 @@
         "teamScore": 16,
         "oppScore": 34,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Dayton",
+        "teamScore": 31,
+        "oppScore": 13,
+        "result": "W"
       }
     ],
     "prevPpg": 37.5,
     "prevPa": 18.7,
-    "homePpg": 41.5,
-    "homePa": 20.0,
-    "homeGames": 6,
+    "homePpg": 40.0,
+    "homePa": 19.0,
+    "homeGames": 7,
     "awayPpg": 25.7,
     "awayPa": 25.8,
     "awayGames": 6,
@@ -31712,7 +32680,7 @@
     "awayPpg": 24.8,
     "awayPa": 32.8,
     "awayGames": 6,
-    "srs": -28.5
+    "srs": -27.3
   },
   "UT Martin": {
     "league": "CFB",
@@ -31834,7 +32802,7 @@
     "awayPpg": 25.3,
     "awayPa": 38.9,
     "awayGames": 7,
-    "srs": -33.3
+    "srs": -33.8
   },
   "UT Permian Basin": {
     "league": "CFB",
@@ -32182,7 +33150,7 @@
     "awayPpg": 26.5,
     "awayPa": 26.5,
     "awayGames": 6,
-    "srs": -31.6
+    "srs": -31.9
   },
   "Wagner": {
     "league": "CFB",
@@ -32304,19 +33272,19 @@
     "awayPpg": 18.1,
     "awayPa": 44.4,
     "awayGames": 7,
-    "srs": -49.3
+    "srs": -48.9
   },
   "Weber State": {
     "league": "CFB",
     "conf": "Big Sky",
     "division": "fcs",
-    "record": "8-4",
-    "ppg": 34.8,
-    "pa": 30.8,
-    "passOff": 246.8,
-    "rushOff": 176.3,
-    "passDef": 256.7,
-    "rushDef": 187.0,
+    "record": "9-4",
+    "ppg": 35.8,
+    "pa": 29.2,
+    "passOff": 262.4,
+    "rushOff": 174.9,
+    "passDef": 249.7,
+    "rushDef": 188.8,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -32416,17 +33384,25 @@
         "teamScore": 31,
         "oppScore": 24,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Western Illinois",
+        "teamScore": 48,
+        "oppScore": 10,
+        "result": "W"
       }
     ],
     "prevPpg": 23.1,
     "prevPa": 38.3,
-    "homePpg": 37.3,
-    "homePa": 24.8,
-    "homeGames": 6,
+    "homePpg": 38.9,
+    "homePa": 22.7,
+    "homeGames": 7,
     "awayPpg": 32.2,
     "awayPa": 36.8,
     "awayGames": 6,
-    "srs": -20.8
+    "srs": -17.6
   },
   "Western Carolina": {
     "league": "CFB",
@@ -32554,13 +33530,13 @@
     "league": "CFB",
     "conf": "OVC",
     "division": "fcs",
-    "record": "8-4",
-    "ppg": 37.3,
-    "pa": 22.8,
-    "passOff": 229.5,
-    "rushOff": 231.5,
-    "passDef": 173.9,
-    "rushDef": 100.2,
+    "record": "8-5",
+    "ppg": 35.2,
+    "pa": 24.7,
+    "passOff": 224.6,
+    "rushOff": 229.8,
+    "passDef": 195.2,
+    "rushDef": 104.6,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -32660,6 +33636,14 @@
         "teamScore": 41,
         "oppScore": 7,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Weber State",
+        "teamScore": 10,
+        "oppScore": 48,
+        "result": "L"
       }
     ],
     "prevPpg": 23.1,
@@ -32667,10 +33651,10 @@
     "homePpg": 43.7,
     "homePa": 18.2,
     "homeGames": 6,
-    "awayPpg": 31.0,
-    "awayPa": 27.3,
-    "awayGames": 6,
-    "srs": -20.6
+    "awayPpg": 28.0,
+    "awayPa": 30.3,
+    "awayGames": 7,
+    "srs": -23.0
   },
   "West Florida": {
     "league": "CFB",
@@ -32776,7 +33760,7 @@
     "awayPpg": 21.2,
     "awayPa": 21.0,
     "awayGames": 6,
-    "srs": -30.3
+    "srs": -30.4
   },
   "West Virginia State": {
     "league": "CFB",
@@ -33011,7 +33995,7 @@
     "awayPpg": 15.8,
     "awayPa": 34.3,
     "awayGames": 6,
-    "srs": -46.2
+    "srs": -46.5
   },
   "Winona State": {
     "league": "CFB",
@@ -33575,8 +34559,8 @@
     "league": "CFB",
     "conf": "Centennial",
     "division": "fcs",
-    "record": "8-2",
-    "ppg": 33.5,
+    "record": "8-3",
+    "ppg": 32.0,
     "pa": 20.6,
     "passOff": 140.0,
     "rushOff": 125.0,
@@ -33665,6 +34649,14 @@
         "teamScore": 34,
         "oppScore": 28,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Utica",
+        "teamScore": 17,
+        "oppScore": 21,
+        "result": "L"
       }
     ],
     "prevPpg": 31.5,
@@ -33672,9 +34664,9 @@
     "homePpg": 37.6,
     "homePa": 16.8,
     "homeGames": 5,
-    "awayPpg": 29.4,
-    "awayPa": 24.4,
-    "awayGames": 5
+    "awayPpg": 27.3,
+    "awayPa": 23.8,
+    "awayGames": 6
   },
   "Franklin": {
     "league": "CFB",
@@ -33785,13 +34777,13 @@
     "league": "CFB",
     "conf": "Southland",
     "division": "fcs",
-    "record": "8-4",
-    "ppg": 41.1,
-    "pa": 23.6,
-    "passOff": 295.8,
-    "rushOff": 182.2,
-    "passDef": 202.1,
-    "rushDef": 145.0,
+    "record": "8-5",
+    "ppg": 40.4,
+    "pa": 25.5,
+    "passOff": 311.1,
+    "rushOff": 177.3,
+    "passDef": 209.5,
+    "rushDef": 149.1,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -33891,6 +34883,14 @@
         "teamScore": 66,
         "oppScore": 3,
         "result": "W"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-29",
+        "opp": "Montana",
+        "teamScore": 32,
+        "oppScore": 48,
+        "result": "L"
       }
     ],
     "prevPpg": 25.7,
@@ -33898,10 +34898,10 @@
     "homePpg": 48.8,
     "homePa": 16.2,
     "homeGames": 6,
-    "awayPpg": 33.3,
-    "awayPa": 31.0,
-    "awayGames": 6,
-    "srs": -19.4
+    "awayPpg": 33.1,
+    "awayPa": 33.4,
+    "awayGames": 7,
+    "srs": -20.4
   },
   "Lincoln (PA)": {
     "league": "CFB",
@@ -34346,7 +35346,7 @@
     "awayPpg": 23.0,
     "awayPa": 28.2,
     "awayGames": 6,
-    "srs": -43.9
+    "srs": -43.8
   },
   "Virginia State": {
     "league": "CFB",
@@ -34777,7 +35777,7 @@
     "awayPpg": 27.6,
     "awayPa": 27.8,
     "awayGames": 5,
-    "srs": -30.9
+    "srs": -31.1
   },
   "Dartmouth": {
     "league": "CFB",
@@ -34883,19 +35883,19 @@
     "awayPpg": 18.6,
     "awayPa": 22.2,
     "awayGames": 5,
-    "srs": -31.2
+    "srs": -31.3
   },
   "Harvard": {
     "league": "CFB",
     "conf": "Ivy",
     "division": "fcs",
-    "record": "8-2",
-    "ppg": 27.7,
-    "pa": 14.5,
-    "passOff": 226.5,
-    "rushOff": 156.8,
-    "passDef": 141.7,
-    "rushDef": 138.7,
+    "record": "9-2",
+    "ppg": 28.9,
+    "pa": 16.3,
+    "passOff": 222.6,
+    "rushOff": 165.9,
+    "passDef": 152.4,
+    "rushDef": 136.0,
     "to": 0,
     "ats": "",
     "wk1": true,
@@ -34979,6 +35979,14 @@
         "teamScore": 17,
         "oppScore": 20,
         "result": "L"
+      },
+      {
+        "week": 13,
+        "date": "2026-11-28",
+        "opp": "Monmouth",
+        "teamScore": 41,
+        "oppScore": 34,
+        "result": "W"
       }
     ],
     "prevPpg": 36.5,
@@ -34986,10 +35994,10 @@
     "homePpg": 27.8,
     "homePa": 10.2,
     "homeGames": 5,
-    "awayPpg": 27.6,
-    "awayPa": 18.8,
-    "awayGames": 5,
-    "srs": -21.3
+    "awayPpg": 29.8,
+    "awayPa": 21.3,
+    "awayGames": 6,
+    "srs": -21.4
   },
   "Princeton": {
     "league": "CFB",
@@ -35621,7 +36629,7 @@
     "awayPpg": 16.0,
     "awayPa": 16.4,
     "awayGames": 5,
-    "srs": -36.1
+    "srs": -36.2
   },
   "Tuskegee": {
     "league": "CFB",
@@ -35840,7 +36848,7 @@
     "awayPpg": 26.0,
     "awayPa": 23.0,
     "awayGames": 5,
-    "srs": -28.4
+    "srs": -28.5
   },
   "West Alabama": {
     "league": "CFB",

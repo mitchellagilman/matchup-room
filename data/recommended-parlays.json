@@ -3587,7 +3587,7 @@
           "direction": null,
           "_away": "Baylor",
           "_home": "Houston",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "CFB",
             "type": "ml",
@@ -3610,7 +3610,7 @@
           "direction": null,
           "_away": "Arizona State",
           "_home": "Arizona",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "CFB",
             "type": "spread",
@@ -3633,7 +3633,7 @@
           "direction": null,
           "_away": "Oklahoma",
           "_home": "Missouri",
-          "status": "pending",
+          "status": "miss",
           "meta": {
             "league": "CFB",
             "type": "spread",
@@ -3649,10 +3649,11 @@
       "combined_odds": 479,
       "strength": "Medium",
       "date_logged": "2026-11-28",
-      "status": "pending",
-      "graded_date": null,
+      "status": "miss",
+      "graded_date": "2026-11-29",
       "rank": 1,
-      "id": "PAR|CFB|CFB Week 14|sides|Sides A"
+      "id": "PAR|CFB|CFB Week 14|sides|Sides A",
+      "profit_units": -1.0
     },
     {
       "league": "CFB",
@@ -3858,7 +3859,7 @@
           "direction": "over",
           "_away": "USC",
           "_home": "UCLA",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "CFB",
             "type": "total",
@@ -3881,7 +3882,7 @@
           "direction": "over",
           "_away": "Louisville",
           "_home": "Kentucky",
-          "status": "pending",
+          "status": "miss",
           "meta": {
             "league": "CFB",
             "type": "total",
@@ -3904,7 +3905,7 @@
           "direction": "over",
           "_away": "Oklahoma",
           "_home": "Missouri",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "CFB",
             "type": "total",
@@ -3920,10 +3921,11 @@
       "combined_odds": 618,
       "strength": "Lean",
       "date_logged": "2026-11-28",
-      "status": "pending",
-      "graded_date": null,
+      "status": "miss",
+      "graded_date": "2026-11-29",
       "rank": 4,
-      "id": "PAR|CFB|CFB Week 14|totals|Totals B"
+      "id": "PAR|CFB|CFB Week 14|totals|Totals B",
+      "profit_units": -1.0
     },
     {
       "league": "CFB",
@@ -3944,7 +3946,7 @@
           "direction": null,
           "_away": "Cincinnati",
           "_home": "BYU",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "CFB",
             "type": "spread",
@@ -3967,7 +3969,7 @@
           "direction": null,
           "_away": "Tennessee",
           "_home": "Vanderbilt",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "CFB",
             "type": "spread",
@@ -3990,7 +3992,7 @@
           "direction": null,
           "_away": "Liberty",
           "_home": "Missouri State",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "CFB",
             "type": "spread",
@@ -4006,11 +4008,12 @@
       "combined_odds": 638,
       "strength": "Lean",
       "date_logged": "2026-11-28",
-      "status": "pending",
-      "graded_date": null,
+      "status": "hit",
+      "graded_date": "2026-11-29",
       "rank": 5,
-      "id": "PAR|CFB|CFB Week 14|sides|Sides B"
+      "id": "PAR|CFB|CFB Week 14|sides|Sides B",
+      "profit_units": 6.38
     }
   ],
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
