@@ -8766,7 +8766,7 @@
         "rushYds": 0,
         "receptions": 4.0,
         "recYds": 62.0,
-        "tds": 0.0
+        "tds": 1.0
       }
     ]
   },
@@ -32120,7 +32120,7 @@
     ]
   },
   "London Montgomery": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Florida",
     "league": "CFB",
     "games": [
@@ -35427,8 +35427,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 1.0,
-        "recYds": 6.0,
+        "receptions": 2.0,
+        "recYds": 81.0,
         "tds": 0.0
       },
       {
@@ -35436,8 +35436,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 2.0,
-        "recYds": 81.0,
+        "receptions": 1.0,
+        "recYds": 6.0,
         "tds": 0.0
       },
       {
@@ -35834,7 +35834,7 @@
         "passYds": 0,
         "rushYds": 0,
         "receptions": 3.0,
-        "recYds": 24.0,
+        "recYds": 12.0,
         "tds": 0.0
       },
       {
@@ -35843,7 +35843,7 @@
         "passYds": 0,
         "rushYds": 0,
         "receptions": 3.0,
-        "recYds": 12.0,
+        "recYds": 24.0,
         "tds": 0.0
       },
       {
@@ -35912,8 +35912,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 1.0,
-        "recYds": 22.0,
+        "receptions": 2.0,
+        "recYds": 57.0,
         "tds": 0.0
       },
       {
@@ -35921,8 +35921,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 2.0,
-        "recYds": 57.0,
+        "receptions": 1.0,
+        "recYds": 22.0,
         "tds": 0.0
       },
       {
@@ -38318,8 +38318,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 17.0,
-        "receptions": 0,
-        "recYds": 0,
+        "receptions": 1.0,
+        "recYds": 5.0,
         "tds": 0.0
       }
     ]
@@ -40360,7 +40360,7 @@
     ]
   },
   "Sawyer Anderson": {
-    "pos": "QB",
+    "pos": "RB",
     "team": "Arizona",
     "league": "CFB",
     "games": [
@@ -41407,7 +41407,7 @@
     ]
   },
   "Richard Young": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Colorado",
     "league": "CFB",
     "games": [
@@ -54022,6 +54022,15 @@
         "receptions": 1.0,
         "recYds": 6.0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
+        "receptions": 0.0,
+        "recYds": 19.0,
+        "tds": 0.0
       }
     ]
   },
@@ -59806,7 +59815,7 @@
     ]
   },
   "Daniel Hill": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Alabama",
     "league": "CFB",
     "games": [
@@ -60000,7 +60009,7 @@
     ]
   },
   "Kevin Riley": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Alabama",
     "league": "CFB",
     "games": [
@@ -62712,18 +62721,18 @@
         "date": "2026-wk12",
         "opp": "",
         "passYds": 0,
-        "rushYds": 24.0,
-        "receptions": 2.0,
-        "recYds": 17.0,
+        "rushYds": 0,
+        "receptions": 0,
+        "recYds": 0,
         "tds": 0.0
       },
       {
         "date": "2026-wk12",
         "opp": "",
         "passYds": 0,
-        "rushYds": 0,
-        "receptions": 0,
-        "recYds": 0,
+        "rushYds": 24.0,
+        "receptions": 2.0,
+        "recYds": 17.0,
         "tds": 0.0
       }
     ]
@@ -67038,7 +67047,7 @@
     ]
   },
   "Derrick Davis Jr.": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Western Carolina",
     "league": "CFB",
     "games": [
@@ -68125,7 +68134,7 @@
     "games": []
   },
   "Peter Costelli": {
-    "pos": "QB",
+    "pos": "RB",
     "team": "Middle Tennessee",
     "league": "CFB",
     "games": [
@@ -74491,7 +74500,7 @@
     ]
   },
   "Talyn Shettron": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Louisiana Tech",
     "league": "CFB",
     "games": [
@@ -76081,15 +76090,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2026-wk1",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 2.0,
-        "receptions": 2.0,
-        "recYds": 8.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk2",
         "opp": "",
         "passYds": 0,
@@ -76168,6 +76168,15 @@
         "rushYds": 0,
         "receptions": 5.0,
         "recYds": 33.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
+        "receptions": 2.0,
+        "recYds": 7.0,
         "tds": 0.0
       }
     ]
@@ -82431,7 +82440,7 @@
     ]
   },
   "Javen Jacobs": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Utah State",
     "league": "CFB",
     "games": [
@@ -85636,18 +85645,18 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 6.0,
-        "recYds": 149.0,
-        "tds": 1.0
+        "receptions": 4.0,
+        "recYds": 36.0,
+        "tds": 0.0
       },
       {
         "date": "2026-wk1",
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 4.0,
-        "recYds": 36.0,
-        "tds": 0.0
+        "receptions": 6.0,
+        "recYds": 149.0,
+        "tds": 1.0
       },
       {
         "date": "2026-wk3",
@@ -88725,7 +88734,7 @@
     ]
   },
   "Caden Veltkamp": {
-    "pos": "QB",
+    "pos": "RB",
     "team": "Florida Atlantic",
     "league": "CFB",
     "games": [
@@ -91946,7 +91955,7 @@
     ]
   },
   "Jaquaize Pettaway": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "East Carolina",
     "league": "CFB",
     "games": [
@@ -96660,6 +96669,15 @@
         "rushYds": 0,
         "receptions": 2.0,
         "recYds": 5.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
+        "receptions": 2.0,
+        "recYds": 11.0,
         "tds": 0.0
       }
     ]
@@ -102058,8 +102076,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 15.0,
-        "receptions": 3.0,
-        "recYds": 17.0,
+        "receptions": 2.0,
+        "recYds": 12.0,
         "tds": 0.0
       }
     ]
@@ -102281,6 +102299,15 @@
         "opp": "",
         "passYds": 144.0,
         "rushYds": -11.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 71.0,
+        "rushYds": -7.0,
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
@@ -104795,7 +104822,7 @@
     ]
   },
   "Sergio Snider": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Louisiana Tech",
     "league": "CFB",
     "games": [
@@ -105583,7 +105610,7 @@
         "date": "2026-wk12",
         "opp": "",
         "passYds": 0,
-        "rushYds": 3.0,
+        "rushYds": 0,
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
@@ -105592,7 +105619,7 @@
         "date": "2026-wk12",
         "opp": "",
         "passYds": 0,
-        "rushYds": 0,
+        "rushYds": 3.0,
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
@@ -119116,15 +119143,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2025-wk7",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 2.0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0.0
-      },
-      {
         "date": "2025-wk8",
         "opp": "",
         "passYds": 0,
@@ -119201,6 +119219,15 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 60.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 2.0,
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
@@ -121996,7 +122023,7 @@
     "games": []
   },
   "Jack Layne": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "New Mexico",
     "league": "CFB",
     "games": [
@@ -129356,7 +129383,7 @@
     ]
   },
   "Taco Dowler": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Montana State",
     "league": "CFB",
     "games": [
@@ -140714,20 +140741,20 @@
       {
         "date": "2026-wk12",
         "opp": "",
-        "passYds": 240.0,
-        "rushYds": -9.0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 1.0
-      },
-      {
-        "date": "2026-wk12",
-        "opp": "",
         "passYds": 0,
         "rushYds": 0,
         "receptions": 6.0,
         "recYds": 95.0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk12",
+        "opp": "",
+        "passYds": 240.0,
+        "rushYds": -9.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 1.0
       },
       {
         "date": "2026-wk13",
@@ -141925,15 +141952,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2026-wk1",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 0,
-        "receptions": 3.0,
-        "recYds": 7.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk3",
         "opp": "",
         "passYds": 0,
@@ -142013,6 +142031,15 @@
         "receptions": 3.0,
         "recYds": 20.0,
         "tds": 2.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
+        "receptions": 1.0,
+        "recYds": 12.0,
+        "tds": 0.0
       }
     ]
   },
@@ -145041,10 +145068,10 @@
         "date": "2026-wk1",
         "opp": "",
         "passYds": 0,
-        "rushYds": 57.0,
-        "receptions": 4.0,
-        "recYds": 40.0,
-        "tds": 0.0
+        "rushYds": 26.0,
+        "receptions": 2.0,
+        "recYds": 0.0,
+        "tds": 1.0
       },
       {
         "date": "2026-wk2",
@@ -150938,15 +150965,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2025-wk13",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 114.0,
-        "receptions": 2.0,
-        "recYds": 24.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk1",
         "opp": "",
         "passYds": 0,
@@ -151023,6 +151041,15 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 28.0,
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
@@ -151443,18 +151470,18 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 1.0,
-        "recYds": 17.0,
-        "tds": 0.0
+        "receptions": 5.0,
+        "recYds": 47.0,
+        "tds": 1.0
       },
       {
         "date": "2026-wk1",
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 5.0,
-        "recYds": 47.0,
-        "tds": 1.0
+        "receptions": 1.0,
+        "recYds": 17.0,
+        "tds": 0.0
       },
       {
         "date": "2026-wk2",
@@ -160846,8 +160873,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 2.0,
-        "recYds": 35.0,
+        "receptions": 0,
+        "recYds": 0,
         "tds": 0.0
       },
       {
@@ -160855,8 +160882,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 0,
-        "recYds": 0,
+        "receptions": 2.0,
+        "recYds": 35.0,
         "tds": 0.0
       }
     ]
@@ -170873,20 +170900,20 @@
       {
         "date": "2026-wk1",
         "opp": "",
-        "passYds": 259.0,
-        "rushYds": 82.0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 2.0
-      },
-      {
-        "date": "2026-wk1",
-        "opp": "",
         "passYds": 138.0,
         "rushYds": 21.0,
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk1",
+        "opp": "",
+        "passYds": 259.0,
+        "rushYds": 82.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 2.0
       },
       {
         "date": "2026-wk2",
@@ -180302,20 +180329,20 @@
       {
         "date": "2026-wk9",
         "opp": "",
-        "passYds": 18.0,
-        "rushYds": 0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk9",
-        "opp": "",
         "passYds": 0,
         "rushYds": 0,
         "receptions": 4.0,
         "recYds": 58.0,
         "tds": 1.0
+      },
+      {
+        "date": "2026-wk9",
+        "opp": "",
+        "passYds": 18.0,
+        "rushYds": 0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
       },
       {
         "date": "2026-wk10",
@@ -180358,8 +180385,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 0,
-        "recYds": 0,
+        "receptions": 1.0,
+        "recYds": 12.0,
         "tds": 0.0
       },
       {
@@ -180367,8 +180394,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 1.0,
-        "recYds": 12.0,
+        "receptions": 0,
+        "recYds": 0,
         "tds": 0.0
       }
     ]
@@ -183691,7 +183718,7 @@
     ]
   },
   "Tristen Kenan": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Towson",
     "league": "CFB",
     "games": [
@@ -189194,7 +189221,7 @@
         "passYds": 0,
         "rushYds": 0,
         "receptions": 3.0,
-        "recYds": 40.0,
+        "recYds": 39.0,
         "tds": 0.0
       },
       {
@@ -189203,7 +189230,7 @@
         "passYds": 0,
         "rushYds": 0,
         "receptions": 3.0,
-        "recYds": 39.0,
+        "recYds": 40.0,
         "tds": 0.0
       },
       {
@@ -209075,7 +209102,7 @@
     ]
   },
   "Sekou Kamau": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Wagner",
     "league": "CFB",
     "games": [
@@ -216001,7 +216028,7 @@
     ]
   },
   "Deshaun Buchanan": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "New Mexico",
     "league": "CFB",
     "games": [
@@ -218280,7 +218307,7 @@
     "games": []
   },
   "Scottre Humphrey": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "New Mexico",
     "league": "CFB",
     "games": [
@@ -224688,15 +224715,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2026-wk1",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 0,
-        "receptions": 3.0,
-        "recYds": 46.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk2",
         "opp": "",
         "passYds": 0,
@@ -224775,6 +224793,15 @@
         "rushYds": 0,
         "receptions": 2.0,
         "recYds": 28.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
+        "receptions": 3.0,
+        "recYds": 29.0,
         "tds": 0.0
       }
     ]
@@ -227831,19 +227858,19 @@
         "date": "2025-wk9",
         "opp": "",
         "passYds": 0,
-        "rushYds": 0,
-        "receptions": 1.0,
-        "recYds": 5.0,
-        "tds": 0.0
+        "rushYds": 62.0,
+        "receptions": 3.0,
+        "recYds": 50.0,
+        "tds": 1.0
       },
       {
         "date": "2025-wk9",
         "opp": "",
         "passYds": 0,
-        "rushYds": 62.0,
-        "receptions": 3.0,
-        "recYds": 50.0,
-        "tds": 1.0
+        "rushYds": 0,
+        "receptions": 1.0,
+        "recYds": 5.0,
+        "tds": 0.0
       },
       {
         "date": "2025-wk10",
@@ -230970,8 +230997,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 2.0,
-        "recYds": 28.0,
+        "receptions": 1.0,
+        "recYds": 12.0,
         "tds": 0.0
       },
       {
@@ -230979,8 +231006,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 1.0,
-        "recYds": 12.0,
+        "receptions": 2.0,
+        "recYds": 28.0,
         "tds": 0.0
       },
       {
@@ -231355,7 +231382,7 @@
         "date": "2026-wk13",
         "opp": "",
         "passYds": 0,
-        "rushYds": 1.0,
+        "rushYds": 6.0,
         "receptions": 1.0,
         "recYds": 4.0,
         "tds": 0.0
@@ -238641,42 +238668,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2025-wk8",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 0.0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk9",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk12",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 2.0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk1",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 121.0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 2.0
-      },
-      {
         "date": "2026-wk1",
         "opp": "",
         "passYds": 0,
@@ -238729,6 +238720,42 @@
         "receptions": 0,
         "recYds": 0,
         "tds": 1.0
+      },
+      {
+        "date": "2026-wk8",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 121.0,
+        "receptions": 1.0,
+        "recYds": 1.0,
+        "tds": 1.0
+      },
+      {
+        "date": "2026-wk9",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 123.0,
+        "receptions": 2.0,
+        "recYds": 26.0,
+        "tds": 1.0
+      },
+      {
+        "date": "2026-wk10",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 89.0,
+        "receptions": 1.0,
+        "recYds": 9.0,
+        "tds": 1.0
+      },
+      {
+        "date": "2026-wk11",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 62.0,
+        "receptions": 4.0,
+        "recYds": 43.0,
+        "tds": 0.0
       }
     ]
   },
@@ -241655,15 +241682,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2026-wk2",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 53.0,
-        "receptions": 2.0,
-        "recYds": 7.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk3",
         "opp": "",
         "passYds": 0,
@@ -241740,6 +241758,15 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 57.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 133.0,
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
@@ -253209,18 +253236,18 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0
+        "receptions": 5.0,
+        "recYds": 72.0,
+        "tds": 0.0
       },
       {
         "date": "2025-wk10",
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 5.0,
-        "recYds": 72.0,
-        "tds": 0.0
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0
       },
       {
         "date": "2025-wk11",
@@ -270431,15 +270458,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2026-wk2",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": -8.0,
-        "receptions": 2.0,
-        "recYds": 8.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk3",
         "opp": "",
         "passYds": 0,
@@ -270518,6 +270536,15 @@
         "rushYds": 2.0,
         "receptions": 2.0,
         "recYds": 20.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
+        "receptions": 0,
+        "recYds": 0,
         "tds": 0.0
       }
     ]
@@ -275582,7 +275609,7 @@
     ]
   },
   "Derrick Gurley": {
-    "pos": "QB",
+    "pos": "WR",
     "team": "William & Mary",
     "league": "CFB",
     "games": [
@@ -277690,7 +277717,7 @@
     ]
   },
   "Matt Morad": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Wagner",
     "league": "CFB",
     "games": [
@@ -296518,15 +296545,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2026-wk2",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 72.0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk3",
         "opp": "",
         "passYds": 0,
@@ -296606,6 +296624,15 @@
         "receptions": 1.0,
         "recYds": 1.0,
         "tds": 1.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 41.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
       }
     ]
   },
@@ -300568,6 +300595,15 @@
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
       }
     ]
   },
@@ -302872,7 +302908,7 @@
     "games": []
   },
   "Trey Burke": {
-    "pos": "RB",
+    "pos": "QB",
     "team": "East Carolina",
     "league": "CFB",
     "games": [
@@ -304875,6 +304911,15 @@
         "rushYds": 1.0,
         "receptions": 2.0,
         "recYds": 19.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 1.0,
+        "receptions": 0,
+        "recYds": 0,
         "tds": 0.0
       }
     ]
@@ -316976,7 +317021,7 @@
     ]
   },
   "Michael Dellumo": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Butler",
     "league": "CFB",
     "games": [
@@ -318814,15 +318859,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2025-wk12",
-        "opp": "",
-        "passYds": 59.0,
-        "rushYds": 35.0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 1.0
-      },
-      {
         "date": "2025-wk13",
         "opp": "",
         "passYds": 45.0,
@@ -318902,6 +318938,15 @@
         "receptions": 0,
         "recYds": 0,
         "tds": 3.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 26.0,
+        "rushYds": 112.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 1.0
       }
     ]
   },
@@ -332386,8 +332431,8 @@
         "passYds": 0,
         "rushYds": 0,
         "receptions": 1.0,
-        "recYds": 2.0,
-        "tds": 1.0
+        "recYds": 37.0,
+        "tds": 0.0
       },
       {
         "date": "2026-wk1",
@@ -332395,8 +332440,8 @@
         "passYds": 0,
         "rushYds": 0,
         "receptions": 1.0,
-        "recYds": 37.0,
-        "tds": 0.0
+        "recYds": 2.0,
+        "tds": 1.0
       },
       {
         "date": "2026-wk4",
@@ -339898,20 +339943,20 @@
       {
         "date": "2026-wk1",
         "opp": "",
-        "passYds": 90.0,
-        "rushYds": -2.0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk1",
-        "opp": "",
         "passYds": 305.0,
         "rushYds": -10.0,
         "receptions": 0,
         "recYds": 0,
         "tds": 3.0
+      },
+      {
+        "date": "2026-wk1",
+        "opp": "",
+        "passYds": 90.0,
+        "rushYds": -2.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
       },
       {
         "date": "2026-wk2",
@@ -340205,7 +340250,7 @@
     "games": []
   },
   "Cortez Stone": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Eastern Kentucky",
     "league": "CFB",
     "games": [
@@ -340213,18 +340258,18 @@
         "date": "2026-wk1",
         "opp": "",
         "passYds": 0,
-        "rushYds": 58.0,
-        "receptions": 2.0,
-        "recYds": 7.0,
+        "rushYds": 19.0,
+        "receptions": 0,
+        "recYds": 0,
         "tds": 0.0
       },
       {
         "date": "2026-wk1",
         "opp": "",
         "passYds": 0,
-        "rushYds": 19.0,
-        "receptions": 0,
-        "recYds": 0,
+        "rushYds": 58.0,
+        "receptions": 2.0,
+        "recYds": 7.0,
         "tds": 0.0
       },
       {
@@ -346935,7 +346980,7 @@
         "passYds": 0,
         "rushYds": 0,
         "receptions": 3.0,
-        "recYds": 42.0,
+        "recYds": 40.0,
         "tds": 0.0
       },
       {
@@ -353908,6 +353953,15 @@
         "receptions": 2.0,
         "recYds": 35.0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
       }
     ]
   },
@@ -353964,6 +354018,15 @@
         "opp": "",
         "passYds": 171.0,
         "rushYds": -3.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 18.0,
+        "rushYds": 4.0,
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
@@ -357575,15 +357638,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2026-wk2",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 11.0,
-        "receptions": 1.0,
-        "recYds": 1.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk3",
         "opp": "",
         "passYds": 0,
@@ -357662,6 +357716,15 @@
         "rushYds": 25.0,
         "receptions": 1.0,
         "recYds": 0.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 13.0,
+        "receptions": 1.0,
+        "recYds": 2.0,
         "tds": 0.0
       }
     ]
@@ -357750,6 +357813,15 @@
         "rushYds": 0,
         "receptions": 3.0,
         "recYds": 42.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
+        "receptions": 1.0,
+        "recYds": 16.0,
         "tds": 0.0
       }
     ]
@@ -359306,7 +359378,7 @@
     ]
   },
   "Leonard Farrow": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Florida Atlantic",
     "league": "CFB",
     "games": [
@@ -360872,7 +360944,7 @@
       {
         "date": "2026-wk13",
         "opp": "",
-        "passYds": 122.0,
+        "passYds": 106.0,
         "rushYds": 18.0,
         "receptions": 0,
         "recYds": 0,
@@ -364360,7 +364432,7 @@
     "games": []
   },
   "Riley Warzynski": {
-    "pos": "QB",
+    "pos": "RB",
     "team": "Drake",
     "league": "CFB",
     "games": [
@@ -366472,7 +366544,7 @@
         "passYds": 0,
         "rushYds": 0,
         "receptions": 1.0,
-        "recYds": 39.0,
+        "recYds": 12.0,
         "tds": 0.0
       },
       {
@@ -366481,7 +366553,7 @@
         "passYds": 0,
         "rushYds": 0,
         "receptions": 1.0,
-        "recYds": 12.0,
+        "recYds": 39.0,
         "tds": 0.0
       },
       {
@@ -367034,7 +367106,7 @@
     ]
   },
   "Corey Rideout": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Maine",
     "league": "CFB",
     "games": [
@@ -367974,7 +368046,7 @@
     ]
   },
   "Ferrari Miller": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Idaho",
     "league": "CFB",
     "games": [
@@ -370079,7 +370151,7 @@
     ]
   },
   "Xavier Pugh": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Towson",
     "league": "CFB",
     "games": [
@@ -382437,7 +382509,7 @@
     "games": []
   },
   "Aaron Frye": {
-    "pos": "RB",
+    "pos": "QB",
     "team": "Alabama State",
     "league": "CFB",
     "games": [
@@ -391284,7 +391356,7 @@
     ]
   },
   "DJ McKinney": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Tulsa",
     "league": "CFB",
     "games": [
@@ -402344,15 +402416,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2026-wk1",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk2",
         "opp": "",
         "passYds": 0,
@@ -402426,6 +402489,15 @@
       },
       {
         "date": "2026-wk12",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
@@ -409038,18 +409110,18 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0.0
+        "receptions": 2.0,
+        "recYds": 6.0,
+        "tds": 1.0
       },
       {
         "date": "2025-wk6",
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 2.0,
-        "recYds": 6.0,
-        "tds": 1.0
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
       },
       {
         "date": "2025-wk8",
@@ -422425,8 +422497,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 3.0,
-        "recYds": 27.0,
+        "receptions": 0,
+        "recYds": 0,
         "tds": 0.0
       },
       {
@@ -422434,8 +422506,8 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 0,
-        "receptions": 0,
-        "recYds": 0,
+        "receptions": 3.0,
+        "recYds": 27.0,
         "tds": 0.0
       },
       {
@@ -428539,7 +428611,7 @@
     ]
   },
   "Damon Bankston": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "New Mexico",
     "league": "CFB",
     "games": [
@@ -428636,7 +428708,7 @@
     ]
   },
   "Keagan Johnson": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "New Mexico",
     "league": "CFB",
     "games": [
@@ -434876,7 +434948,7 @@
     ]
   },
   "Floyd Chalk IV": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "San Jos\u00e9 State",
     "league": "CFB",
     "games": [
@@ -437444,7 +437516,7 @@
     ]
   },
   "Germie Bernard": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Alabama",
     "league": "CFB",
     "games": [
@@ -447423,6 +447495,15 @@
         "opp": "",
         "passYds": 0,
         "rushYds": 10.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0.0,
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
@@ -457812,7 +457893,7 @@
     ]
   },
   "John Gentry": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "UT Martin",
     "league": "CFB",
     "games": [
@@ -465301,7 +465382,7 @@
     ]
   },
   "Ryan Morrow": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Alabama A&M",
     "league": "CFB",
     "games": [
@@ -465398,7 +465479,7 @@
     ]
   },
   "Isaiah Nwokenkwo": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Alabama A&M",
     "league": "CFB",
     "games": [
@@ -466806,7 +466887,7 @@
     ]
   },
   "Tre Bradford": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Grambling",
     "league": "CFB",
     "games": [
@@ -490971,7 +491052,7 @@
     ]
   },
   "Hank Gibbs": {
-    "pos": "QB",
+    "pos": "RB",
     "team": "Northern Colorado",
     "league": "CFB",
     "games": [
@@ -492612,7 +492693,7 @@
     ]
   },
   "Julius Davis": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Houston Christian",
     "league": "CFB",
     "games": [
@@ -492709,7 +492790,7 @@
     ]
   },
   "Chris Long": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Montana State",
     "league": "CFB",
     "games": [
@@ -498306,7 +498387,7 @@
     ]
   },
   "Coleby Hamm": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "McNeese",
     "league": "CFB",
     "games": [
@@ -498403,7 +498484,7 @@
     ]
   },
   "Trevonte' Citizen": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "McNeese",
     "league": "CFB",
     "games": [
@@ -498755,7 +498836,7 @@
     ]
   },
   "Bryce Strong": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "McNeese",
     "league": "CFB",
     "games": [
@@ -502927,10 +503008,10 @@
         "date": "2026-wk1",
         "opp": "",
         "passYds": 0,
-        "rushYds": 38.0,
+        "rushYds": 70.0,
         "receptions": 1.0,
-        "recYds": 1.0,
-        "tds": 0.0
+        "recYds": -1.0,
+        "tds": 1.0
       },
       {
         "date": "2026-wk2",
@@ -504887,15 +504968,6 @@
         "tds": 0.0
       },
       {
-        "date": "2026-wk3",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 0,
-        "receptions": 0,
-        "recYds": 0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk4",
         "opp": "",
         "passYds": 0,
@@ -504963,6 +505035,15 @@
         "opp": "",
         "passYds": 10.0,
         "rushYds": -2.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
         "receptions": 0,
         "recYds": 0,
         "tds": 0.0
@@ -507779,15 +507860,6 @@
     "league": "CFB",
     "games": [
       {
-        "date": "2025-wk4",
-        "opp": "",
-        "passYds": 0,
-        "rushYds": 0,
-        "receptions": 3.0,
-        "recYds": 26.0,
-        "tds": 0.0
-      },
-      {
         "date": "2025-wk5",
         "opp": "",
         "passYds": 0,
@@ -507866,6 +507938,15 @@
         "rushYds": 0,
         "receptions": 1.0,
         "recYds": 6.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": 0,
+        "receptions": 1.0,
+        "recYds": 12.0,
         "tds": 0.0
       }
     ]
@@ -531614,7 +531695,7 @@
     ]
   },
   "Elijah Stephens": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Savannah State",
     "league": "CFB",
     "games": [
@@ -531646,7 +531727,7 @@
     ]
   },
   "Kendarius Brown": {
-    "pos": "WR",
+    "pos": "RB",
     "team": "Savannah State",
     "league": "CFB",
     "games": [
@@ -539765,7 +539846,7 @@
     ]
   },
   "Miles Davis": {
-    "pos": "RB",
+    "pos": "WR",
     "team": "Utah State",
     "league": "CFB",
     "games": [
@@ -554394,6 +554475,38 @@
         "rushYds": 0,
         "receptions": 1.0,
         "recYds": 2.0,
+        "tds": 0.0
+      }
+    ]
+  },
+  "Peyton Miller": {
+    "pos": "RB",
+    "team": "Massachusetts",
+    "league": "CFB",
+    "games": [
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": -12.0,
+        "receptions": 0,
+        "recYds": 0,
+        "tds": 0.0
+      }
+    ]
+  },
+  "Teancum Moea'i": {
+    "pos": "RB",
+    "team": "Weber State",
+    "league": "CFB",
+    "games": [
+      {
+        "date": "2026-wk13",
+        "opp": "",
+        "passYds": 0,
+        "rushYds": -1.0,
+        "receptions": 0,
+        "recYds": 0,
         "tds": 0.0
       }
     ]

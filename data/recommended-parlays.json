@@ -3501,7 +3501,7 @@
           "direction": null,
           "_away": "New York Giants",
           "_home": "Indianapolis Colts",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "NFL",
             "type": "spread",
@@ -3547,7 +3547,7 @@
           "direction": null,
           "_away": "Las Vegas Raiders",
           "_home": "Cleveland Browns",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "NFL",
             "type": "spread",
@@ -4015,5 +4015,5 @@
       "profit_units": 6.38
     }
   ],
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }
