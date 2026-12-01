@@ -1,115 +1,75 @@
 {
-  "week": 12,
+  "week": 13,
   "games": [
     {
-      "a": "Green Bay Packers",
-      "b": "Los Angeles Rams",
-      "date": "2026-11-25 (Wednesday)",
-      "awayScore": 13.0,
-      "homeScore": 26.0
-    },
-    {
-      "a": "Chicago Bears",
-      "b": "Detroit Lions",
-      "date": "2026-11-26 (Thursday)",
-      "awayScore": 39.0,
-      "homeScore": 35.0
-    },
-    {
-      "a": "Philadelphia Eagles",
-      "b": "Dallas Cowboys",
-      "date": "2026-11-26 (Thursday)",
-      "awayScore": 39.0,
-      "homeScore": 38.0
-    },
-    {
       "a": "Kansas City Chiefs",
-      "b": "Buffalo Bills",
-      "date": "2026-11-26 (Thursday)",
-      "awayScore": 10.0,
-      "homeScore": 13.0
+      "b": "Los Angeles Rams",
+      "date": "2026-12-03 (Thursday)"
     },
     {
-      "a": "Denver Broncos",
-      "b": "Pittsburgh Steelers",
-      "date": "2026-11-27 (Friday)",
-      "awayScore": 5.0,
-      "homeScore": 27.0
+      "a": "Detroit Lions",
+      "b": "Atlanta Falcons",
+      "date": "2026-12-06 (Sunday)"
     },
     {
-      "a": "New Orleans Saints",
-      "b": "Cincinnati Bengals",
-      "date": "2026-11-29 (Sunday)",
-      "awayScore": 9.0,
-      "homeScore": 19.0
+      "a": "Jacksonville Jaguars",
+      "b": "Chicago Bears",
+      "date": "2026-12-06 (Sunday)"
     },
     {
-      "a": "Baltimore Ravens",
-      "b": "Houston Texans",
-      "date": "2026-11-29 (Sunday)",
-      "awayScore": 23.0,
-      "homeScore": 26.0
+      "a": "Cincinnati Bengals",
+      "b": "Cleveland Browns",
+      "date": "2026-12-06 (Sunday)"
     },
     {
-      "a": "New York Giants",
-      "b": "Indianapolis Colts",
-      "date": "2026-11-29 (Sunday)",
-      "awayScore": 34.0,
-      "homeScore": 30.0
+      "a": "Green Bay Packers",
+      "b": "New Orleans Saints",
+      "date": "2026-12-06 (Sunday)"
     },
     {
-      "a": "Tennessee Titans",
-      "b": "Jacksonville Jaguars",
-      "date": "2026-11-29 (Sunday)",
-      "awayScore": 20.0,
-      "homeScore": 37.0
+      "a": "San Francisco 49ers",
+      "b": "New York Giants",
+      "date": "2026-12-06 (Sunday)"
     },
     {
-      "a": "New York Jets",
-      "b": "Miami Dolphins",
-      "date": "2026-11-29 (Sunday)",
-      "awayScore": 23.0,
-      "homeScore": 12.0
-    },
-    {
-      "a": "Atlanta Falcons",
-      "b": "Minnesota Vikings",
-      "date": "2026-11-29 (Sunday)",
-      "awayScore": 14.0,
-      "homeScore": 28.0
-    },
-    {
-      "a": "New England Patriots",
-      "b": "Los Angeles Chargers",
-      "date": "2026-11-29 (Sunday)",
-      "awayScore": 35.0,
-      "homeScore": 10.0
+      "a": "Los Angeles Chargers",
+      "b": "Tampa Bay Buccaneers",
+      "date": "2026-12-06 (Sunday)"
     },
     {
       "a": "Washington Commanders",
+      "b": "Tennessee Titans",
+      "date": "2026-12-06 (Sunday)"
+    },
+    {
+      "a": "Philadelphia Eagles",
       "b": "Arizona Cardinals",
-      "date": "2026-11-29 (Sunday)",
-      "awayScore": 27.0,
-      "homeScore": 17.0
+      "date": "2026-12-06 (Sunday)"
     },
     {
-      "a": "Seattle Seahawks",
-      "b": "San Francisco 49ers",
-      "date": "2026-11-29 (Sunday)",
-      "awayScore": 17.0,
-      "homeScore": 20.0
-    },
-    {
-      "a": "Las Vegas Raiders",
-      "b": "Cleveland Browns",
-      "date": "2026-11-29 (Sunday)",
-      "awayScore": 16.0,
-      "homeScore": 13.0
+      "a": "Miami Dolphins",
+      "b": "Denver Broncos",
+      "date": "2026-12-06 (Sunday)"
     },
     {
       "a": "Carolina Panthers",
-      "b": "Tampa Bay Buccaneers",
-      "date": "2026-11-30 (Monday)"
+      "b": "Minnesota Vikings",
+      "date": "2026-12-06 (Sunday)"
+    },
+    {
+      "a": "Buffalo Bills",
+      "b": "New England Patriots",
+      "date": "2026-12-06 (Sunday)"
+    },
+    {
+      "a": "Houston Texans",
+      "b": "Pittsburgh Steelers",
+      "date": "2026-12-06 (Sunday)"
+    },
+    {
+      "a": "Dallas Cowboys",
+      "b": "Seattle Seahawks",
+      "date": "2026-12-07 (Monday)"
     }
   ]
 }

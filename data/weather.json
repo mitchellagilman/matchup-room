@@ -1,8 +1,79 @@
 {
+  "Los Angeles Rams": {
+    "dome": true
+  },
+  "Atlanta Falcons": {
+    "dome": true
+  },
+  "Chicago Bears": {
+    "windMph": 10,
+    "tempF": 45,
+    "shortForecast": "Mostly Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Cleveland Browns": {
+    "windMph": 5,
+    "tempF": 32,
+    "shortForecast": "Partly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "New Orleans Saints": {
+    "dome": true
+  },
+  "New York Giants": {
+    "windMph": 3,
+    "tempF": 33,
+    "shortForecast": "Mostly Cloudy",
+    "severe": false,
+    "dome": false
+  },
   "Tampa Bay Buccaneers": {
-    "windMph": 6,
-    "tempF": 75,
-    "shortForecast": "Chance Rain Showers",
+    "windMph": 3,
+    "tempF": 65,
+    "shortForecast": "Mostly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "Tennessee Titans": {
+    "windMph": 5,
+    "tempF": 58,
+    "shortForecast": "Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Arizona Cardinals": {
+    "dome": true
+  },
+  "Denver Broncos": {
+    "windMph": 5,
+    "tempF": 57,
+    "shortForecast": "Mostly Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Minnesota Vikings": {
+    "dome": true
+  },
+  "New England Patriots": {
+    "windMph": 3,
+    "tempF": 28,
+    "shortForecast": "Mostly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "Pittsburgh Steelers": {
+    "windMph": 1,
+    "tempF": 28,
+    "shortForecast": "Partly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "Seattle Seahawks": {
+    "windMph": 10,
+    "tempF": 51,
+    "shortForecast": "Chance Light Rain",
     "severe": false,
     "dome": false
   }

@@ -2273,14 +2273,14 @@
   },
   "Tampa Bay Buccaneers": {
     "league": "NFL",
-    "record": "3-7",
-    "ppg": 22.3,
-    "pa": 20.9,
-    "passOff": 161.0,
-    "rushOff": 159.5,
-    "passDef": 231.9,
-    "rushDef": 82.1,
-    "to": 0.7,
+    "record": "3-8",
+    "ppg": 22.1,
+    "pa": 22.5,
+    "passOff": 175.7,
+    "rushOff": 159.9,
+    "passDef": 238.5,
+    "rushDef": 92.4,
+    "to": 0.55,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2363,14 +2363,22 @@
         "teamScore": 21.0,
         "oppScore": 31.0,
         "result": "L"
+      },
+      {
+        "week": "12",
+        "date": "2026-11-30",
+        "opp": "Carolina Panthers",
+        "teamScore": 20.0,
+        "oppScore": 38.0,
+        "result": "L"
       }
     ],
     "prevPpg": 22.4,
     "prevPa": 24.2,
     "prevTo": 0.41,
-    "homePpg": 16.8,
-    "homePa": 17.8,
-    "homeGames": 5,
+    "homePpg": 17.3,
+    "homePa": 21.2,
+    "homeGames": 6,
     "awayPpg": 27.8,
     "awayPa": 24.0,
     "awayGames": 5
@@ -2937,14 +2945,14 @@
   },
   "Carolina Panthers": {
     "league": "NFL",
-    "record": "5-5",
-    "ppg": 25.4,
-    "pa": 26.9,
-    "passOff": 269.8,
-    "rushOff": 105.4,
-    "passDef": 223.7,
-    "rushDef": 127.3,
-    "to": 0.6,
+    "record": "6-5",
+    "ppg": 26.5,
+    "pa": 26.3,
+    "passOff": 272.9,
+    "rushOff": 113.5,
+    "passDef": 232.7,
+    "rushDef": 130.6,
+    "to": 0.73,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3027,6 +3035,14 @@
         "teamScore": 35.0,
         "oppScore": 33.0,
         "result": "W"
+      },
+      {
+        "week": "12",
+        "date": "2026-11-30",
+        "opp": "Tampa Bay Buccaneers",
+        "teamScore": 38.0,
+        "oppScore": 20.0,
+        "result": "W"
       }
     ],
     "prevPpg": 18.3,
@@ -3035,9 +3051,9 @@
     "homePpg": 27.6,
     "homePa": 37.4,
     "homeGames": 5,
-    "awayPpg": 23.2,
-    "awayPa": 16.4,
-    "awayGames": 5
+    "awayPpg": 25.7,
+    "awayPa": 17.0,
+    "awayGames": 6
   },
   "Minnesota Vikings": {
     "league": "NFL",
