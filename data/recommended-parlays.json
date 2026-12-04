@@ -4349,7 +4349,7 @@
           "direction": null,
           "_away": "Kansas City Chiefs",
           "_home": "Los Angeles Rams",
-          "status": "pending",
+          "status": "miss",
           "meta": {
             "league": "NFL",
             "type": "spread",
@@ -4365,10 +4365,11 @@
       "combined_odds": 573,
       "strength": "Medium",
       "date_logged": "2026-12-01",
-      "status": "pending",
-      "graded_date": null,
+      "status": "miss",
+      "graded_date": "2026-12-04",
       "rank": 4,
-      "id": "PAR|NFL|NFL Week 13|sides|Sides B"
+      "id": "PAR|NFL|NFL Week 13|sides|Sides B",
+      "profit_units": -1.0
     },
     {
       "league": "NFL",
@@ -4457,5 +4458,5 @@
       "id": "PAR|NFL|NFL Week 13|totals|Totals B"
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-04"
 }

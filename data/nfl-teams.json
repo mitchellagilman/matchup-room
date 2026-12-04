@@ -1,14 +1,14 @@
 {
   "Los Angeles Rams": {
     "league": "NFL",
-    "record": "7-4",
-    "ppg": 24.9,
-    "pa": 18.2,
-    "passOff": 252.4,
-    "rushOff": 142.8,
-    "passDef": 198.9,
-    "rushDef": 93.0,
-    "to": -0.09,
+    "record": "7-5",
+    "ppg": 23.7,
+    "pa": 18.1,
+    "passOff": 241.8,
+    "rushOff": 142.2,
+    "passDef": 208.6,
+    "rushDef": 92.2,
+    "to": 0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -99,14 +99,22 @@
         "teamScore": 26.0,
         "oppScore": 13.0,
         "result": "W"
+      },
+      {
+        "week": "13",
+        "date": "2026-12-03",
+        "opp": "Kansas City Chiefs",
+        "teamScore": 10.0,
+        "oppScore": 17.0,
+        "result": "L"
       }
     ],
     "prevPpg": 30.5,
     "prevPa": 20.4,
     "prevTo": 0.7,
-    "homePpg": 22.5,
-    "homePa": 18.3,
-    "homeGames": 6,
+    "homePpg": 20.7,
+    "homePa": 18.1,
+    "homeGames": 7,
     "awayPpg": 27.8,
     "awayPa": 18.0,
     "awayGames": 5
@@ -2161,14 +2169,14 @@
   },
   "Kansas City Chiefs": {
     "league": "NFL",
-    "record": "8-3",
-    "ppg": 25.5,
-    "pa": 16.0,
-    "passOff": 262.1,
-    "rushOff": 128.7,
-    "passDef": 207.8,
-    "rushDef": 101.9,
-    "to": 0.82,
+    "record": "9-3",
+    "ppg": 24.8,
+    "pa": 15.5,
+    "passOff": 266.5,
+    "rushOff": 125.0,
+    "passDef": 201.0,
+    "rushDef": 104.8,
+    "to": 0.58,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2259,6 +2267,14 @@
         "teamScore": 10.0,
         "oppScore": 13.0,
         "result": "L"
+      },
+      {
+        "week": "13",
+        "date": "2026-12-03",
+        "opp": "Los Angeles Rams",
+        "teamScore": 17.0,
+        "oppScore": 10.0,
+        "result": "W"
       }
     ],
     "prevPpg": 21.3,
@@ -2267,9 +2283,9 @@
     "homePpg": 31.0,
     "homePa": 13.0,
     "homeGames": 5,
-    "awayPpg": 21.0,
-    "awayPa": 18.5,
-    "awayGames": 6
+    "awayPpg": 20.4,
+    "awayPa": 17.3,
+    "awayGames": 7
   },
   "Tampa Bay Buccaneers": {
     "league": "NFL",

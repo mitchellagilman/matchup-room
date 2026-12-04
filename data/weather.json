@@ -1,55 +1,52 @@
 {
-  "Los Angeles Rams": {
-    "dome": true
-  },
   "Atlanta Falcons": {
     "dome": true
   },
   "Chicago Bears": {
-    "windMph": 10,
-    "tempF": 45,
-    "shortForecast": "Mostly Sunny",
-    "severe": false,
+    "windMph": 15,
+    "tempF": 57,
+    "shortForecast": "Rain",
+    "severe": true,
     "dome": false
   },
   "Cleveland Browns": {
-    "windMph": 5,
-    "tempF": 32,
-    "shortForecast": "Partly Cloudy",
-    "severe": false,
+    "windMph": 18,
+    "tempF": 59,
+    "shortForecast": "Light Rain",
+    "severe": true,
     "dome": false
   },
   "New Orleans Saints": {
     "dome": true
   },
   "New York Giants": {
-    "windMph": 3,
-    "tempF": 33,
-    "shortForecast": "Mostly Cloudy",
+    "windMph": 7,
+    "tempF": 59,
+    "shortForecast": "Mostly Sunny",
     "severe": false,
     "dome": false
   },
   "Tampa Bay Buccaneers": {
-    "windMph": 3,
-    "tempF": 65,
-    "shortForecast": "Mostly Cloudy",
+    "windMph": 7,
+    "tempF": 85,
+    "shortForecast": "Patchy Fog then Slight Chance Showers And Thunderstorms",
     "severe": false,
     "dome": false
   },
   "Tennessee Titans": {
-    "windMph": 5,
-    "tempF": 58,
-    "shortForecast": "Sunny",
-    "severe": false,
+    "windMph": 15,
+    "tempF": 74,
+    "shortForecast": "Showers And Thunderstorms",
+    "severe": true,
     "dome": false
   },
   "Arizona Cardinals": {
     "dome": true
   },
   "Denver Broncos": {
-    "windMph": 5,
-    "tempF": 57,
-    "shortForecast": "Mostly Sunny",
+    "windMph": 3,
+    "tempF": 49,
+    "shortForecast": "Partly Sunny",
     "severe": false,
     "dome": false
   },
@@ -57,22 +54,22 @@
     "dome": true
   },
   "New England Patriots": {
-    "windMph": 3,
-    "tempF": 28,
+    "windMph": 6,
+    "tempF": 52,
     "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
   "Pittsburgh Steelers": {
-    "windMph": 1,
-    "tempF": 28,
-    "shortForecast": "Partly Cloudy",
+    "windMph": 9,
+    "tempF": 60,
+    "shortForecast": "Light Rain",
     "severe": false,
     "dome": false
   },
   "Seattle Seahawks": {
-    "windMph": 10,
-    "tempF": 51,
+    "windMph": 2,
+    "tempF": 43,
     "shortForecast": "Chance Light Rain",
     "severe": false,
     "dome": false

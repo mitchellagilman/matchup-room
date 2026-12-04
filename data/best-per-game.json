@@ -8490,8 +8490,8 @@
       "_stat": "recYds",
       "_logged_recency_key": 202515,
       "date_logged": "2026-11-30",
-      "status": "pending",
-      "graded_date": null
+      "status": "hit",
+      "graded_date": "2026-12-04"
     },
     {
       "id": "BPG|CFB|2026-12-06|Indiana vs UCLA|prop",
@@ -8587,8 +8587,8 @@
       "_away": "Kansas City Chiefs",
       "_home": "Los Angeles Rams",
       "date_logged": "2026-12-01",
-      "status": "pending",
-      "graded_date": null
+      "status": "miss",
+      "graded_date": "2026-12-04"
     },
     {
       "id": "BPG|NFL|2026-12-06|Detroit Lions vs Atlanta Falcons|team",
@@ -8879,8 +8879,8 @@
       "_stat": "rushYds",
       "_logged_recency_key": 202612,
       "date_logged": "2026-12-01",
-      "status": "pending",
-      "graded_date": null
+      "status": "miss",
+      "graded_date": "2026-12-04"
     },
     {
       "id": "BPG|NFL|2026-12-06|Carolina Panthers vs Minnesota Vikings|prop",
@@ -9212,8 +9212,48 @@
       "date_logged": "2026-12-01",
       "status": "pending",
       "graded_date": null
+    },
+    {
+      "id": "BPG|CFB|2026-12-06|UCLA vs Indiana|team",
+      "league": "CFB",
+      "week": "CFB Week 15",
+      "date": "2026-12-06",
+      "matchup": "UCLA vs Indiana",
+      "kind": "Total",
+      "type": "total",
+      "label": "Over 38.5",
+      "prob": 0.698,
+      "odds": -105,
+      "edge": 11.6,
+      "line": 38.5,
+      "favored_team": null,
+      "direction": "over",
+      "_away": "UCLA",
+      "_home": "Indiana",
+      "date_logged": "2026-12-04",
+      "status": "pending",
+      "graded_date": null
+    },
+    {
+      "id": "BPG|CFB|2026-12-06|UCLA vs Indiana|prop",
+      "league": "CFB",
+      "week": "CFB Week 15",
+      "date": "2026-12-06",
+      "matchup": "UCLA vs Indiana",
+      "kind": "Player prop",
+      "type": "player_prop",
+      "label": "Grant Wilson Under 214.5 passing yards",
+      "edge": 115.5,
+      "line": 214.5,
+      "direction": "under",
+      "_player_name": "Grant Wilson",
+      "_stat": "passYds",
+      "_logged_recency_key": 202612,
+      "date_logged": "2026-12-04",
+      "status": "pending",
+      "graded_date": null
     }
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "version": 2
 }
