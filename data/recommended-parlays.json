@@ -4456,7 +4456,150 @@
       "graded_date": null,
       "rank": 5,
       "id": "PAR|NFL|NFL Week 13|totals|Totals B"
+    },
+    {
+      "league": "CFB",
+      "week": "CFB Week 15",
+      "kind": "sides",
+      "name": "Sides A",
+      "legs": [
+        {
+          "kind": "Moneyline",
+          "type": "ml",
+          "label": "Georgia ML",
+          "matchup": "Texas vs Georgia",
+          "date": "2026-12-05",
+          "odds": -325,
+          "prob": 0.738,
+          "line": 0,
+          "favored_team": "Georgia",
+          "direction": null,
+          "_away": "Texas",
+          "_home": "Georgia",
+          "status": "pending",
+          "meta": {
+            "league": "CFB",
+            "type": "ml",
+            "team": "Georgia",
+            "opp": "Texas",
+            "line": 0,
+            "dir": null
+          }
+        },
+        {
+          "kind": "Spread",
+          "type": "spread",
+          "label": "UCLA +14.0",
+          "matchup": "UCLA vs Indiana",
+          "date": "2026-12-06",
+          "odds": -105,
+          "prob": 0.614,
+          "line": 14.0,
+          "favored_team": "UCLA",
+          "direction": null,
+          "_away": "UCLA",
+          "_home": "Indiana",
+          "status": "pending",
+          "meta": {
+            "league": "CFB",
+            "type": "spread",
+            "team": "UCLA",
+            "opp": "Indiana",
+            "line": 14.0,
+            "dir": null
+          }
+        }
+      ],
+      "avg_prob": 0.676,
+      "combined_prob": 0.453,
+      "combined_odds": 155,
+      "strength": "Strong",
+      "date_logged": "2026-12-05",
+      "status": "pending",
+      "graded_date": null,
+      "rank": 1,
+      "id": "PAR|CFB|CFB Week 15|sides|Sides A"
+    },
+    {
+      "league": "CFB",
+      "week": "CFB Week 15",
+      "kind": "mix",
+      "name": "Mix + props",
+      "legs": [
+        {
+          "kind": "Moneyline",
+          "type": "ml",
+          "label": "Georgia ML",
+          "matchup": "Texas vs Georgia",
+          "date": "2026-12-05",
+          "odds": -325,
+          "prob": 0.738,
+          "line": 0,
+          "favored_team": "Georgia",
+          "direction": null,
+          "_away": "Texas",
+          "_home": "Georgia",
+          "status": "pending",
+          "meta": {
+            "league": "CFB",
+            "type": "ml",
+            "team": "Georgia",
+            "opp": "Texas",
+            "line": 0,
+            "dir": null
+          }
+        },
+        {
+          "kind": "Total",
+          "type": "total",
+          "label": "Over 58.5",
+          "matchup": "Wake Forest vs Miami",
+          "date": "2026-12-05",
+          "odds": -108,
+          "prob": 0.573,
+          "line": 58.5,
+          "favored_team": null,
+          "direction": "over",
+          "_away": "Wake Forest",
+          "_home": "Miami",
+          "status": "pending",
+          "meta": {
+            "league": "CFB",
+            "type": "total",
+            "team": "Wake Forest",
+            "opp": "Miami",
+            "line": 58.5,
+            "dir": "over"
+          }
+        },
+        {
+          "kind": "Player prop",
+          "type": "player_prop",
+          "matchup": "UCLA vs Indiana",
+          "label": "Grant Wilson Under 214.5 passing yards",
+          "date": "2026-12-06",
+          "odds": -114,
+          "prob": 0.58,
+          "line": 214.5,
+          "direction": "under",
+          "_player_name": "Grant Wilson",
+          "_stat": "passYds",
+          "_logged_recency_key": 202612,
+          "status": "pending",
+          "meta": null,
+          "edge": 115.5
+        }
+      ],
+      "avg_prob": 0.63,
+      "combined_prob": 0.245,
+      "combined_odds": 373,
+      "strength": "Strong",
+      "date_logged": "2026-12-05",
+      "status": "pending",
+      "graded_date": null,
+      "rank": 2,
+      "id": "PAR|CFB|CFB Week 15|mix|Mix + props"
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
