@@ -7,13 +7,6 @@
     "homeScore": 17
   },
   {
-    "a": "Texas Tech",
-    "b": "Utah",
-    "date": "2026-12-05",
-    "awayScore": 33,
-    "homeScore": 34
-  },
-  {
     "a": "San Diego State",
     "b": "Boise State",
     "date": "2026-12-05",
@@ -21,18 +14,31 @@
     "homeScore": 28
   },
   {
+    "a": "Texas Tech",
+    "b": "Utah",
+    "date": "2026-12-05",
+    "awayScore": 33,
+    "homeScore": 34
+  },
+  {
     "a": "Wake Forest",
     "b": "Miami",
-    "date": "2026-12-05"
+    "date": "2026-12-05",
+    "awayScore": 34,
+    "homeScore": 31
   },
   {
     "a": "Texas",
     "b": "Georgia",
-    "date": "2026-12-05"
+    "date": "2026-12-05",
+    "awayScore": 17,
+    "homeScore": 34
   },
   {
     "a": "UCLA",
     "b": "Indiana",
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "awayScore": 21,
+    "homeScore": 31
   }
 ]

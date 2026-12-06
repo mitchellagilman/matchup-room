@@ -230,7 +230,7 @@
       "name": "Demetrius Knight Jr.",
       "pos": "LB",
       "injury": "Knee",
-      "status": "Questionable",
+      "status": "Out",
       "_id": "00-0040738"
     },
     {
@@ -251,19 +251,67 @@
     },
     {
       "team": "Cleveland Browns",
-      "name": "Harold Fannin Jr.",
-      "pos": "TE",
-      "injury": "Concussion",
-      "status": "Questionable",
-      "_id": "00-0040663"
-    },
-    {
-      "team": "Cleveland Browns",
       "name": "Denzel Boston",
       "pos": "WR",
       "injury": "Quadricep",
       "status": "Questionable",
       "_id": "00-0041037"
+    },
+    {
+      "team": "Dallas Cowboys",
+      "name": "KaVontae Turpin",
+      "pos": "WR",
+      "injury": "Toe",
+      "status": "Out",
+      "_id": "00-0037801"
+    },
+    {
+      "team": "Dallas Cowboys",
+      "name": "Jake Ferguson",
+      "pos": "TE",
+      "injury": "Knee",
+      "status": "Out",
+      "_id": "00-0038041"
+    },
+    {
+      "team": "Dallas Cowboys",
+      "name": "TJ Bass",
+      "pos": "G",
+      "injury": "Knee",
+      "status": "Out",
+      "_id": "00-0038731"
+    },
+    {
+      "team": "Dallas Cowboys",
+      "name": "Jonathan Mingo",
+      "pos": "WR",
+      "injury": "Ankle",
+      "status": "Out",
+      "_id": "00-0039062"
+    },
+    {
+      "team": "Dallas Cowboys",
+      "name": "Tyler Booker",
+      "pos": "G",
+      "injury": "Ankle",
+      "status": "Questionable",
+      "_id": "00-0040007"
+    },
+    {
+      "team": "Dallas Cowboys",
+      "name": "LT Overton",
+      "pos": "DT",
+      "injury": "Shoulder",
+      "status": "Out",
+      "_id": "00-0040880"
+    },
+    {
+      "team": "Dallas Cowboys",
+      "name": "Malachi Lawrence",
+      "pos": "LB",
+      "injury": "Ankle",
+      "status": "Questionable",
+      "_id": "00-0041537"
     },
     {
       "team": "Denver Broncos",
@@ -294,7 +342,7 @@
       "name": "Isiah Pacheco",
       "pos": "RB",
       "injury": "Back",
-      "status": "Questionable",
+      "status": "Out",
       "_id": "00-0037197"
     },
     {
@@ -1018,12 +1066,36 @@
       "_id": "00-0040160"
     },
     {
-      "team": "Pittsburgh Steelers",
-      "name": "Gennings Dunker",
+      "team": "Seattle Seahawks",
+      "name": "Jarran Reed",
+      "pos": "DT",
+      "injury": "Toe",
+      "status": "Out",
+      "_id": "00-0032387"
+    },
+    {
+      "team": "Seattle Seahawks",
+      "name": "Abraham Lucas",
+      "pos": "T",
+      "injury": "Ankle",
+      "status": "Out",
+      "_id": "00-0037812"
+    },
+    {
+      "team": "Seattle Seahawks",
+      "name": "Anthony Bradford",
       "pos": "G",
       "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0041396"
+      "status": "Out",
+      "_id": "00-0039020"
+    },
+    {
+      "team": "Seattle Seahawks",
+      "name": "Jadarian Price",
+      "pos": "RB",
+      "injury": "Knee",
+      "status": "Out",
+      "_id": "00-0041512"
     },
     {
       "team": "San Francisco 49ers",
