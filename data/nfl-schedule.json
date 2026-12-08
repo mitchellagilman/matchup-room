@@ -1,101 +1,80 @@
 {
-  "week": 13,
+  "week": 14,
   "games": [
     {
-      "a": "Kansas City Chiefs",
-      "b": "Los Angeles Rams",
-      "date": "2026-12-03 (Thursday)",
-      "awayScore": 17.0,
-      "homeScore": 10.0
-    },
-    {
-      "a": "Detroit Lions",
-      "b": "Atlanta Falcons",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 20.0,
-      "homeScore": 12.0
-    },
-    {
-      "a": "Jacksonville Jaguars",
-      "b": "Chicago Bears",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 9.0,
-      "homeScore": 27.0
-    },
-    {
-      "a": "Cincinnati Bengals",
-      "b": "Cleveland Browns",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 10.0,
-      "homeScore": 27.0
-    },
-    {
-      "a": "Green Bay Packers",
-      "b": "New Orleans Saints",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 33.0,
-      "homeScore": 20.0
-    },
-    {
-      "a": "San Francisco 49ers",
-      "b": "New York Giants",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 33.0,
-      "homeScore": 23.0
-    },
-    {
-      "a": "Los Angeles Chargers",
-      "b": "Tampa Bay Buccaneers",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 12.0,
-      "homeScore": 20.0
-    },
-    {
-      "a": "Washington Commanders",
-      "b": "Tennessee Titans",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 20.0,
-      "homeScore": 27.0
-    },
-    {
-      "a": "Philadelphia Eagles",
-      "b": "Arizona Cardinals",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 38.0,
-      "homeScore": 39.0
-    },
-    {
-      "a": "Miami Dolphins",
-      "b": "Denver Broncos",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 10.0,
-      "homeScore": 41.0
-    },
-    {
-      "a": "Carolina Panthers",
-      "b": "Minnesota Vikings",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 17.0,
-      "homeScore": 30.0
-    },
-    {
-      "a": "Buffalo Bills",
+      "a": "Minnesota Vikings",
       "b": "New England Patriots",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 24.0,
-      "homeScore": 26.0
+      "date": "2026-12-10 (Thursday)"
+    },
+    {
+      "a": "Tampa Bay Buccaneers",
+      "b": "Baltimore Ravens",
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "New Orleans Saints",
+      "b": "Carolina Panthers",
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "Kansas City Chiefs",
+      "b": "Cincinnati Bengals",
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "Atlanta Falcons",
+      "b": "Cleveland Browns",
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "Tennessee Titans",
+      "b": "Detroit Lions",
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "Chicago Bears",
+      "b": "Miami Dolphins",
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "Denver Broncos",
+      "b": "New York Jets",
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "Indianapolis Colts",
+      "b": "Philadelphia Eagles",
+      "date": "2026-12-13 (Sunday)"
     },
     {
       "a": "Houston Texans",
-      "b": "Pittsburgh Steelers",
-      "date": "2026-12-06 (Sunday)",
-      "awayScore": 10.0,
-      "homeScore": 13.0
+      "b": "Washington Commanders",
+      "date": "2026-12-13 (Sunday)"
     },
     {
-      "a": "Dallas Cowboys",
+      "a": "Los Angeles Chargers",
+      "b": "Las Vegas Raiders",
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "New York Giants",
       "b": "Seattle Seahawks",
-      "date": "2026-12-07 (Monday)"
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "Los Angeles Rams",
+      "b": "San Francisco 49ers",
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "Buffalo Bills",
+      "b": "Green Bay Packers",
+      "date": "2026-12-13 (Sunday)"
+    },
+    {
+      "a": "Pittsburgh Steelers",
+      "b": "Jacksonville Jaguars",
+      "date": "2026-12-14 (Monday)"
     }
   ]
 }

@@ -121,14 +121,14 @@
   },
   "Dallas Cowboys": {
     "league": "NFL",
-    "record": "5-7",
-    "ppg": 31.2,
-    "pa": 29.2,
-    "passOff": 278.3,
-    "rushOff": 111.2,
-    "passDef": 258.4,
-    "rushDef": 144.6,
-    "to": 0.0,
+    "record": "5-8",
+    "ppg": 29.6,
+    "pa": 29.8,
+    "passOff": 273.3,
+    "rushOff": 108.5,
+    "passDef": 249.1,
+    "rushDef": 149.5,
+    "to": -0.23,
     "ats": "",
     "wk1": true,
     "games": [
@@ -227,6 +227,14 @@
         "teamScore": 38.0,
         "oppScore": 39.0,
         "result": "L"
+      },
+      {
+        "week": "13",
+        "date": "2026-12-07",
+        "opp": "Seattle Seahawks",
+        "teamScore": 10.0,
+        "oppScore": 36.0,
+        "result": "L"
       }
     ],
     "prevPpg": 27.7,
@@ -235,9 +243,9 @@
     "homePpg": 34.7,
     "homePa": 32.3,
     "homeGames": 7,
-    "awayPpg": 26.4,
-    "awayPa": 25.0,
-    "awayGames": 5
+    "awayPpg": 23.7,
+    "awayPa": 26.8,
+    "awayGames": 6
   },
   "New England Patriots": {
     "league": "NFL",
@@ -841,14 +849,14 @@
   },
   "Seattle Seahawks": {
     "league": "NFL",
-    "record": "6-5",
-    "ppg": 21.8,
-    "pa": 17.7,
-    "passOff": 230.9,
-    "rushOff": 114.4,
-    "passDef": 171.5,
-    "rushDef": 88.0,
-    "to": -0.36,
+    "record": "7-5",
+    "ppg": 23.0,
+    "pa": 17.1,
+    "passOff": 223.1,
+    "rushOff": 122.2,
+    "passDef": 175.0,
+    "rushDef": 87.0,
+    "to": -0.08,
     "ats": "",
     "wk1": true,
     "games": [
@@ -939,14 +947,22 @@
         "teamScore": 17.0,
         "oppScore": 20.0,
         "result": "L"
+      },
+      {
+        "week": "13",
+        "date": "2026-12-07",
+        "opp": "Dallas Cowboys",
+        "teamScore": 36.0,
+        "oppScore": 10.0,
+        "result": "W"
       }
     ],
     "prevPpg": 28.4,
     "prevPa": 17.2,
     "prevTo": 0.3,
-    "homePpg": 21.0,
-    "homePa": 17.5,
-    "homeGames": 6,
+    "homePpg": 23.1,
+    "homePa": 16.4,
+    "homeGames": 7,
     "awayPpg": 22.8,
     "awayPa": 18.0,
     "awayGames": 5

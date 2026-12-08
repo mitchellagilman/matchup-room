@@ -157,43 +157,37 @@
   },
   "Josh Downs": {
     "recYds": {
-      "line": 35.5,
+      "line": 45.5,
       "books": [
         {
-          "line": 35.5,
-          "book": "DraftKings",
-          "overPrice": -113,
-          "underPrice": -111
+          "line": 45.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 36.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 44.5,
+          "book": "draftkings",
+          "overPrice": "-113",
+          "underPrice": "-111"
         },
         {
-          "line": 35.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 45.5,
+          "book": "caesars",
+          "overPrice": "-113",
+          "underPrice": "-117"
         },
         {
-          "line": 36.5,
-          "book": "BetRivers",
-          "overPrice": -113,
-          "underPrice": -118
+          "line": 45.5,
+          "book": "espnbet",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 35.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 34.5,
-          "book": "BetMGM",
-          "overPrice": -120,
-          "underPrice": -111
+          "line": 44.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -2564,144 +2558,72 @@
   },
   "Josh Allen": {
     "passYds": {
-      "line": 227.5,
+      "line": 224.5,
       "books": [
-        {
-          "line": 230.5,
-          "book": "DraftKings",
-          "overPrice": -113,
-          "underPrice": -111
-        },
-        {
-          "line": 227.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
-        },
-        {
-          "line": 227.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
-        },
-        {
-          "line": 225.5,
-          "book": "BetRivers",
-          "overPrice": -115,
-          "underPrice": -115
-        },
         {
           "line": 224.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 200.5,
-          "book": "Bovada",
-          "overPrice": -250,
-          "underPrice": 185
-        },
-        {
-          "line": 210.5,
-          "book": "Bovada",
-          "overPrice": -190,
-          "underPrice": 145
-        },
-        {
-          "line": 220.5,
-          "book": "Bovada",
-          "overPrice": -145,
-          "underPrice": 110
-        },
-        {
-          "line": 230.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 240.5,
-          "book": "Bovada",
-          "overPrice": 110,
-          "underPrice": -145
-        },
-        {
-          "line": 250.5,
-          "book": "Bovada",
-          "overPrice": 140,
-          "underPrice": -185
-        },
-        {
-          "line": 260.5,
-          "book": "Bovada",
-          "overPrice": 170,
-          "underPrice": -230
-        }
-      ]
-    },
-    "rushYds": {
-      "line": 26.5,
-      "books": [
-        {
-          "line": 26.5,
           "book": "DraftKings",
           "overPrice": -111,
           "underPrice": -113
         },
         {
-          "line": 25.5,
+          "line": 226.5,
           "book": "FanDuel",
           "overPrice": -114,
           "underPrice": -114
         },
         {
-          "line": 26.5,
+          "line": 224.5,
           "book": "BetOnline.ag",
-          "overPrice": -112,
-          "underPrice": -115
-        },
-        {
-          "line": 24.5,
-          "book": "BetRivers",
           "overPrice": -114,
-          "underPrice": -117
+          "underPrice": -114
         },
         {
-          "line": 26.5,
-          "book": "BetMGM",
-          "overPrice": -111,
-          "underPrice": -118
+          "line": 220.5,
+          "book": "BetRivers",
+          "overPrice": -117,
+          "underPrice": -114
         },
         {
-          "line": 16.5,
-          "book": "Bovada",
-          "overPrice": -310,
-          "underPrice": 225
-        },
-        {
-          "line": 21.5,
-          "book": "Bovada",
-          "overPrice": -180,
-          "underPrice": 135
-        },
-        {
-          "line": 26.5,
+          "line": 224.5,
           "book": "Bovada",
           "overPrice": -115,
           "underPrice": -115
+        }
+      ]
+    },
+    "rushYds": {
+      "line": 30.5,
+      "books": [
+        {
+          "line": 29.5,
+          "book": "DraftKings",
+          "overPrice": -113,
+          "underPrice": -111
         },
         {
-          "line": 31.5,
-          "book": "Bovada",
-          "overPrice": 130,
-          "underPrice": -170
+          "line": 30.5,
+          "book": "FanDuel",
+          "overPrice": -114,
+          "underPrice": -114
         },
         {
-          "line": 36.5,
+          "line": 30.5,
+          "book": "BetOnline.ag",
+          "overPrice": -105,
+          "underPrice": -123
+        },
+        {
+          "line": 30.5,
+          "book": "BetRivers",
+          "overPrice": -117,
+          "underPrice": -113
+        },
+        {
+          "line": 29.5,
           "book": "Bovada",
-          "overPrice": 180,
-          "underPrice": -245
+          "overPrice": -115,
+          "underPrice": -115
         }
       ]
     }
@@ -2930,70 +2852,76 @@
       "books": [
         {
           "line": 26.5,
-          "book": "DraftKings",
-          "overPrice": -116,
-          "underPrice": -108
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
           "line": 26.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "book": "caesars",
+          "overPrice": "-120",
+          "underPrice": "-112"
         },
         {
           "line": 26.5,
-          "book": "BetOnline.ag",
-          "overPrice": -118,
-          "underPrice": -110
+          "book": "draftkings",
+          "overPrice": "-113",
+          "underPrice": "-111"
+        },
+        {
+          "line": 28.5,
+          "book": "espnbet",
+          "overPrice": "+100",
+          "underPrice": "-130"
         },
         {
           "line": 26.5,
-          "book": "BetRivers",
-          "overPrice": -117,
-          "underPrice": -114
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
           "line": 26.5,
-          "book": "Bovada",
-          "overPrice": -120,
-          "underPrice": -110
+          "book": "betmgm",
+          "overPrice": "-120",
+          "underPrice": "-111"
         }
       ]
     }
   },
   "Romeo Doubs": {
     "recYds": {
-      "line": 29.5,
+      "line": 23.5,
       "books": [
         {
-          "line": 29.5,
-          "book": "DraftKings",
-          "overPrice": -113,
-          "underPrice": -111
+          "line": 20.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 28.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 21.5,
+          "book": "caesars",
+          "overPrice": "-118",
+          "underPrice": "-112"
         },
         {
-          "line": 29.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
+          "line": 23.5,
+          "book": "draftkings",
+          "overPrice": "-114",
+          "underPrice": "-110"
         },
         {
-          "line": 28.5,
-          "book": "BetRivers",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 23.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 29.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 23.5,
+          "book": "betmgm",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -3070,185 +2998,167 @@
       "line": 27.5,
       "books": [
         {
-          "line": 27.5,
-          "book": "DraftKings",
-          "overPrice": -114,
-          "underPrice": -110
+          "line": 26.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
           "line": 27.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
           "line": 27.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "book": "draftkings",
+          "overPrice": "-114",
+          "underPrice": "-110"
         },
         {
-          "line": 25.5,
-          "book": "BetRivers",
-          "overPrice": -113,
-          "underPrice": -118
-        },
-        {
-          "line": 25.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 29.5,
+          "book": "espnbet",
+          "overPrice": "+100",
+          "underPrice": "-130"
         },
         {
           "line": 27.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
+        },
+        {
+          "line": 28.5,
+          "book": "betmgm",
+          "overPrice": "-120",
+          "underPrice": "-111"
         }
       ]
     }
   },
   "DeMario Douglas": {
     "recYds": {
-      "line": 22.5,
+      "line": 30.0,
       "books": [
         {
-          "line": 22.5,
-          "book": "DraftKings",
-          "overPrice": -115,
-          "underPrice": -109
+          "line": 29.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 23.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 30.5,
+          "book": "caesars",
+          "overPrice": "-115",
+          "underPrice": "-114"
         },
         {
-          "line": 22.5,
-          "book": "BetOnline.ag",
-          "overPrice": -119,
-          "underPrice": -109
+          "line": 31.5,
+          "book": "draftkings",
+          "overPrice": "-110",
+          "underPrice": "-114"
         },
         {
-          "line": 23.5,
-          "book": "BetRivers",
-          "overPrice": -118,
-          "underPrice": -112
+          "line": 29.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         },
         {
-          "line": 22.5,
-          "book": "Bovada",
-          "overPrice": -120,
-          "underPrice": -110
+          "line": 31.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
+        },
+        {
+          "line": 24.5,
+          "book": "betmgm",
+          "overPrice": "-165",
+          "underPrice": null
         }
       ]
     }
   },
   "Rhamondre Stevenson": {
     "recYds": {
-      "line": 21.5,
+      "line": 18.5,
       "books": [
         {
-          "line": 21.5,
-          "book": "DraftKings",
-          "overPrice": -111,
-          "underPrice": -113
+          "line": 18.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 21.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 18.5,
+          "book": "caesars",
+          "overPrice": "-110",
+          "underPrice": "-120"
         },
         {
-          "line": 21.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
-        },
-        {
-          "line": 21.5,
-          "book": "BetRivers",
-          "overPrice": -118,
-          "underPrice": -113
+          "line": 17.5,
+          "book": "draftkings",
+          "overPrice": "-113",
+          "underPrice": "-111"
         },
         {
           "line": 19.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "book": "espnbet",
+          "overPrice": "-105",
+          "underPrice": "-125"
         },
         {
-          "line": 21.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 17.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
+        },
+        {
+          "line": 18.5,
+          "book": "betmgm",
+          "overPrice": "-120",
+          "underPrice": "-110"
         }
       ]
     },
     "rushYds": {
-      "line": 54.5,
+      "line": 53.0,
       "books": [
         {
-          "line": 55.5,
-          "book": "DraftKings",
-          "overPrice": -113,
-          "underPrice": -111
+          "line": 52.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
           "line": 53.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "book": "caesars",
+          "overPrice": "-115",
+          "underPrice": "-114"
         },
         {
-          "line": 53.5,
-          "book": "BetOnline.ag",
-          "overPrice": -110,
-          "underPrice": -118
+          "line": 52.5,
+          "book": "draftkings",
+          "overPrice": "-114",
+          "underPrice": "-110"
         },
         {
-          "line": 56.5,
-          "book": "BetRivers",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 54.5,
+          "book": "espnbet",
+          "overPrice": "-110",
+          "underPrice": "-120"
         },
         {
-          "line": 53.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 52.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 45.5,
-          "book": "Bovada",
-          "overPrice": -215,
-          "underPrice": 160
-        },
-        {
-          "line": 50.5,
-          "book": "Bovada",
-          "overPrice": -150,
-          "underPrice": 115
-        },
-        {
-          "line": 55.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 60.5,
-          "book": "Bovada",
-          "overPrice": 115,
-          "underPrice": -150
-        },
-        {
-          "line": 65.5,
-          "book": "Bovada",
-          "overPrice": 150,
-          "underPrice": -200
+          "line": 54.5,
+          "book": "betmgm",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -3496,67 +3406,37 @@
       ]
     },
     "rushYds": {
-      "line": 90.5,
+      "line": 97.5,
       "books": [
         {
-          "line": 90.5,
+          "line": 97.5,
           "book": "DraftKings",
-          "overPrice": -114,
-          "underPrice": -110
+          "overPrice": -110,
+          "underPrice": -114
         },
         {
-          "line": 89.5,
+          "line": 92.5,
           "book": "FanDuel",
           "overPrice": -114,
           "underPrice": -114
         },
         {
-          "line": 90.5,
+          "line": 97.5,
           "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
-        },
-        {
-          "line": 88.5,
-          "book": "BetRivers",
-          "overPrice": -117,
+          "overPrice": -114,
           "underPrice": -114
         },
         {
           "line": 94.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "book": "BetRivers",
+          "overPrice": -114,
+          "underPrice": -117
         },
         {
-          "line": 70.5,
-          "book": "Bovada",
-          "overPrice": -310,
-          "underPrice": 225
-        },
-        {
-          "line": 80.5,
-          "book": "Bovada",
-          "overPrice": -185,
-          "underPrice": 140
-        },
-        {
-          "line": 90.5,
+          "line": 97.5,
           "book": "Bovada",
           "overPrice": -115,
           "underPrice": -115
-        },
-        {
-          "line": 100.5,
-          "book": "Bovada",
-          "overPrice": 135,
-          "underPrice": -180
-        },
-        {
-          "line": 110.5,
-          "book": "Bovada",
-          "overPrice": 200,
-          "underPrice": -275
         }
       ]
     }
@@ -4453,79 +4333,37 @@
   },
   "Joe Burrow": {
     "passYds": {
-      "line": 238.0,
+      "line": 274.5,
       "books": [
         {
-          "line": 234.5,
-          "book": "DraftKings",
-          "overPrice": -111,
-          "underPrice": -113
+          "line": 274.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 236.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 274.5,
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 240.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 275.5,
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
-          "line": 240.5,
-          "book": "BetRivers",
-          "overPrice": -117,
-          "underPrice": -114
+          "line": 274.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 239.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 204.5,
-          "book": "Bovada",
-          "overPrice": -250,
-          "underPrice": 185
-        },
-        {
-          "line": 214.5,
-          "book": "Bovada",
-          "overPrice": -190,
-          "underPrice": 145
-        },
-        {
-          "line": 224.5,
-          "book": "Bovada",
-          "overPrice": -145,
-          "underPrice": 110
-        },
-        {
-          "line": 234.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 244.5,
-          "book": "Bovada",
-          "overPrice": 110,
-          "underPrice": -145
-        },
-        {
-          "line": 254.5,
-          "book": "Bovada",
-          "overPrice": 140,
-          "underPrice": -185
-        },
-        {
-          "line": 264.5,
-          "book": "Bovada",
-          "overPrice": 170,
-          "underPrice": -230
+          "line": 274.5,
+          "book": "espnbet",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     },
@@ -4693,67 +4531,37 @@
   },
   "Ja'Marr Chase": {
     "recYds": {
-      "line": 74.0,
+      "line": 89.5,
       "books": [
         {
-          "line": 72.5,
-          "book": "DraftKings",
-          "overPrice": -114,
-          "underPrice": -110
+          "line": 89.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 74.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 89.5,
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-115"
         },
         {
-          "line": 74.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 89.5,
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
-          "line": 73.5,
-          "book": "BetRivers",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 89.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 74.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 62.5,
-          "book": "Bovada",
-          "overPrice": -180,
-          "underPrice": 135
-        },
-        {
-          "line": 67.5,
-          "book": "Bovada",
-          "overPrice": -145,
-          "underPrice": 110
-        },
-        {
-          "line": 72.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 77.5,
-          "book": "Bovada",
-          "overPrice": 105,
-          "underPrice": -135
-        },
-        {
-          "line": 82.5,
-          "book": "Bovada",
-          "overPrice": 130,
-          "underPrice": -170
+          "line": 89.5,
+          "book": "espnbet",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -5097,108 +4905,72 @@
   },
   "Chase Brown": {
     "recYds": {
-      "line": 17.5,
+      "line": 24.5,
       "books": [
         {
-          "line": 17.5,
-          "book": "DraftKings",
-          "overPrice": -117,
-          "underPrice": -107
+          "line": 24.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 17.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 25.5,
+          "book": "draftkings",
+          "overPrice": "-107",
+          "underPrice": "-117"
         },
         {
-          "line": 17.5,
-          "book": "BetOnline.ag",
-          "overPrice": -116,
-          "underPrice": -111
+          "line": 24.5,
+          "book": "caesars",
+          "overPrice": "-118",
+          "underPrice": "-112"
         },
         {
-          "line": 17.5,
-          "book": "BetRivers",
-          "overPrice": -117,
-          "underPrice": -114
+          "line": 24.5,
+          "book": "bovada",
+          "overPrice": "-120",
+          "underPrice": "-110"
         },
         {
-          "line": 19.5,
-          "book": "BetMGM",
-          "overPrice": 100,
-          "underPrice": -135
-        },
-        {
-          "line": 17.5,
-          "book": "Bovada",
-          "overPrice": -120,
-          "underPrice": -110
+          "line": 24.5,
+          "book": "espnbet",
+          "overPrice": "-120",
+          "underPrice": "-110"
         }
       ]
     },
     "rushYds": {
-      "line": 38.0,
+      "line": 33.5,
       "books": [
         {
-          "line": 36.5,
-          "book": "DraftKings",
-          "overPrice": -116,
-          "underPrice": -108
+          "line": 32.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 38.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 33.5,
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
-          "line": 38.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 32.5,
+          "book": "caesars",
+          "overPrice": "-118",
+          "underPrice": "-110"
         },
         {
-          "line": 37.5,
-          "book": "BetRivers",
-          "overPrice": -112,
-          "underPrice": -120
+          "line": 33.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 41.5,
-          "book": "BetMGM",
-          "overPrice": 100,
-          "underPrice": -135
-        },
-        {
-          "line": 26.5,
-          "book": "Bovada",
-          "overPrice": -275,
-          "underPrice": 200
-        },
-        {
-          "line": 31.5,
-          "book": "Bovada",
-          "overPrice": -170,
-          "underPrice": 130
-        },
-        {
-          "line": 36.5,
-          "book": "Bovada",
-          "overPrice": -120,
-          "underPrice": -110
-        },
-        {
-          "line": 41.5,
-          "book": "Bovada",
-          "overPrice": 115,
-          "underPrice": -150
-        },
-        {
-          "line": 46.5,
-          "book": "Bovada",
-          "overPrice": 160,
-          "underPrice": -215
+          "line": 34.5,
+          "book": "espnbet",
+          "overPrice": "-105",
+          "underPrice": "-125"
         }
       ]
     }
@@ -5330,67 +5102,37 @@
       ]
     },
     "rushYds": {
-      "line": 39.5,
+      "line": 31.5,
       "books": [
         {
-          "line": 39.5,
-          "book": "DraftKings",
-          "overPrice": -115,
-          "underPrice": -109
+          "line": 30.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 38.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 32.5,
+          "book": "draftkings",
+          "overPrice": "-114",
+          "underPrice": "-110"
         },
         {
-          "line": 39.5,
-          "book": "BetOnline.ag",
-          "overPrice": -116,
-          "underPrice": -111
+          "line": 31.5,
+          "book": "caesars",
+          "overPrice": "-112",
+          "underPrice": "-117"
         },
         {
-          "line": 40.5,
-          "book": "BetRivers",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 30.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         },
         {
-          "line": 39.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 29.5,
-          "book": "Bovada",
-          "overPrice": -260,
-          "underPrice": 190
-        },
-        {
-          "line": 34.5,
-          "book": "Bovada",
-          "overPrice": -170,
-          "underPrice": 130
-        },
-        {
-          "line": 39.5,
-          "book": "Bovada",
-          "overPrice": -120,
-          "underPrice": -110
-        },
-        {
-          "line": 44.5,
-          "book": "Bovada",
-          "overPrice": 115,
-          "underPrice": -150
-        },
-        {
-          "line": 49.5,
-          "book": "Bovada",
-          "overPrice": 155,
-          "underPrice": -210
+          "line": 32.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -6645,16 +6387,16 @@
   },
   "Jordan Love": {
     "passYds": {
-      "line": 262.0,
+      "line": 262.5,
       "books": [
         {
-          "line": 260.5,
+          "line": 262.5,
           "book": "DraftKings",
-          "overPrice": -113,
-          "underPrice": -111
+          "overPrice": -111,
+          "underPrice": -112
         },
         {
-          "line": 262.5,
+          "line": 265.5,
           "book": "FanDuel",
           "overPrice": -114,
           "underPrice": -114
@@ -6666,58 +6408,16 @@
           "underPrice": -114
         },
         {
-          "line": 264.5,
+          "line": 267.5,
           "book": "BetRivers",
-          "overPrice": -122,
-          "underPrice": -118
-        },
-        {
-          "line": 261.5,
-          "book": "BetMGM",
           "overPrice": -115,
           "underPrice": -115
         },
         {
-          "line": 230.5,
-          "book": "Bovada",
-          "overPrice": -245,
-          "underPrice": 180
-        },
-        {
-          "line": 240.5,
-          "book": "Bovada",
-          "overPrice": -185,
-          "underPrice": 140
-        },
-        {
-          "line": 250.5,
-          "book": "Bovada",
-          "overPrice": -145,
-          "underPrice": 110
-        },
-        {
-          "line": 260.5,
+          "line": 262.5,
           "book": "Bovada",
           "overPrice": -115,
           "underPrice": -115
-        },
-        {
-          "line": 270.5,
-          "book": "Bovada",
-          "overPrice": 110,
-          "underPrice": -145
-        },
-        {
-          "line": 280.5,
-          "book": "Bovada",
-          "overPrice": 140,
-          "underPrice": -185
-        },
-        {
-          "line": 290.5,
-          "book": "Bovada",
-          "overPrice": 170,
-          "underPrice": -230
         }
       ]
     },
@@ -7574,43 +7274,37 @@
   },
   "Matthew Stafford": {
     "passYds": {
-      "line": 207.0,
+      "line": 199.5,
       "books": [
         {
-          "line": 203.5,
-          "book": "DraftKings",
-          "overPrice": -112,
-          "underPrice": -112
+          "line": 195.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 214.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 198.5,
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-115"
         },
         {
-          "line": 210.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 201.5,
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
-          "line": 203.5,
-          "book": "BetRivers",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 201.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 203.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 210.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 199.5,
+          "book": "espnbet",
+          "overPrice": "-120",
+          "underPrice": "-110"
         }
       ]
     },
@@ -7619,21 +7313,27 @@
       "books": [
         {
           "line": 0.5,
-          "book": "DraftKings",
-          "overPrice": 144,
-          "underPrice": -181
+          "book": "fanduel",
+          "overPrice": "+108",
+          "underPrice": "-140"
         },
         {
           "line": 0.5,
-          "book": "FanDuel",
-          "overPrice": 154,
-          "underPrice": -205
+          "book": "draftkings",
+          "overPrice": "+102",
+          "underPrice": "-128"
         },
         {
           "line": 0.5,
-          "book": "Bovada",
-          "overPrice": 140,
-          "underPrice": -185
+          "book": "espnbet",
+          "overPrice": "+105",
+          "underPrice": "-135"
+        },
+        {
+          "line": 0.5,
+          "book": "bovada",
+          "overPrice": "+100",
+          "underPrice": "-130"
         }
       ]
     }
@@ -8005,78 +7705,72 @@
   },
   "Kyren Williams": {
     "recYds": {
-      "line": 18.5,
+      "line": 13.5,
       "books": [
         {
-          "line": 18.5,
-          "book": "DraftKings",
-          "overPrice": -115,
-          "underPrice": -110
+          "line": 13.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 18.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 13.5,
+          "book": "draftkings",
+          "overPrice": "-110",
+          "underPrice": "-114"
         },
         {
-          "line": 18.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
+          "line": 13.5,
+          "book": "caesars",
+          "overPrice": "-110",
+          "underPrice": "-118"
         },
         {
-          "line": 17.5,
-          "book": "BetRivers",
-          "overPrice": -120,
-          "underPrice": -112
+          "line": 12.5,
+          "book": "espnbet",
+          "overPrice": "-130",
+          "underPrice": "+100"
         },
         {
-          "line": 18.5,
-          "book": "Bovada",
-          "overPrice": -120,
-          "underPrice": -110
+          "line": 13.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     },
     "rushYds": {
-      "line": 39.5,
+      "line": 25.5,
       "books": [
         {
-          "line": 39.5,
-          "book": "DraftKings",
-          "overPrice": -109,
-          "underPrice": -115
+          "line": 24.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 38.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 25.5,
+          "book": "caesars",
+          "overPrice": "-110",
+          "underPrice": "-118"
         },
         {
-          "line": 39.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 26.5,
+          "book": "draftkings",
+          "overPrice": "-108",
+          "underPrice": "-116"
         },
         {
-          "line": 37.5,
-          "book": "BetRivers",
-          "overPrice": -114,
-          "underPrice": -117
+          "line": 24.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         },
         {
-          "line": 39.5,
-          "book": "Bovada",
-          "overPrice": -110,
-          "underPrice": -120
-        },
-        {
-          "line": 39.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 26.5,
+          "book": "bovada",
+          "overPrice": "-110",
+          "underPrice": "-120"
         }
       ]
     }
@@ -8222,43 +7916,37 @@
   },
   "Blake Corum": {
     "rushYds": {
-      "line": 71.5,
+      "line": 74.5,
       "books": [
         {
-          "line": 71.5,
-          "book": "DraftKings",
-          "overPrice": -113,
-          "underPrice": -111
+          "line": 76.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 71.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 75.5,
+          "book": "caesars",
+          "overPrice": "-115",
+          "underPrice": "-114"
         },
         {
-          "line": 71.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 74.5,
+          "book": "draftkings",
+          "overPrice": "-110",
+          "underPrice": "-114"
         },
         {
-          "line": 68.5,
-          "book": "BetRivers",
-          "overPrice": -117,
-          "underPrice": -114
+          "line": 74.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         },
         {
-          "line": 71.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 71.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 74.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     },
@@ -8267,39 +7955,27 @@
       "books": [
         {
           "line": 15.5,
-          "book": "DraftKings",
-          "overPrice": -110,
-          "underPrice": -114
-        },
-        {
-          "line": 13.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
           "line": 15.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
-        },
-        {
-          "line": 14.5,
-          "book": "BetRivers",
-          "overPrice": -115,
-          "underPrice": -114
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
           "line": 15.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "book": "draftkings",
+          "overPrice": "-112",
+          "underPrice": "-112"
         },
         {
           "line": 15.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -8553,61 +8229,37 @@
   },
   "Jordan Addison": {
     "recYds": {
-      "line": 48.5,
+      "line": 36.5,
       "books": [
         {
-          "line": 48.5,
-          "book": "DraftKings",
-          "overPrice": -110,
-          "underPrice": -114
+          "line": 37.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 45.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 36.5,
+          "book": "caesars",
+          "overPrice": "-128",
+          "underPrice": "-105"
         },
         {
-          "line": 48.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 36.5,
+          "book": "draftkings",
+          "overPrice": "-110",
+          "underPrice": "-114"
         },
         {
-          "line": 45.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 39.5,
+          "book": "espnbet",
+          "overPrice": "-105",
+          "underPrice": "-125"
         },
         {
-          "line": 38.5,
-          "book": "Bovada",
-          "overPrice": -200,
-          "underPrice": 150
-        },
-        {
-          "line": 43.5,
-          "book": "Bovada",
-          "overPrice": -150,
-          "underPrice": 115
-        },
-        {
-          "line": 48.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 53.5,
-          "book": "Bovada",
-          "overPrice": 110,
-          "underPrice": -145
-        },
-        {
-          "line": 58.5,
-          "book": "Bovada",
-          "overPrice": 140,
-          "underPrice": -185
+          "line": 36.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -8697,67 +8349,43 @@
   },
   "T.J. Hockenson": {
     "recYds": {
-      "line": 47.5,
+      "line": 46.0,
       "books": [
         {
           "line": 47.5,
-          "book": "DraftKings",
-          "overPrice": -110,
-          "underPrice": -114
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
           "line": 46.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
-        },
-        {
-          "line": 47.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
-        },
-        {
-          "line": 47.5,
-          "book": "BetRivers",
-          "overPrice": -122,
-          "underPrice": -118
+          "book": "caesars",
+          "overPrice": "-111",
+          "underPrice": "-121"
         },
         {
           "line": 45.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 37.5,
-          "book": "Bovada",
-          "overPrice": -200,
-          "underPrice": 150
-        },
-        {
-          "line": 42.5,
-          "book": "Bovada",
-          "overPrice": -150,
-          "underPrice": 115
+          "book": "draftkings",
+          "overPrice": "-115",
+          "underPrice": "-109"
         },
         {
           "line": 47.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "book": "espnbet",
+          "overPrice": "-110",
+          "underPrice": "-120"
         },
         {
-          "line": 52.5,
-          "book": "Bovada",
-          "overPrice": 110,
-          "underPrice": -145
+          "line": 45.5,
+          "book": "bovada",
+          "overPrice": "-120",
+          "underPrice": "-110"
         },
         {
-          "line": 57.5,
-          "book": "Bovada",
-          "overPrice": 140,
-          "underPrice": -185
+          "line": 44.5,
+          "book": "betmgm",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -9144,108 +8772,72 @@
   },
   "Brock Purdy": {
     "passYds": {
-      "line": 252.5,
+      "line": 259.5,
       "books": [
         {
-          "line": 252.5,
-          "book": "DraftKings",
-          "overPrice": -112,
-          "underPrice": -112
+          "line": 260.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 251.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 260.5,
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 252.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 259.5,
+          "book": "draftkings",
+          "overPrice": "-113",
+          "underPrice": "-111"
         },
         {
-          "line": 245.5,
-          "book": "BetRivers",
-          "overPrice": -115,
-          "underPrice": -114
+          "line": 259.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         },
         {
-          "line": 222.5,
-          "book": "Bovada",
-          "overPrice": -250,
-          "underPrice": 185
-        },
-        {
-          "line": 232.5,
-          "book": "Bovada",
-          "overPrice": -190,
-          "underPrice": 145
-        },
-        {
-          "line": 242.5,
-          "book": "Bovada",
-          "overPrice": -145,
-          "underPrice": 110
-        },
-        {
-          "line": 252.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 262.5,
-          "book": "Bovada",
-          "overPrice": 110,
-          "underPrice": -145
-        },
-        {
-          "line": 272.5,
-          "book": "Bovada",
-          "overPrice": 140,
-          "underPrice": -185
-        },
-        {
-          "line": 282.5,
-          "book": "Bovada",
-          "overPrice": 170,
-          "underPrice": -230
+          "line": 259.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     },
     "rushYds": {
-      "line": 14.5,
+      "line": 15.5,
       "books": [
         {
-          "line": 14.5,
-          "book": "DraftKings",
-          "overPrice": -112,
-          "underPrice": -112
+          "line": 15.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 13.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 15.5,
+          "book": "draftkings",
+          "overPrice": "-107",
+          "underPrice": "-117"
         },
         {
-          "line": 13.5,
-          "book": "BetOnline.ag",
-          "overPrice": -108,
-          "underPrice": -120
-        },
-        {
-          "line": 14.5,
-          "book": "BetRivers",
-          "overPrice": -114,
-          "underPrice": -117
+          "line": 15.5,
+          "book": "caesars",
+          "overPrice": "-110",
+          "underPrice": "-120"
         },
         {
           "line": 14.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "book": "espnbet",
+          "overPrice": "-130",
+          "underPrice": "+100"
+        },
+        {
+          "line": 15.5,
+          "book": "bovada",
+          "overPrice": "-110",
+          "underPrice": "-120"
         }
       ]
     }
@@ -9366,67 +8958,37 @@
   },
   "George Kittle": {
     "recYds": {
-      "line": 51.5,
+      "line": 49.5,
       "books": [
         {
-          "line": 51.5,
-          "book": "DraftKings",
-          "overPrice": -111,
-          "underPrice": -113
+          "line": 49.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 51.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 49.5,
+          "book": "caesars",
+          "overPrice": "-117",
+          "underPrice": "-113"
         },
         {
-          "line": 51.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 49.5,
+          "book": "draftkings",
+          "overPrice": "-110",
+          "underPrice": "-114"
         },
         {
-          "line": 53.5,
-          "book": "BetRivers",
-          "overPrice": -113,
-          "underPrice": -118
+          "line": 49.5,
+          "book": "espnbet",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 52.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 41.5,
-          "book": "Bovada",
-          "overPrice": -190,
-          "underPrice": 145
-        },
-        {
-          "line": 46.5,
-          "book": "Bovada",
-          "overPrice": -145,
-          "underPrice": 110
-        },
-        {
-          "line": 51.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 56.5,
-          "book": "Bovada",
-          "overPrice": 110,
-          "underPrice": -145
-        },
-        {
-          "line": 61.5,
-          "book": "Bovada",
-          "overPrice": 135,
-          "underPrice": -180
+          "line": 49.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -9500,132 +9062,72 @@
   },
   "Christian McCaffrey": {
     "recYds": {
-      "line": 33.5,
+      "line": 32.5,
       "books": [
         {
-          "line": 34.5,
-          "book": "DraftKings",
-          "overPrice": -111,
-          "underPrice": -113
+          "line": 33.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
           "line": 32.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-114"
+        },
+        {
+          "line": 30.5,
+          "book": "draftkings",
+          "overPrice": "-112",
+          "underPrice": "-112"
         },
         {
           "line": 33.5,
-          "book": "BetOnline.ag",
-          "overPrice": -108,
-          "underPrice": -120
+          "book": "espnbet",
+          "overPrice": "-110",
+          "underPrice": "-120"
         },
         {
-          "line": 32.5,
-          "book": "BetRivers",
-          "overPrice": -114,
-          "underPrice": -115
-        },
-        {
-          "line": 33.5,
-          "book": "BetMGM",
-          "overPrice": -111,
-          "underPrice": -120
-        },
-        {
-          "line": 24.5,
-          "book": "Bovada",
-          "overPrice": -230,
-          "underPrice": 170
-        },
-        {
-          "line": 29.5,
-          "book": "Bovada",
-          "overPrice": -160,
-          "underPrice": 120
-        },
-        {
-          "line": 34.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 39.5,
-          "book": "Bovada",
-          "overPrice": 115,
-          "underPrice": -150
-        },
-        {
-          "line": 44.5,
-          "book": "Bovada",
-          "overPrice": 150,
-          "underPrice": -200
+          "line": 30.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     },
     "rushYds": {
-      "line": 60.5,
+      "line": 59.5,
       "books": [
         {
-          "line": 60.5,
-          "book": "DraftKings",
-          "overPrice": -113,
-          "underPrice": -111
-        },
-        {
-          "line": 61.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
-        },
-        {
-          "line": 60.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
-        },
-        {
-          "line": 63.5,
-          "book": "BetRivers",
-          "overPrice": -118,
-          "underPrice": -112
+          "line": 57.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
           "line": 59.5,
-          "book": "BetMGM",
-          "overPrice": -111,
-          "underPrice": -118
-        },
-        {
-          "line": 50.5,
-          "book": "Bovada",
-          "overPrice": -210,
-          "underPrice": 155
-        },
-        {
-          "line": 55.5,
-          "book": "Bovada",
-          "overPrice": -150,
-          "underPrice": 115
+          "book": "caesars",
+          "overPrice": "-113",
+          "underPrice": "-117"
         },
         {
           "line": 60.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
-          "line": 65.5,
-          "book": "Bovada",
-          "overPrice": 115,
-          "underPrice": -150
+          "line": 59.5,
+          "book": "espnbet",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 70.5,
-          "book": "Bovada",
-          "overPrice": 145,
-          "underPrice": -190
+          "line": 60.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -9950,163 +9452,115 @@
   },
   "Patrick Mahomes": {
     "passYds": {
-      "line": 243.0,
+      "line": 264.5,
       "books": [
         {
-          "line": 242.5,
-          "book": "DraftKings",
-          "overPrice": -112,
-          "underPrice": -112
+          "line": 266.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 245.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 264.5,
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
-          "line": 245.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 265.5,
+          "book": "caesars",
+          "overPrice": "-113",
+          "underPrice": "-115"
         },
         {
-          "line": 236.5,
-          "book": "BetRivers",
-          "overPrice": -114,
-          "underPrice": -115
+          "line": 264.5,
+          "book": "espnbet",
+          "overPrice": "-120",
+          "underPrice": "-110"
         },
         {
-          "line": 242.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 243.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 263.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     },
     "rushYds": {
-      "line": 10.5,
+      "line": 11.5,
       "books": [
         {
-          "line": 10.5,
-          "book": "DraftKings",
-          "overPrice": -111,
-          "underPrice": -113
+          "line": 11.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
+        },
+        {
+          "line": 11.5,
+          "book": "draftkings",
+          "overPrice": "-107",
+          "underPrice": "-117"
+        },
+        {
+          "line": 11.5,
+          "book": "caesars",
+          "overPrice": "-109",
+          "underPrice": "-121"
         },
         {
           "line": 9.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "book": "espnbet",
+          "overPrice": "-155",
+          "underPrice": "+120"
         },
         {
-          "line": 10.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
-        },
-        {
-          "line": 9.5,
-          "book": "BetRivers",
-          "overPrice": -109,
-          "underPrice": -122
-        },
-        {
-          "line": 10.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 10.5,
-          "book": "BetMGM",
-          "overPrice": -120,
-          "underPrice": -110
+          "line": 11.5,
+          "book": "bovada",
+          "overPrice": "-110",
+          "underPrice": "-120"
         }
       ]
     }
   },
   "Kirk Cousins": {
     "passYds": {
-      "line": 237.5,
+      "line": 234.5,
       "books": [
         {
-          "line": 237.5,
-          "book": "DraftKings",
-          "overPrice": -111,
-          "underPrice": -112
+          "line": 234.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 237.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 234.5,
+          "book": "caesars",
+          "overPrice": "-115",
+          "underPrice": "-114"
         },
         {
-          "line": 237.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
+          "line": 234.5,
+          "book": "draftkings",
+          "overPrice": "-112",
+          "underPrice": "-112"
         },
         {
-          "line": 240.5,
-          "book": "BetRivers",
-          "overPrice": -125,
-          "underPrice": -115
+          "line": 235.5,
+          "book": "espnbet",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 236.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 234.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 207.5,
-          "book": "Bovada",
-          "overPrice": -250,
-          "underPrice": 185
-        },
-        {
-          "line": 217.5,
-          "book": "Bovada",
-          "overPrice": -190,
-          "underPrice": 145
-        },
-        {
-          "line": 227.5,
-          "book": "Bovada",
-          "overPrice": -145,
-          "underPrice": 110
-        },
-        {
-          "line": 237.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 247.5,
-          "book": "Bovada",
-          "overPrice": 110,
-          "underPrice": -145
-        },
-        {
-          "line": 257.5,
-          "book": "Bovada",
-          "overPrice": 140,
-          "underPrice": -185
-        },
-        {
-          "line": 267.5,
-          "book": "Bovada",
-          "overPrice": 175,
-          "underPrice": -240
+          "line": 232.5,
+          "book": "betmgm",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     },
@@ -10179,86 +9633,74 @@
   },
   "Rashee Rice": {
     "recYds": {
-      "line": 43.5,
+      "line": 41.5,
       "books": [
         {
-          "line": 43.5,
-          "book": "DraftKings",
-          "overPrice": -115,
-          "underPrice": -109
-        },
-        {
-          "line": 43.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
-        },
-        {
-          "line": 43.5,
-          "book": "BetOnline.ag",
-          "overPrice": -116,
-          "underPrice": -111
-        },
-        {
-          "line": 44.5,
-          "book": "BetRivers",
-          "overPrice": -118,
-          "underPrice": -113
-        },
-        {
-          "line": 43.5,
-          "book": "Bovada",
-          "overPrice": -120,
-          "underPrice": -110
+          "line": 41.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
           "line": 42.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "book": "caesars",
+          "overPrice": "-117",
+          "underPrice": "-113"
+        },
+        {
+          "line": 41.5,
+          "book": "draftkings",
+          "overPrice": "-114",
+          "underPrice": "-110"
+        },
+        {
+          "line": 41.5,
+          "book": "espnbet",
+          "overPrice": "-120",
+          "underPrice": "-110"
+        },
+        {
+          "line": 41.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
   },
   "Travis Kelce": {
     "recYds": {
-      "line": 48.5,
+      "line": 41.5,
       "books": [
         {
-          "line": 48.5,
-          "book": "DraftKings",
-          "overPrice": -112,
-          "underPrice": -112
+          "line": 40.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 48.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 41.5,
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 48.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 42.5,
+          "book": "draftkings",
+          "overPrice": "-110",
+          "underPrice": "-114"
         },
         {
-          "line": 47.5,
-          "book": "BetRivers",
-          "overPrice": -114,
-          "underPrice": -117
+          "line": 40.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         },
         {
-          "line": 48.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 49.5,
-          "book": "BetMGM",
-          "overPrice": -111,
-          "underPrice": -118
+          "line": 42.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -10308,43 +9750,31 @@
   },
   "Xavier Worthy": {
     "recYds": {
-      "line": 18.0,
+      "line": 21.5,
       "books": [
         {
-          "line": 17.5,
-          "book": "DraftKings",
-          "overPrice": -116,
-          "underPrice": -108
+          "line": 21.5,
+          "book": "draftkings",
+          "overPrice": "-109",
+          "underPrice": "-116"
         },
         {
-          "line": 18.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 21.5,
+          "book": "bovada",
+          "overPrice": "-110",
+          "underPrice": "-120"
         },
         {
-          "line": 19.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 21.5,
+          "book": "caesars",
+          "overPrice": "-112",
+          "underPrice": "-117"
         },
         {
-          "line": 17.5,
-          "book": "BetRivers",
-          "overPrice": -118,
-          "underPrice": -113
-        },
-        {
-          "line": 17.5,
-          "book": "Bovada",
-          "overPrice": -120,
-          "underPrice": -110
-        },
-        {
-          "line": 19.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 20.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         }
       ]
     }
@@ -10364,84 +9794,72 @@
   },
   "Kenneth Walker III": {
     "recYds": {
-      "line": 14.5,
+      "line": 20.5,
       "books": [
         {
-          "line": 14.5,
-          "book": "DraftKings",
-          "overPrice": -111,
-          "underPrice": -113
+          "line": 20.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 14.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 20.5,
+          "book": "caesars",
+          "overPrice": "-118",
+          "underPrice": "-112"
         },
         {
-          "line": 14.5,
-          "book": "BetOnline.ag",
-          "overPrice": -112,
-          "underPrice": -115
+          "line": 21.5,
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
-          "line": 17.5,
-          "book": "BetRivers",
-          "overPrice": -110,
-          "underPrice": -121
+          "line": 20.5,
+          "book": "espnbet",
+          "overPrice": "-120",
+          "underPrice": "-110"
         },
         {
-          "line": 14.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 16.5,
-          "book": "BetMGM",
-          "overPrice": -105,
-          "underPrice": -125
+          "line": 21.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     },
     "rushYds": {
-      "line": 62.0,
+      "line": 79.5,
       "books": [
         {
-          "line": 62.5,
-          "book": "DraftKings",
-          "overPrice": -113,
-          "underPrice": -111
+          "line": 77.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 60.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 78.5,
+          "book": "caesars",
+          "overPrice": "-113",
+          "underPrice": "-117"
         },
         {
-          "line": 62.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
+          "line": 80.5,
+          "book": "draftkings",
+          "overPrice": "-110",
+          "underPrice": "-114"
         },
         {
-          "line": 60.5,
-          "book": "BetRivers",
-          "overPrice": -113,
-          "underPrice": -118
+          "line": 80.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 62.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 61.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 79.5,
+          "book": "espnbet",
+          "overPrice": "-110",
+          "underPrice": "-120"
         }
       ]
     }
@@ -10624,84 +10042,66 @@
   },
   "Emmett Johnson": {
     "recYds": {
-      "line": 15.5,
+      "line": 19.5,
       "books": [
         {
-          "line": 15.5,
-          "book": "DraftKings",
-          "overPrice": -108,
-          "underPrice": -116
+          "line": 19.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 15.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 19.5,
+          "book": "draftkings",
+          "overPrice": "-116",
+          "underPrice": "-108"
         },
         {
-          "line": 15.5,
-          "book": "BetOnline.ag",
-          "overPrice": -111,
-          "underPrice": -116
+          "line": 19.5,
+          "book": "caesars",
+          "overPrice": "-117",
+          "underPrice": "-113"
         },
         {
-          "line": 15.5,
-          "book": "BetRivers",
-          "overPrice": -112,
-          "underPrice": -120
-        },
-        {
-          "line": 15.5,
-          "book": "Bovada",
-          "overPrice": -110,
-          "underPrice": -120
-        },
-        {
-          "line": 14.5,
-          "book": "BetMGM",
-          "overPrice": -120,
-          "underPrice": -110
+          "line": 19.5,
+          "book": "bovada",
+          "overPrice": "-120",
+          "underPrice": "-110"
         }
       ]
     },
     "rushYds": {
-      "line": 20.5,
+      "line": 13.5,
       "books": [
         {
-          "line": 20.5,
-          "book": "DraftKings",
-          "overPrice": -113,
-          "underPrice": -111
+          "line": 14.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 20.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 13.5,
+          "book": "draftkings",
+          "overPrice": "-112",
+          "underPrice": "-112"
         },
         {
-          "line": 20.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
+          "line": 13.5,
+          "book": "caesars",
+          "overPrice": "-118",
+          "underPrice": "-110"
         },
         {
-          "line": 20.5,
-          "book": "BetRivers",
-          "overPrice": -110,
-          "underPrice": -121
+          "line": 13.5,
+          "book": "bovada",
+          "overPrice": "-120",
+          "underPrice": "-110"
         },
         {
-          "line": 20.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 20.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 14.5,
+          "book": "espnbet",
+          "overPrice": "-110",
+          "underPrice": "-120"
         }
       ]
     }
@@ -13987,31 +13387,31 @@
   },
   "Michael Barrow": {
     "rushYds": {
-      "line": 41.5,
+      "line": 29.5,
       "books": [
         {
-          "line": 36.5,
+          "line": 29.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
+        },
+        {
+          "line": 26.5,
           "book": "draftkings",
           "overPrice": "-121",
           "underPrice": null
         },
         {
-          "line": 44.5,
+          "line": 29.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
+        },
+        {
+          "line": 29.5,
           "book": "espnbet",
           "overPrice": "+100",
-          "underPrice": "-130"
-        },
-        {
-          "line": 41.5,
-          "book": "bovada",
-          "overPrice": "-114",
-          "underPrice": "-114"
-        },
-        {
-          "line": 41.5,
-          "book": "fanduel",
-          "overPrice": "-114",
-          "underPrice": "-114"
+          "underPrice": null
         }
       ]
     }
@@ -18813,43 +18213,43 @@
   },
   "Eli Raridon": {
     "recYds": {
-      "line": 19.5,
+      "line": 22.5,
       "books": [
         {
-          "line": 19.5,
-          "book": "DraftKings",
-          "overPrice": -112,
-          "underPrice": -112
+          "line": 22.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 19.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 22.5,
+          "book": "caesars",
+          "overPrice": "-110",
+          "underPrice": "-118"
         },
         {
-          "line": 19.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 22.5,
+          "book": "draftkings",
+          "overPrice": "-108",
+          "underPrice": "-116"
         },
         {
-          "line": 19.5,
-          "book": "BetRivers",
-          "overPrice": -114,
-          "underPrice": -117
+          "line": 22.5,
+          "book": "espnbet",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 19.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 22.5,
+          "book": "bovada",
+          "overPrice": "-110",
+          "underPrice": "-120"
         },
         {
-          "line": 19.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 21.5,
+          "book": "betmgm",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -19115,67 +18515,37 @@
   },
   "Mike Evans": {
     "recYds": {
-      "line": 59.5,
+      "line": 56.5,
       "books": [
         {
-          "line": 59.5,
-          "book": "DraftKings",
-          "overPrice": -114,
-          "underPrice": -110
+          "line": 56.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
+        },
+        {
+          "line": 56.5,
+          "book": "caesars",
+          "overPrice": "-115",
+          "underPrice": "-113"
+        },
+        {
+          "line": 56.5,
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
           "line": 59.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "book": "espnbet",
+          "overPrice": "-105",
+          "underPrice": "-125"
         },
         {
-          "line": 59.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
-        },
-        {
-          "line": 60.5,
-          "book": "BetRivers",
-          "overPrice": -118,
-          "underPrice": -113
-        },
-        {
-          "line": 60.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 49.5,
-          "book": "Bovada",
-          "overPrice": -185,
-          "underPrice": 140
-        },
-        {
-          "line": 54.5,
-          "book": "Bovada",
-          "overPrice": -145,
-          "underPrice": 110
-        },
-        {
-          "line": 59.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 64.5,
-          "book": "Bovada",
-          "overPrice": 110,
-          "underPrice": -145
-        },
-        {
-          "line": 69.5,
-          "book": "Bovada",
-          "overPrice": 135,
-          "underPrice": -180
+          "line": 56.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -19380,37 +18750,37 @@
   },
   "Tyler Higbee": {
     "recYds": {
-      "line": 29.5,
+      "line": 26.5,
       "books": [
         {
-          "line": 29.5,
-          "book": "DraftKings",
-          "overPrice": -110,
-          "underPrice": -114
+          "line": 27.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 29.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 26.5,
+          "book": "caesars",
+          "overPrice": "-118",
+          "underPrice": "-112"
         },
         {
-          "line": 29.5,
-          "book": "BetRivers",
-          "overPrice": -117,
-          "underPrice": -114
+          "line": 26.5,
+          "book": "draftkings",
+          "overPrice": "-110",
+          "underPrice": "-114"
         },
         {
-          "line": 29.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 27.5,
+          "book": "espnbet",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 31.5,
-          "book": "BetMGM",
-          "overPrice": -111,
-          "underPrice": -118
+          "line": 26.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -19448,80 +18818,74 @@
   },
   "Colby Parkinson": {
     "recYds": {
-      "line": 22.5,
+      "line": 19.5,
       "books": [
         {
-          "line": 22.5,
-          "book": "DraftKings",
-          "overPrice": -114,
-          "underPrice": -110
+          "line": 19.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 22.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 19.5,
+          "book": "caesars",
+          "overPrice": "-115",
+          "underPrice": "-113"
         },
         {
-          "line": 23.5,
-          "book": "BetRivers",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 20.5,
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
-          "line": 22.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 19.5,
+          "book": "espnbet",
+          "overPrice": "-120",
+          "underPrice": "-110"
         },
         {
-          "line": 23.5,
-          "book": "BetMGM",
-          "overPrice": -120,
-          "underPrice": -110
+          "line": 20.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
   },
   "Konata Mumpfield": {
     "recYds": {
-      "line": 45.5,
+      "line": 50.5,
       "books": [
         {
-          "line": 45.5,
-          "book": "DraftKings",
-          "overPrice": -112,
-          "underPrice": -112
+          "line": 51.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 46.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 50.5,
+          "book": "caesars",
+          "overPrice": "-113",
+          "underPrice": "-115"
         },
         {
-          "line": 45.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 49.5,
+          "book": "draftkings",
+          "overPrice": "-113",
+          "underPrice": "-111"
         },
         {
-          "line": 45.5,
-          "book": "BetRivers",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 51.5,
+          "book": "espnbet",
+          "overPrice": "-110",
+          "underPrice": "-120"
         },
         {
-          "line": 45.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 45.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 49.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -34305,10 +33669,10 @@
   },
   "Josh Jacobs": {
     "rushYds": {
-      "line": 57.0,
+      "line": 57.5,
       "books": [
         {
-          "line": 56.5,
+          "line": 57.5,
           "book": "DraftKings",
           "overPrice": -111,
           "underPrice": -113
@@ -34320,7 +33684,7 @@
           "underPrice": -114
         },
         {
-          "line": 55.5,
+          "line": 57.5,
           "book": "BetOnline.ag",
           "overPrice": -114,
           "underPrice": -114
@@ -34328,44 +33692,14 @@
         {
           "line": 57.5,
           "book": "BetRivers",
-          "overPrice": -120,
-          "underPrice": -121
+          "overPrice": -117,
+          "underPrice": -114
         },
         {
-          "line": 58.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 46.5,
-          "book": "Bovada",
-          "overPrice": -210,
-          "underPrice": 155
-        },
-        {
-          "line": 51.5,
-          "book": "Bovada",
-          "overPrice": -150,
-          "underPrice": 115
-        },
-        {
-          "line": 56.5,
+          "line": 57.5,
           "book": "Bovada",
           "overPrice": -115,
           "underPrice": -115
-        },
-        {
-          "line": 61.5,
-          "book": "Bovada",
-          "overPrice": 115,
-          "underPrice": -150
-        },
-        {
-          "line": 66.5,
-          "book": "Bovada",
-          "overPrice": 150,
-          "underPrice": -200
         }
       ]
     },
@@ -36721,48 +36055,60 @@
   },
   "Cale Hellums": {
     "passYds": {
-      "line": 69.5,
+      "line": 59.5,
       "books": [
         {
-          "line": 72.5,
-          "book": "BetOnline.ag",
-          "overPrice": -112,
-          "underPrice": -115
+          "line": 59.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 69.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 59.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 69.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 149.5,
+          "book": "espnbet",
+          "overPrice": "+1100",
+          "underPrice": null
         }
       ]
     },
     "rushYds": {
-      "line": 99.5,
+      "line": 85.5,
       "books": [
         {
-          "line": 98.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 84.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 99.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 89.5,
+          "book": "draftkings",
+          "overPrice": "-112",
+          "underPrice": null
         },
         {
-          "line": 99.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 84.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
+        },
+        {
+          "line": 85.5,
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-115"
+        },
+        {
+          "line": 89.5,
+          "book": "espnbet",
+          "overPrice": "-105",
+          "underPrice": null
         }
       ]
     }
@@ -37996,107 +37342,83 @@
   },
   "Justin Jefferson": {
     "recYds": {
-      "line": 84.0,
+      "line": 80.5,
       "books": [
         {
-          "line": 85.5,
-          "book": "DraftKings",
-          "overPrice": -112,
-          "underPrice": -112
+          "line": 81.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 82.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 80.5,
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 82.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 80.5,
+          "book": "draftkings",
+          "overPrice": "-112",
+          "underPrice": "-112"
         },
         {
-          "line": 85.5,
-          "book": "BetRivers",
-          "overPrice": -125,
-          "underPrice": -114
+          "line": 79.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         },
         {
-          "line": 82.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 80.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 65.5,
-          "book": "Bovada",
-          "overPrice": -275,
-          "underPrice": 200
-        },
-        {
-          "line": 75.5,
-          "book": "Bovada",
-          "overPrice": -170,
-          "underPrice": 130
-        },
-        {
-          "line": 85.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 95.5,
-          "book": "Bovada",
-          "overPrice": 125,
-          "underPrice": -165
-        },
-        {
-          "line": 105.5,
-          "book": "Bovada",
-          "overPrice": 175,
-          "underPrice": -240
+          "line": 80.5,
+          "book": "betmgm",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
   },
   "Aaron Jones Sr.": {
     "rushYds": {
-      "line": 40.0,
+      "line": 35.0,
       "books": [
         {
-          "line": 40.5,
+          "line": 34.5,
           "book": "fanduel",
           "overPrice": "-114",
           "underPrice": "-114"
         },
         {
-          "line": 39.5,
-          "book": "draftkings",
-          "overPrice": "-111",
-          "underPrice": "-113"
-        },
-        {
-          "line": 40.5,
+          "line": 35.5,
           "book": "caesars",
           "overPrice": "-112",
-          "underPrice": "-117"
+          "underPrice": "-118"
         },
         {
-          "line": 39.5,
-          "book": "bovada",
-          "overPrice": "-115",
+          "line": 35.5,
+          "book": "draftkings",
+          "overPrice": "-109",
           "underPrice": "-115"
         },
         {
-          "line": 39.5,
+          "line": 34.5,
           "book": "espnbet",
-          "overPrice": "-130",
-          "underPrice": "+100"
+          "overPrice": "-120",
+          "underPrice": "-110"
         },
         {
-          "line": 40.5,
+          "line": 35.5,
+          "book": "bovada",
+          "overPrice": "-110",
+          "underPrice": "-120"
+        },
+        {
+          "line": 34.5,
           "book": "betmgm",
           "overPrice": "-120",
           "underPrice": "-111"
@@ -38104,110 +37426,80 @@
       ]
     },
     "recYds": {
-      "line": 7.5,
+      "line": 8.5,
       "books": [
         {
-          "line": 7.5,
+          "line": 8.5,
           "book": "fanduel",
           "overPrice": "-114",
           "underPrice": "-114"
         },
         {
-          "line": 7.5,
+          "line": 8.5,
           "book": "draftkings",
-          "overPrice": "-113",
-          "underPrice": "-111"
+          "overPrice": "-110",
+          "underPrice": "-114"
         },
         {
-          "line": 7.5,
+          "line": 8.5,
           "book": "caesars",
-          "overPrice": "-113",
+          "overPrice": "-114",
           "underPrice": "-115"
         },
         {
-          "line": 7.5,
+          "line": 8.5,
           "book": "bovada",
           "overPrice": "-115",
           "underPrice": "-115"
         },
         {
-          "line": 7.5,
+          "line": 8.5,
           "book": "betmgm",
-          "overPrice": "-115",
-          "underPrice": "-115"
-        },
-        {
-          "line": 7.5,
-          "book": "espnbet",
-          "overPrice": "-120",
-          "underPrice": "-110"
+          "overPrice": "-111",
+          "underPrice": "-118"
         }
       ]
     }
   },
   "Jordan Mason": {
     "rushYds": {
-      "line": 54.5,
+      "line": 47.0,
       "books": [
         {
-          "line": 54.5,
-          "book": "DraftKings",
-          "overPrice": -110,
-          "underPrice": -114
+          "line": 47.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 54.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 47.5,
+          "book": "caesars",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 54.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 46.5,
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
-          "line": 54.5,
-          "book": "BetRivers",
-          "overPrice": -120,
-          "underPrice": -121
+          "line": 47.5,
+          "book": "espnbet",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 55.5,
-          "book": "BetMGM",
-          "overPrice": -111,
-          "underPrice": -118
+          "line": 46.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 44.5,
-          "book": "Bovada",
-          "overPrice": -215,
-          "underPrice": 160
-        },
-        {
-          "line": 49.5,
-          "book": "Bovada",
-          "overPrice": -150,
-          "underPrice": 115
-        },
-        {
-          "line": 54.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 59.5,
-          "book": "Bovada",
-          "overPrice": 115,
-          "underPrice": -150
-        },
-        {
-          "line": 64.5,
-          "book": "Bovada",
-          "overPrice": 150,
-          "underPrice": -200
+          "line": 45.5,
+          "book": "betmgm",
+          "overPrice": "-120",
+          "underPrice": "-111"
         }
       ]
     },
@@ -38929,48 +38221,48 @@
   },
   "Jackson Gutierrez": {
     "passYds": {
-      "line": 73.5,
+      "line": 83.5,
       "books": [
         {
-          "line": 74.5,
-          "book": "bovada",
+          "line": 83.5,
+          "book": "fanduel",
           "overPrice": "-114",
           "underPrice": "-114"
         },
         {
-          "line": 72.5,
-          "book": "fanduel",
+          "line": 83.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
+        },
+        {
+          "line": 83.5,
+          "book": "caesars",
           "overPrice": "-114",
-          "underPrice": "-114"
+          "underPrice": null
         }
       ]
     },
     "rushYds": {
-      "line": 84.5,
+      "line": 132.5,
       "books": [
         {
-          "line": 99.5,
-          "book": "betmgm",
-          "overPrice": "-115",
-          "underPrice": null
-        },
-        {
-          "line": 84.5,
-          "book": "bovada",
-          "overPrice": "-114",
-          "underPrice": "-114"
-        },
-        {
-          "line": 84.5,
+          "line": 132.5,
           "book": "fanduel",
           "overPrice": "-114",
           "underPrice": "-114"
         },
         {
-          "line": 84.5,
-          "book": "caesars",
+          "line": 132.5,
+          "book": "draftkings",
           "overPrice": "-115",
-          "underPrice": "-114"
+          "underPrice": null
+        },
+        {
+          "line": 132.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -40607,37 +39899,43 @@
       ]
     },
     "rushYds": {
-      "line": 14.5,
+      "line": 20.0,
       "books": [
         {
-          "line": 14.5,
-          "book": "DraftKings",
-          "overPrice": -109,
-          "underPrice": -115
+          "line": 19.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 14.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 21.5,
+          "book": "draftkings",
+          "overPrice": "-113",
+          "underPrice": "-111"
         },
         {
-          "line": 14.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 20.5,
+          "book": "caesars",
+          "overPrice": "-112",
+          "underPrice": "-118"
         },
         {
-          "line": 14.5,
-          "book": "BetRivers",
-          "overPrice": -113,
-          "underPrice": -117
+          "line": 19.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         },
         {
-          "line": 14.5,
-          "book": "Bovada",
-          "overPrice": -110,
-          "underPrice": -120
+          "line": 21.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
+        },
+        {
+          "line": 19.5,
+          "book": "betmgm",
+          "overPrice": "-111",
+          "underPrice": "-118"
         }
       ]
     }
@@ -44984,25 +44282,37 @@
   },
   "Godspower Nwawuihe": {
     "rushYds": {
-      "line": 62.5,
+      "line": 64.5,
       "books": [
         {
-          "line": 62.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 64.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 62.5,
-          "book": "FanDuel",
-          "overPrice": -118,
-          "underPrice": -112
+          "line": 64.5,
+          "book": "draftkings",
+          "overPrice": "-121",
+          "underPrice": null
         },
         {
-          "line": 62.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 65.5,
+          "book": "caesars",
+          "overPrice": "-115",
+          "underPrice": "-114"
+        },
+        {
+          "line": 69.5,
+          "book": "espnbet",
+          "overPrice": "+102",
+          "underPrice": null
+        },
+        {
+          "line": 64.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -47375,43 +46685,37 @@
   },
   "Tutu Atwell": {
     "recYds": {
-      "line": 9.5,
+      "line": 4.5,
       "books": [
         {
-          "line": 9.5,
-          "book": "DraftKings",
-          "overPrice": -112,
-          "underPrice": -112
+          "line": 5.5,
+          "book": "fanduel",
+          "overPrice": "-108",
+          "underPrice": "-120"
         },
         {
-          "line": 7.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 4.5,
+          "book": "draftkings",
+          "overPrice": "-114",
+          "underPrice": "-110"
         },
         {
-          "line": 9.5,
-          "book": "BetOnline.ag",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 4.5,
+          "book": "caesars",
+          "overPrice": "-113",
+          "underPrice": "-115"
         },
         {
-          "line": 10.5,
-          "book": "BetRivers",
-          "overPrice": -112,
-          "underPrice": -120
+          "line": 4.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         },
         {
-          "line": 9.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 9.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 4.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -47528,43 +46832,37 @@
   },
   "CJ Daniels": {
     "recYds": {
-      "line": 11.5,
+      "line": 7.5,
       "books": [
         {
-          "line": 11.5,
-          "book": "DraftKings",
-          "overPrice": -108,
-          "underPrice": -117
+          "line": 8.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 10.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 7.5,
+          "book": "draftkings",
+          "overPrice": "-117",
+          "underPrice": "-107"
         },
         {
-          "line": 11.5,
-          "book": "BetOnline.ag",
-          "overPrice": -105,
-          "underPrice": -123
+          "line": 7.5,
+          "book": "caesars",
+          "overPrice": "-118",
+          "underPrice": "-110"
         },
         {
-          "line": 10.5,
-          "book": "BetRivers",
-          "overPrice": -121,
-          "underPrice": -110
+          "line": 8.5,
+          "book": "espnbet",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 11.5,
-          "book": "Bovada",
-          "overPrice": -110,
-          "underPrice": -120
-        },
-        {
-          "line": 11.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 7.5,
+          "book": "bovada",
+          "overPrice": "-120",
+          "underPrice": "-110"
         }
       ]
     }
@@ -53648,120 +52946,84 @@
   },
   "Tommy DeVito": {
     "passYds": {
-      "line": 167.0,
+      "line": 181.0,
       "books": [
         {
-          "line": 166.5,
-          "book": "DraftKings",
-          "overPrice": -114,
-          "underPrice": -110
+          "line": 179.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 167.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 180.5,
+          "book": "caesars",
+          "overPrice": "-115",
+          "underPrice": "-113"
         },
         {
-          "line": 166.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
+          "line": 181.5,
+          "book": "draftkings",
+          "overPrice": "-111",
+          "underPrice": "-113"
         },
         {
-          "line": 170.5,
-          "book": "BetRivers",
-          "overPrice": -117,
-          "underPrice": -114
+          "line": 180.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
         },
         {
-          "line": 172.5,
-          "book": "BetMGM",
-          "overPrice": 100,
-          "underPrice": -135
+          "line": 181.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         },
         {
-          "line": 136.5,
-          "book": "Bovada",
-          "overPrice": -260,
-          "underPrice": 190
-        },
-        {
-          "line": 146.5,
-          "book": "Bovada",
-          "overPrice": -190,
-          "underPrice": 145
-        },
-        {
-          "line": 156.5,
-          "book": "Bovada",
-          "overPrice": -145,
-          "underPrice": 110
-        },
-        {
-          "line": 166.5,
-          "book": "Bovada",
-          "overPrice": -115,
-          "underPrice": -115
-        },
-        {
-          "line": 176.5,
-          "book": "Bovada",
-          "overPrice": 110,
-          "underPrice": -145
-        },
-        {
-          "line": 186.5,
-          "book": "Bovada",
-          "overPrice": 140,
-          "underPrice": -185
-        },
-        {
-          "line": 196.5,
-          "book": "Bovada",
-          "overPrice": 175,
-          "underPrice": -240
+          "line": 183.5,
+          "book": "betmgm",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     },
     "rushYds": {
-      "line": 19.5,
+      "line": 16.5,
       "books": [
         {
-          "line": 19.5,
-          "book": "DraftKings",
-          "overPrice": -107,
-          "underPrice": -117
+          "line": 15.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 19.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 17.5,
+          "book": "draftkings",
+          "overPrice": "-108",
+          "underPrice": "-116"
         },
         {
-          "line": 19.5,
-          "book": "BetOnline.ag",
-          "overPrice": -115,
-          "underPrice": -112
+          "line": 15.5,
+          "book": "caesars",
+          "overPrice": "-120",
+          "underPrice": "-109"
         },
         {
-          "line": 19.5,
-          "book": "BetRivers",
-          "overPrice": -114,
-          "underPrice": -117
+          "line": 17.5,
+          "book": "espnbet",
+          "overPrice": "+100",
+          "underPrice": "-130"
         },
         {
-          "line": 18.5,
-          "book": "BetMGM",
-          "overPrice": -120,
-          "underPrice": -110
+          "line": 17.5,
+          "book": "bovada",
+          "overPrice": "-110",
+          "underPrice": "-120"
         },
         {
-          "line": 19.5,
-          "book": "Bovada",
-          "overPrice": -110,
-          "underPrice": -120
+          "line": 15.5,
+          "book": "betmgm",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -54125,62 +53387,68 @@
   },
   "Xavier Smith": {
     "recYds": {
-      "line": 9.5,
+      "line": 6.5,
       "books": [
         {
-          "line": 9.5,
-          "book": "DraftKings",
-          "overPrice": -117,
-          "underPrice": -107
+          "line": 6.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 9.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 7.5,
+          "book": "draftkings",
+          "overPrice": "-117",
+          "underPrice": "-107"
         },
         {
-          "line": 9.5,
-          "book": "Bovada",
-          "overPrice": -120,
-          "underPrice": -110
+          "line": 6.5,
+          "book": "caesars",
+          "overPrice": "-115",
+          "underPrice": "-114"
         },
         {
-          "line": 10.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 6.5,
+          "book": "espnbet",
+          "overPrice": "-125",
+          "underPrice": "-105"
+        },
+        {
+          "line": 7.5,
+          "book": "bovada",
+          "overPrice": "-120",
+          "underPrice": "-110"
         }
       ]
     }
   },
   "Max Klare": {
     "recYds": {
-      "line": 4.5,
+      "line": 9.5,
       "books": [
         {
-          "line": 4.5,
-          "book": "DraftKings",
-          "overPrice": -119,
-          "underPrice": -105
+          "line": 9.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
         },
         {
-          "line": 4.5,
-          "book": "FanDuel",
-          "overPrice": -114,
-          "underPrice": -114
+          "line": 9.5,
+          "book": "draftkings",
+          "overPrice": "-110",
+          "underPrice": "-114"
         },
         {
-          "line": 4.5,
-          "book": "Bovada",
-          "overPrice": -120,
-          "underPrice": -110
+          "line": 9.5,
+          "book": "caesars",
+          "overPrice": "-110",
+          "underPrice": "-118"
         },
         {
-          "line": 4.5,
-          "book": "BetMGM",
-          "overPrice": -115,
-          "underPrice": -115
+          "line": 9.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
         }
       ]
     }
@@ -56069,6 +55337,37 @@
           "book": "fanduel",
           "overPrice": "-114",
           "underPrice": "-114"
+        }
+      ]
+    }
+  },
+  "Vic Listorti": {
+    "rushYds": {
+      "line": 27.5,
+      "books": [
+        {
+          "line": 27.5,
+          "book": "fanduel",
+          "overPrice": "-114",
+          "underPrice": "-114"
+        },
+        {
+          "line": 25.5,
+          "book": "draftkings",
+          "overPrice": "-123",
+          "underPrice": null
+        },
+        {
+          "line": 27.5,
+          "book": "bovada",
+          "overPrice": "-115",
+          "underPrice": "-115"
+        },
+        {
+          "line": 29.5,
+          "book": "espnbet",
+          "overPrice": "+102",
+          "underPrice": null
         }
       ]
     }

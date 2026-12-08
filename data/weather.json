@@ -1,8 +1,98 @@
 {
+  "New England Patriots": {
+    "windMph": 10,
+    "tempF": 46,
+    "shortForecast": "Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Baltimore Ravens": {
+    "windMph": 6,
+    "tempF": 51,
+    "shortForecast": "Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Carolina Panthers": {
+    "windMph": 6,
+    "tempF": 55,
+    "shortForecast": "Mostly Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Cincinnati Bengals": {
+    "windMph": 5,
+    "tempF": 49,
+    "shortForecast": "Areas Of Fog then Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Cleveland Browns": {
+    "windMph": 15,
+    "tempF": 46,
+    "shortForecast": "Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Detroit Lions": {
+    "dome": true
+  },
+  "Miami Dolphins": {
+    "windMph": 5,
+    "tempF": 85,
+    "shortForecast": "Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "New York Jets": {
+    "windMph": 10,
+    "tempF": 48,
+    "shortForecast": "Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Philadelphia Eagles": {
+    "windMph": 5,
+    "tempF": 48,
+    "shortForecast": "Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Washington Commanders": {
+    "windMph": 5,
+    "tempF": 51,
+    "shortForecast": "Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Las Vegas Raiders": {
+    "dome": true
+  },
   "Seattle Seahawks": {
-    "windMph": 12,
-    "tempF": 50,
-    "shortForecast": "Mostly Cloudy then Chance Light Rain",
+    "windMph": 21,
+    "tempF": 54,
+    "shortForecast": "Showers And Thunderstorms",
+    "severe": true,
+    "dome": false
+  },
+  "San Francisco 49ers": {
+    "windMph": 7,
+    "tempF": 63,
+    "shortForecast": "Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Green Bay Packers": {
+    "windMph": 9,
+    "tempF": 41,
+    "shortForecast": "Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Jacksonville Jaguars": {
+    "windMph": 9,
+    "tempF": 70,
+    "shortForecast": "Mostly Sunny",
     "severe": false,
     "dome": false
   }
