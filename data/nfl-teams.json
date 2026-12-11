@@ -249,14 +249,14 @@
   },
   "New England Patriots": {
     "league": "NFL",
-    "record": "7-5",
-    "ppg": 23.5,
-    "pa": 23.0,
-    "passOff": 244.2,
-    "rushOff": 119.2,
-    "passDef": 246.9,
-    "rushDef": 111.5,
-    "to": -0.58,
+    "record": "7-6",
+    "ppg": 22.4,
+    "pa": 22.0,
+    "passOff": 238.0,
+    "rushOff": 114.2,
+    "passDef": 248.4,
+    "rushDef": 108.4,
+    "to": -0.46,
     "ats": "",
     "wk1": true,
     "games": [
@@ -355,14 +355,22 @@
         "teamScore": 26.0,
         "oppScore": 24.0,
         "result": "W"
+      },
+      {
+        "week": "14",
+        "date": "2026-12-10",
+        "opp": "Minnesota Vikings",
+        "teamScore": 9.0,
+        "oppScore": 10.0,
+        "result": "L"
       }
     ],
     "prevPpg": 28.8,
     "prevPa": 18.8,
     "prevTo": 0.14,
-    "homePpg": 28.8,
-    "homePa": 21.6,
-    "homeGames": 5,
+    "homePpg": 25.5,
+    "homePa": 19.7,
+    "homeGames": 6,
     "awayPpg": 19.7,
     "awayPa": 24.0,
     "awayGames": 7
@@ -3257,14 +3265,14 @@
   },
   "Minnesota Vikings": {
     "league": "NFL",
-    "record": "9-3",
-    "ppg": 20.3,
-    "pa": 16.0,
-    "passOff": 206.3,
-    "rushOff": 107.5,
-    "passDef": 200.7,
-    "rushDef": 112.4,
-    "to": 0.67,
+    "record": "10-3",
+    "ppg": 19.5,
+    "pa": 15.5,
+    "passOff": 210.9,
+    "rushOff": 104.7,
+    "passDef": 197.8,
+    "rushDef": 107.9,
+    "to": 0.54,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3363,6 +3371,14 @@
         "teamScore": 30.0,
         "oppScore": 17.0,
         "result": "W"
+      },
+      {
+        "week": "14",
+        "date": "2026-12-10",
+        "opp": "New England Patriots",
+        "teamScore": 10.0,
+        "oppScore": 9.0,
+        "result": "W"
       }
     ],
     "prevPpg": 20.2,
@@ -3371,9 +3387,9 @@
     "homePpg": 22.3,
     "homePa": 16.0,
     "homeGames": 6,
-    "awayPpg": 18.3,
-    "awayPa": 16.0,
-    "awayGames": 6
+    "awayPpg": 17.1,
+    "awayPa": 15.0,
+    "awayGames": 7
   },
   "New York Jets": {
     "league": "NFL",

@@ -5002,7 +5002,7 @@
           "direction": "over",
           "_away": "Minnesota Vikings",
           "_home": "New England Patriots",
-          "status": "pending",
+          "status": "miss",
           "meta": {
             "league": "NFL",
             "type": "total",
@@ -5041,11 +5041,12 @@
       "combined_odds": 601,
       "strength": "Lean",
       "date_logged": "2026-12-08",
-      "status": "pending",
-      "graded_date": null,
+      "status": "miss",
+      "graded_date": "2026-12-11",
       "rank": 5,
-      "id": "PAR|NFL|NFL Week 14|totals|Totals B"
+      "id": "PAR|NFL|NFL Week 14|totals|Totals B",
+      "profit_units": -1.0
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-11"
 }

@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-11",
   "NFL": {
-    "sample_size": 240,
+    "sample_size": 241,
     "min_sample_size": 30,
     "calibrated": true,
-    "strong_threshold": 6.94,
-    "moderate_threshold": 3.44,
-    "hit_rate": 0.562,
-    "deviation_pct": 1.2
+    "strong_threshold": 6.93,
+    "moderate_threshold": 3.43,
+    "hit_rate": 0.564,
+    "deviation_pct": 1.4
   },
   "CFB": {
     "sample_size": 321,
