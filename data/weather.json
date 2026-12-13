@@ -1,29 +1,29 @@
 {
   "Baltimore Ravens": {
-    "windMph": 5,
-    "tempF": 50,
-    "shortForecast": "Sunny",
+    "windMph": 9,
+    "tempF": 56,
+    "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
   "Carolina Panthers": {
     "windMph": 5,
-    "tempF": 55,
-    "shortForecast": "Partly Sunny",
+    "tempF": 61,
+    "shortForecast": "Chance Light Rain",
     "severe": false,
     "dome": false
   },
   "Cincinnati Bengals": {
-    "windMph": 12,
-    "tempF": 56,
-    "shortForecast": "Partly Sunny",
+    "windMph": 6,
+    "tempF": 51,
+    "shortForecast": "Light Rain",
     "severe": false,
     "dome": false
   },
   "Cleveland Browns": {
-    "windMph": 15,
-    "tempF": 52,
-    "shortForecast": "Sunny",
+    "windMph": 10,
+    "tempF": 50,
+    "shortForecast": "Light Rain",
     "severe": false,
     "dome": false
   },
@@ -31,30 +31,30 @@
     "dome": true
   },
   "Miami Dolphins": {
-    "windMph": 14,
-    "tempF": 78,
-    "shortForecast": "Mostly Sunny",
-    "severe": false,
+    "windMph": 20,
+    "tempF": 83,
+    "shortForecast": "Chance Showers And Thunderstorms",
+    "severe": true,
     "dome": false
   },
   "New York Jets": {
-    "windMph": 7,
-    "tempF": 48,
-    "shortForecast": "Sunny",
+    "windMph": 9,
+    "tempF": 55,
+    "shortForecast": "Partly Sunny",
     "severe": false,
     "dome": false
   },
   "Philadelphia Eagles": {
-    "windMph": 5,
-    "tempF": 48,
+    "windMph": 10,
+    "tempF": 57,
     "shortForecast": "Sunny",
     "severe": false,
     "dome": false
   },
   "Washington Commanders": {
-    "windMph": 5,
-    "tempF": 50,
-    "shortForecast": "Sunny",
+    "windMph": 9,
+    "tempF": 57,
+    "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
@@ -62,30 +62,30 @@
     "dome": true
   },
   "Seattle Seahawks": {
-    "windMph": 5,
-    "tempF": 44,
-    "shortForecast": "Mostly Cloudy",
+    "windMph": 6,
+    "tempF": 49,
+    "shortForecast": "Light Rain",
     "severe": false,
     "dome": false
   },
   "San Francisco 49ers": {
-    "windMph": 13,
-    "tempF": 58,
+    "windMph": 6,
+    "tempF": 60,
     "shortForecast": "Sunny",
     "severe": false,
     "dome": false
   },
   "Green Bay Packers": {
-    "windMph": 12,
-    "tempF": 55,
-    "shortForecast": "Partly Sunny",
+    "windMph": 15,
+    "tempF": 38,
+    "shortForecast": "Sunny",
     "severe": false,
     "dome": false
   },
   "Jacksonville Jaguars": {
-    "windMph": 7,
-    "tempF": 65,
-    "shortForecast": "Mostly Sunny",
+    "windMph": 14,
+    "tempF": 74,
+    "shortForecast": "Chance Rain Showers",
     "severe": false,
     "dome": false
   }
