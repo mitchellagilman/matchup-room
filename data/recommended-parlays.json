@@ -4647,7 +4647,7 @@
           "direction": null,
           "_away": "Los Angeles Chargers",
           "_home": "Las Vegas Raiders",
-          "status": "pending",
+          "status": "miss",
           "meta": {
             "league": "NFL",
             "type": "ml",
@@ -4670,7 +4670,7 @@
           "direction": null,
           "_away": "Tampa Bay Buccaneers",
           "_home": "Baltimore Ravens",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "NFL",
             "type": "spread",
@@ -4686,10 +4686,11 @@
       "combined_odds": 309,
       "strength": "Strong",
       "date_logged": "2026-12-08",
-      "status": "pending",
-      "graded_date": null,
+      "status": "miss",
+      "graded_date": "2026-12-14",
       "rank": 1,
-      "id": "PAR|NFL|NFL Week 14|sides|Sides A"
+      "id": "PAR|NFL|NFL Week 14|sides|Sides A",
+      "profit_units": -1.0
     },
     {
       "league": "NFL",
@@ -4733,7 +4734,7 @@
           "direction": "over",
           "_away": "New Orleans Saints",
           "_home": "Carolina Panthers",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "NFL",
             "type": "total",
@@ -4756,7 +4757,7 @@
           "_player_name": "Emmett Johnson",
           "_stat": "rushYds",
           "_logged_recency_key": 202613,
-          "status": "pending",
+          "status": "miss",
           "meta": null,
           "edge": 65.5
         },
@@ -4773,7 +4774,7 @@
           "_player_name": "Emanuel Wilson",
           "_stat": "rushYds",
           "_logged_recency_key": 202613,
-          "status": "pending",
+          "status": "hit",
           "meta": null,
           "edge": 68.0
         }
@@ -4783,10 +4784,11 @@
       "combined_odds": 817,
       "strength": "Strong",
       "date_logged": "2026-12-08",
-      "status": "pending",
-      "graded_date": null,
+      "status": "miss",
+      "graded_date": "2026-12-14",
       "rank": 2,
-      "id": "PAR|NFL|NFL Week 14|mix|Mix + props"
+      "id": "PAR|NFL|NFL Week 14|mix|Mix + props",
+      "profit_units": -1.0
     },
     {
       "league": "NFL",
@@ -4807,7 +4809,7 @@
           "direction": "over",
           "_away": "New Orleans Saints",
           "_home": "Carolina Panthers",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "NFL",
             "type": "total",
@@ -4853,7 +4855,7 @@
           "direction": "over",
           "_away": "Tampa Bay Buccaneers",
           "_home": "Baltimore Ravens",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "NFL",
             "type": "total",
@@ -4893,7 +4895,7 @@
           "direction": null,
           "_away": "Indianapolis Colts",
           "_home": "Philadelphia Eagles",
-          "status": "pending",
+          "status": "miss",
           "meta": {
             "league": "NFL",
             "type": "ml",
@@ -4916,7 +4918,7 @@
           "direction": null,
           "_away": "Kansas City Chiefs",
           "_home": "Cincinnati Bengals",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "NFL",
             "type": "spread",
@@ -4939,7 +4941,7 @@
           "direction": null,
           "_away": "New Orleans Saints",
           "_home": "Carolina Panthers",
-          "status": "pending",
+          "status": "miss",
           "meta": {
             "league": "NFL",
             "type": "spread",
@@ -4955,10 +4957,11 @@
       "combined_odds": 487,
       "strength": "Medium",
       "date_logged": "2026-12-08",
-      "status": "pending",
-      "graded_date": null,
+      "status": "miss",
+      "graded_date": "2026-12-14",
       "rank": 4,
-      "id": "PAR|NFL|NFL Week 14|sides|Sides B"
+      "id": "PAR|NFL|NFL Week 14|sides|Sides B",
+      "profit_units": -1.0
     },
     {
       "league": "NFL",
@@ -5048,5 +5051,5 @@
       "profit_units": -1.0
     }
   ],
-  "updated": "2026-12-13"
+  "updated": "2026-12-14"
 }
