@@ -1281,14 +1281,14 @@
   },
   "Jacksonville Jaguars": {
     "league": "NFL",
-    "record": "8-4",
-    "ppg": 27.8,
-    "pa": 17.8,
-    "passOff": 250.0,
-    "rushOff": 111.9,
-    "passDef": 233.2,
-    "rushDef": 92.2,
-    "to": 0.42,
+    "record": "9-4",
+    "ppg": 27.7,
+    "pa": 17.2,
+    "passOff": 244.2,
+    "rushOff": 113.2,
+    "passDef": 233.0,
+    "rushDef": 89.5,
+    "to": 0.31,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1387,14 +1387,22 @@
         "teamScore": 9.0,
         "oppScore": 27.0,
         "result": "L"
+      },
+      {
+        "week": "14",
+        "date": "2026-12-14",
+        "opp": "Pittsburgh Steelers",
+        "teamScore": 27.0,
+        "oppScore": 9.0,
+        "result": "W"
       }
     ],
     "prevPpg": 27.9,
     "prevPa": 19.8,
     "prevTo": 0.67,
-    "homePpg": 33.0,
-    "homePa": 15.7,
-    "homeGames": 6,
+    "homePpg": 32.1,
+    "homePa": 14.7,
+    "homeGames": 7,
     "awayPpg": 22.5,
     "awayPa": 20.0,
     "awayGames": 6
@@ -3065,14 +3073,14 @@
   },
   "Pittsburgh Steelers": {
     "league": "NFL",
-    "record": "8-4",
-    "ppg": 21.2,
-    "pa": 18.0,
-    "passOff": 222.6,
-    "rushOff": 108.2,
-    "passDef": 241.1,
-    "rushDef": 80.9,
-    "to": 0.67,
+    "record": "8-5",
+    "ppg": 20.2,
+    "pa": 18.7,
+    "passOff": 223.2,
+    "rushOff": 104.2,
+    "passDef": 236.0,
+    "rushDef": 84.5,
+    "to": 0.69,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3171,6 +3179,14 @@
         "teamScore": 13.0,
         "oppScore": 10.0,
         "result": "W"
+      },
+      {
+        "week": "14",
+        "date": "2026-12-14",
+        "opp": "Jacksonville Jaguars",
+        "teamScore": 9.0,
+        "oppScore": 27.0,
+        "result": "L"
       }
     ],
     "prevPpg": 23.4,
@@ -3179,9 +3195,9 @@
     "homePpg": 25.2,
     "homePa": 13.8,
     "homeGames": 6,
-    "awayPpg": 17.2,
-    "awayPa": 22.2,
-    "awayGames": 6
+    "awayPpg": 16.0,
+    "awayPa": 22.9,
+    "awayGames": 7
   },
   "Miami Dolphins": {
     "league": "NFL",

@@ -1,9 +1,90 @@
 {
-  "Jacksonville Jaguars": {
-    "windMph": 16,
-    "tempF": 71,
-    "shortForecast": "Showers And Thunderstorms",
+  "Los Angeles Chargers": {
+    "dome": true
+  },
+  "Philadelphia Eagles": {
+    "windMph": 10,
+    "tempF": 41,
+    "shortForecast": "Rain",
+    "severe": false,
+    "dome": false
+  },
+  "Buffalo Bills": {
+    "windMph": 8,
+    "tempF": 29,
+    "shortForecast": "Chance Rain And Snow Showers",
+    "severe": false,
+    "dome": false
+  },
+  "Carolina Panthers": {
+    "windMph": 12,
+    "tempF": 31,
+    "shortForecast": "Partly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "Green Bay Packers": {
+    "windMph": 5,
+    "tempF": 13,
+    "shortForecast": "Clear",
     "severe": true,
+    "dome": false
+  },
+  "Houston Texans": {
+    "dome": true
+  },
+  "New York Giants": {
+    "windMph": 9,
+    "tempF": 43,
+    "shortForecast": "Areas Of Fog",
+    "severe": false,
+    "dome": false
+  },
+  "Pittsburgh Steelers": {
+    "windMph": 9,
+    "tempF": 29,
+    "shortForecast": "Rain And Snow Likely",
+    "severe": false,
+    "dome": false
+  },
+  "Tampa Bay Buccaneers": {
+    "windMph": 12,
+    "tempF": 44,
+    "shortForecast": "Scattered Rain Showers then Mostly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "Tennessee Titans": {
+    "windMph": 5,
+    "tempF": 24,
+    "shortForecast": "Chance Rain And Snow Showers then Partly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "Washington Commanders": {
+    "windMph": 12,
+    "tempF": 37,
+    "shortForecast": "Rain Showers",
+    "severe": false,
+    "dome": false
+  },
+  "Arizona Cardinals": {
+    "dome": true
+  },
+  "Los Angeles Rams": {
+    "dome": true
+  },
+  "Las Vegas Raiders": {
+    "dome": true
+  },
+  "Minnesota Vikings": {
+    "dome": true
+  },
+  "Kansas City Chiefs": {
+    "windMph": 6,
+    "tempF": 21,
+    "shortForecast": "Mostly Clear",
+    "severe": false,
     "dome": false
   }
 }
