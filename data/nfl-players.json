@@ -1697,15 +1697,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk4",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 52.0,
-        "receptions": 3,
-        "recYds": 18.0,
-        "tds": 1.0
-      },
-      {
         "date": "2026-wk5",
         "opp": "vs SEA",
         "passYds": 0.0,
@@ -1785,6 +1776,15 @@
         "receptions": 3,
         "recYds": 37.0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 0.0,
+        "rushYds": 39.0,
+        "receptions": 7,
+        "recYds": 113.0,
+        "tds": 1.0
       }
     ],
     "_id": "00-0033280",
@@ -1795,15 +1795,6 @@
     "team": "San Francisco 49ers",
     "league": "NFL",
     "games": [
-      {
-        "date": "2026-wk4",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 4,
-        "recYds": 70.0,
-        "tds": 1.0
-      },
       {
         "date": "2026-wk5",
         "opp": "vs SEA",
@@ -1883,6 +1874,15 @@
         "rushYds": 0.0,
         "receptions": 3,
         "recYds": 20.0,
+        "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 4,
+        "recYds": 38.0,
         "tds": 1.0
       }
     ],
@@ -6665,15 +6665,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2025-wk8",
-        "opp": "vs HOU",
-        "passYds": 193.0,
-        "rushYds": 23.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 2.0
-      },
-      {
         "date": "2025-wk9",
         "opp": "vs NYG",
         "passYds": 235.0,
@@ -6753,6 +6744,15 @@
         "receptions": 0,
         "recYds": 0.0,
         "tds": 2.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 0.0,
+        "rushYds": -2.0,
+        "receptions": 0,
+        "recYds": 0.0,
+        "tds": 0.0
       }
     ],
     "_id": "00-0036972",
@@ -10222,105 +10222,6 @@
     "_id": "00-0038840",
     "teamYear": 2026
   },
-  "Tucker Kraft": {
-    "pos": "TE",
-    "team": "Green Bay Packers",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2026-wk4",
-        "opp": "vs TB",
-        "passYds": 0.0,
-        "rushYds": 3.0,
-        "receptions": 6,
-        "recYds": 42.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2026-wk5",
-        "opp": "vs CHI",
-        "passYds": 0.0,
-        "rushYds": 2.0,
-        "receptions": 5,
-        "recYds": 64.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk6",
-        "opp": "vs DAL",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 5,
-        "recYds": 37.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk7",
-        "opp": "vs DET",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 4,
-        "recYds": 48.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2026-wk8",
-        "opp": "vs CAR",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 6,
-        "recYds": 53.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2026-wk9",
-        "opp": "vs NE",
-        "passYds": 0.0,
-        "rushYds": 8.0,
-        "receptions": 1,
-        "recYds": 1.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk10",
-        "opp": "vs MIN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 19.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk12",
-        "opp": "vs LA",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 24.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk13",
-        "opp": "vs NO",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 17.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk14",
-        "opp": "vs BUF",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 4,
-        "recYds": 47.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0038996",
-    "teamYear": 2026
-  },
   "Josh Downs": {
     "pos": "WR",
     "team": "Kansas City Chiefs",
@@ -13720,15 +13621,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2025-wk17",
-        "opp": "vs HOU",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 32.0,
-        "tds": 1.0
-      },
-      {
         "date": "2025-wk18",
         "opp": "vs DEN",
         "passYds": 0.0,
@@ -13808,6 +13700,15 @@
         "receptions": 2,
         "recYds": 23.0,
         "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs SF",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 1,
+        "recYds": 7.0,
+        "tds": 0.0
       }
     ],
     "_id": "00-0040189",
@@ -14000,69 +13901,6 @@
       }
     ],
     "_id": "00-0040208",
-    "teamYear": 2026
-  },
-  "Gavin Bartholomew": {
-    "pos": "TE",
-    "team": "Minnesota Vikings",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2026-wk4",
-        "opp": "vs MIA",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 4.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk5",
-        "opp": "vs NO",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 5,
-        "recYds": 33.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk7",
-        "opp": "vs IND",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 17.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk10",
-        "opp": "vs GB",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 36.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2026-wk11",
-        "opp": "vs SF",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 5.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk13",
-        "opp": "vs CAR",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 0.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0040215",
     "teamYear": 2026
   },
   "Tez Johnson": {
@@ -14791,15 +14629,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk4",
-        "opp": "vs SEA",
-        "passYds": 0.0,
-        "rushYds": 45.0,
-        "receptions": 2,
-        "recYds": 8.0,
-        "tds": 1.0
-      },
-      {
         "date": "2026-wk5",
         "opp": "vs DEN",
         "passYds": 0.0,
@@ -14879,6 +14708,15 @@
         "receptions": 1,
         "recYds": 7.0,
         "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs SF",
+        "passYds": 0.0,
+        "rushYds": 44.0,
+        "receptions": 4,
+        "recYds": 22.0,
+        "tds": 0.0
       }
     ],
     "_id": "00-0040666",
@@ -16402,15 +16240,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk4",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 13.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk5",
         "opp": "vs SEA",
         "passYds": 0.0,
@@ -16489,6 +16318,15 @@
         "rushYds": 54.0,
         "receptions": 1,
         "recYds": 6.0,
+        "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 0.0,
+        "rushYds": 31.0,
+        "receptions": 0,
+        "recYds": 0.0,
         "tds": 1.0
       }
     ],
@@ -18678,60 +18516,6 @@
     "_id": "00-0035500",
     "teamYear": 2026
   },
-  "Travis Homer": {
-    "pos": "RB",
-    "team": "Pittsburgh Steelers",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2025-wk11",
-        "opp": "vs MIN",
-        "passYds": 0.0,
-        "rushYds": -2.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk2",
-        "opp": "vs NE",
-        "passYds": 0.0,
-        "rushYds": 16.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk3",
-        "opp": "vs CIN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk4",
-        "opp": "vs CLE",
-        "passYds": 0.0,
-        "rushYds": -1.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk10",
-        "opp": "vs CIN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0035594",
-    "teamYear": 2026
-  },
   "Austin Ekeler": {
     "pos": "RB",
     "team": "Washington Commanders",
@@ -19431,15 +19215,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk5",
-        "opp": "vs PIT",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 5,
-        "recYds": 45.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk6",
         "opp": "vs TEN",
         "passYds": 0.0,
@@ -19518,6 +19293,15 @@
         "rushYds": 0.0,
         "receptions": 3,
         "recYds": 29.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 2,
+        "recYds": 13.0,
         "tds": 0.0
       }
     ],
@@ -19872,15 +19656,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2025-wk16",
-        "opp": "vs NE",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 18.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk2",
         "opp": "vs LV",
         "passYds": 0.0,
@@ -19960,6 +19735,15 @@
         "receptions": 1,
         "recYds": 8.0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs SF",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 5,
+        "recYds": 52.0,
+        "tds": 1.0
       }
     ],
     "_id": "00-0038046",
@@ -20101,6 +19885,15 @@
         "opp": "vs MIN",
         "passYds": 0.0,
         "rushYds": 7.0,
+        "receptions": 0,
+        "recYds": 0.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 0.0,
+        "rushYds": 20.0,
         "receptions": 0,
         "recYds": 0.0,
         "tds": 0.0
@@ -20493,15 +20286,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2025-wk15",
-        "opp": "vs TEN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 7.0,
-        "tds": 0.0
-      },
-      {
         "date": "2025-wk17",
         "opp": "vs CHI",
         "passYds": 0.0,
@@ -20580,6 +20364,15 @@
         "rushYds": 0.0,
         "receptions": 2,
         "recYds": 11.0,
+        "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 2,
+        "recYds": 6.0,
         "tds": 1.0
       }
     ],
@@ -21078,15 +20871,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk3",
-        "opp": "vs BUF",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 40.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk4",
         "opp": "vs SEA",
         "passYds": 0.0,
@@ -21166,6 +20950,15 @@
         "receptions": 5,
         "recYds": 136.0,
         "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs SF",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 6,
+        "recYds": 62.0,
+        "tds": 0.0
       }
     ],
     "_id": "00-0038544",
@@ -24517,33 +24310,6 @@
     "_id": "00-0040729",
     "teamYear": 2026
   },
-  "Stephen Carlson": {
-    "pos": "TE",
-    "team": "Chicago Bears",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2026-wk12",
-        "opp": "vs DET",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 30.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk13",
-        "opp": "vs JAX",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 10.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0035039",
-    "teamYear": 2026
-  },
   "Jonnu Smith": {
     "pos": "TE",
     "team": "Green Bay Packers",
@@ -27556,15 +27322,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2025-wk8",
-        "opp": "vs NE",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 4,
-        "recYds": 37.0,
-        "tds": 1.0
-      },
-      {
         "date": "2025-wk10",
         "opp": "vs NYJ",
         "passYds": 0.0,
@@ -27643,6 +27400,15 @@
         "rushYds": 0.0,
         "receptions": 2,
         "recYds": 24.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs SF",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 4,
+        "recYds": 48.0,
         "tds": 0.0
       }
     ],
@@ -27754,15 +27520,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk1",
-        "opp": "vs LA",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 6,
-        "recYds": 49.0,
-        "tds": 1.0
-      },
-      {
         "date": "2026-wk2",
         "opp": "vs MIA",
         "passYds": 0.0,
@@ -27841,6 +27598,15 @@
         "rushYds": 0.0,
         "receptions": 1,
         "recYds": 18.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 5,
+        "recYds": 106.0,
         "tds": 0.0
       }
     ],
@@ -28303,15 +28069,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2025-wk17",
-        "opp": "vs HOU",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 31.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk1",
         "opp": "vs ARI",
         "passYds": 0.0,
@@ -28391,6 +28148,15 @@
         "receptions": 6,
         "recYds": 60.0,
         "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs SF",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 3,
+        "recYds": 33.0,
+        "tds": 0.0
       }
     ],
     "_id": "00-0039915",
@@ -29831,6 +29597,15 @@
         "receptions": 1,
         "recYds": 24.0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs SF",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 1,
+        "recYds": 20.0,
+        "tds": 0.0
       }
     ],
     "_id": "00-0040184",
@@ -31136,15 +30911,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk3",
-        "opp": "vs BUF",
-        "passYds": 226.0,
-        "rushYds": 17.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 1.0
-      },
-      {
         "date": "2026-wk4",
         "opp": "vs SEA",
         "passYds": 189.0,
@@ -31224,6 +30990,15 @@
         "receptions": 0,
         "recYds": 0.0,
         "tds": 4.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs SF",
+        "passYds": 291.0,
+        "rushYds": 8.0,
+        "receptions": 0,
+        "recYds": 0.0,
+        "tds": 2.0
       }
     ],
     "_id": "00-0036355",
@@ -31415,15 +31190,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk3",
-        "opp": "vs ARI",
-        "passYds": 297.0,
-        "rushYds": 34.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 4.0
-      },
-      {
         "date": "2026-wk4",
         "opp": "vs DEN",
         "passYds": 218.0,
@@ -31503,6 +31269,15 @@
         "receptions": 0,
         "recYds": 0.0,
         "tds": 2.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 327.0,
+        "rushYds": 15.0,
+        "receptions": 0,
+        "recYds": 0.0,
+        "tds": 3.0
       }
     ],
     "_id": "00-0037834",
@@ -31613,15 +31388,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk3",
-        "opp": "vs BUF",
-        "passYds": 0.0,
-        "rushYds": 52.0,
-        "receptions": 3,
-        "recYds": -5.0,
-        "tds": 1.0
-      },
-      {
         "date": "2026-wk4",
         "opp": "vs SEA",
         "passYds": 0.0,
@@ -31700,6 +31466,15 @@
         "rushYds": 0.0,
         "receptions": 0,
         "recYds": 0.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs SF",
+        "passYds": 0.0,
+        "rushYds": 6.0,
+        "receptions": 1,
+        "recYds": 3.0,
         "tds": 0.0
       }
     ],
@@ -32105,6 +31880,15 @@
         "rushYds": 9.0,
         "receptions": 3,
         "recYds": 30.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 0.0,
+        "rushYds": 14.0,
+        "receptions": 0,
+        "recYds": 0.0,
         "tds": 0.0
       }
     ],
@@ -32945,15 +32729,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2025-wk18",
-        "opp": "vs PHI",
-        "passYds": 0.0,
-        "rushYds": 1.0,
-        "receptions": 2,
-        "recYds": 20.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk1",
         "opp": "vs LA",
         "passYds": 0.0,
@@ -33032,6 +32807,15 @@
         "rushYds": 2.0,
         "receptions": 6,
         "recYds": 80.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs LAC",
+        "passYds": 0.0,
+        "rushYds": 4.0,
+        "receptions": 4,
+        "recYds": 51.0,
         "tds": 0.0
       }
     ],
@@ -33456,6 +33240,15 @@
         "receptions": 1,
         "recYds": 14.0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs SF",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 4,
+        "recYds": 44.0,
+        "tds": 1.0
       }
     ],
     "_id": "00-0038573",
@@ -34796,105 +34589,6 @@
     "_id": "00-0028986",
     "teamYear": 2026
   },
-  "Brandin Cooks": {
-    "pos": "WR",
-    "team": "San Francisco 49ers",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2025-wk6",
-        "opp": "vs NE",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 21.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk7",
-        "opp": "vs CHI",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 3.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk8",
-        "opp": "vs TB",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 22.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk9",
-        "opp": "vs LA",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 16.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk13",
-        "opp": "vs PIT",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 13.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk17",
-        "opp": "vs PHI",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 4,
-        "recYds": 101.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk5",
-        "opp": "vs SEA",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 7.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2026-wk6",
-        "opp": "vs WAS",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 13.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk7",
-        "opp": "vs ATL",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 13.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk9",
-        "opp": "vs LV",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 25.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0031236",
-    "teamYear": 2026
-  },
   "Darren Waller": {
     "pos": "TE",
     "team": "Carolina Panthers",
@@ -35453,60 +35147,6 @@
     "_id": "00-0034351",
     "teamYear": 2026
   },
-  "Jake Browning": {
-    "pos": "QB",
-    "team": "Los Angeles Chargers",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2025-wk2",
-        "opp": "vs JAX",
-        "passYds": 241.0,
-        "rushYds": 1.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 3.0
-      },
-      {
-        "date": "2025-wk3",
-        "opp": "vs MIN",
-        "passYds": 140.0,
-        "rushYds": 3.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2025-wk4",
-        "opp": "vs DEN",
-        "passYds": 125.0,
-        "rushYds": 4.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk5",
-        "opp": "vs DET",
-        "passYds": 251.0,
-        "rushYds": 31.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 3.0
-      },
-      {
-        "date": "2025-wk12",
-        "opp": "vs NE",
-        "passYds": 14.0,
-        "rushYds": 0.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0035100",
-    "teamYear": 2026
-  },
   "Easton Stick": {
     "pos": "QB",
     "team": "Tampa Bay Buccaneers",
@@ -35756,33 +35396,6 @@
       }
     ],
     "_id": "00-0036679",
-    "teamYear": 2026
-  },
-  "Austin Trammell": {
-    "pos": "WR",
-    "team": "Jacksonville Jaguars",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2025-wk10",
-        "opp": "vs HOU",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 33.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk11",
-        "opp": "vs LAC",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 13.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0036841",
     "teamYear": 2026
   },
   "Sam Ehlinger": {
@@ -36369,150 +35982,6 @@
     "_id": "00-0038608",
     "teamYear": 2026
   },
-  "Jared Wayne": {
-    "pos": "WR",
-    "team": "Miami Dolphins",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2025-wk8",
-        "opp": "vs SF",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 20.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk1",
-        "opp": "vs BUF",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 12.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk2",
-        "opp": "vs CIN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 33.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk3",
-        "opp": "vs IND",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 20.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0038728",
-    "teamYear": 2026
-  },
-  "Jaleel McLaughlin": {
-    "pos": "RB",
-    "team": "Los Angeles Chargers",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2025-wk11",
-        "opp": "vs KC",
-        "passYds": 0.0,
-        "rushYds": 19.0,
-        "receptions": 1,
-        "recYds": -5.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2025-wk13",
-        "opp": "vs WAS",
-        "passYds": 0.0,
-        "rushYds": 24.0,
-        "receptions": 1,
-        "recYds": 6.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk14",
-        "opp": "vs LV",
-        "passYds": 0.0,
-        "rushYds": 22.0,
-        "receptions": 1,
-        "recYds": 9.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk15",
-        "opp": "vs GB",
-        "passYds": 0.0,
-        "rushYds": 4.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk16",
-        "opp": "vs JAX",
-        "passYds": 0.0,
-        "rushYds": 37.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk17",
-        "opp": "vs KC",
-        "passYds": 0.0,
-        "rushYds": 40.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk18",
-        "opp": "vs LAC",
-        "passYds": 0.0,
-        "rushYds": 41.0,
-        "receptions": 1,
-        "recYds": 17.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk2",
-        "opp": "vs TB",
-        "passYds": 0.0,
-        "rushYds": 3.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk4",
-        "opp": "vs PIT",
-        "passYds": 0.0,
-        "rushYds": 28.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2026-wk6",
-        "opp": "vs BAL",
-        "passYds": 0.0,
-        "rushYds": 41.0,
-        "receptions": 4,
-        "recYds": 14.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0038794",
-    "teamYear": 2026
-  },
   "Mitchell Tinsley": {
     "pos": "WR",
     "team": "Cincinnati Bengals",
@@ -36745,150 +36214,6 @@
       }
     ],
     "_id": "00-0039139",
-    "teamYear": 2026
-  },
-  "Jacob Cowing": {
-    "pos": "WR",
-    "team": "San Francisco 49ers",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2026-wk4",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 2.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk5",
-        "opp": "vs SEA",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 9.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk7",
-        "opp": "vs ATL",
-        "passYds": 0.0,
-        "rushYds": 10.0,
-        "receptions": 3,
-        "recYds": 38.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk9",
-        "opp": "vs LV",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 5.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0039365",
-    "teamYear": 2026
-  },
-  "Kimani Vidal": {
-    "pos": "RB",
-    "team": "Los Angeles Chargers",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2025-wk18",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 12.0,
-        "receptions": 1,
-        "recYds": -2.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk3",
-        "opp": "vs BUF",
-        "passYds": 0.0,
-        "rushYds": 6.0,
-        "receptions": 1,
-        "recYds": 14.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk4",
-        "opp": "vs SEA",
-        "passYds": 0.0,
-        "rushYds": 25.0,
-        "receptions": 2,
-        "recYds": 11.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2026-wk5",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 57.0,
-        "receptions": 1,
-        "recYds": -1.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2026-wk6",
-        "opp": "vs KC",
-        "passYds": 0.0,
-        "rushYds": 21.0,
-        "receptions": 3,
-        "recYds": 19.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk8",
-        "opp": "vs LA",
-        "passYds": 0.0,
-        "rushYds": 23.0,
-        "receptions": 2,
-        "recYds": 7.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk9",
-        "opp": "vs HOU",
-        "passYds": 0.0,
-        "rushYds": 30.0,
-        "receptions": 1,
-        "recYds": 6.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk10",
-        "opp": "vs BAL",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 14.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk11",
-        "opp": "vs NYJ",
-        "passYds": 0.0,
-        "rushYds": 36.0,
-        "receptions": 2,
-        "recYds": 18.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk12",
-        "opp": "vs NE",
-        "passYds": 0.0,
-        "rushYds": 19.0,
-        "receptions": 3,
-        "recYds": 20.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0039391",
     "teamYear": 2026
   },
   "MarShawn Lloyd": {
@@ -37746,119 +37071,12 @@
     "_id": "00-0040581",
     "teamYear": 2026
   },
-  "Kurtis Rourke": {
-    "pos": "QB",
-    "team": "San Francisco 49ers",
-    "league": "NFL",
-    "games": [],
-    "_id": "00-0040589",
-    "teamYear": 2026
-  },
   "Brennan Presley": {
     "pos": "WR",
     "team": "Los Angeles Rams",
     "league": "NFL",
     "games": [],
     "_id": "00-0040597",
-    "teamYear": 2026
-  },
-  "Tre Harris": {
-    "pos": "WR",
-    "team": "Los Angeles Chargers",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2026-wk2",
-        "opp": "vs LV",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 53.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk3",
-        "opp": "vs BUF",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 6,
-        "recYds": 76.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk4",
-        "opp": "vs SEA",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 60.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk5",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 16.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk8",
-        "opp": "vs LA",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 31.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk9",
-        "opp": "vs HOU",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 6.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk10",
-        "opp": "vs BAL",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 5,
-        "recYds": 86.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk11",
-        "opp": "vs NYJ",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 28.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk12",
-        "opp": "vs NE",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 6,
-        "recYds": 57.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk13",
-        "opp": "vs TB",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 9.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0040727",
     "teamYear": 2026
   },
   "Tyler Shough": {
@@ -38678,6 +37896,67 @@
     "league": "NFL",
     "games": [],
     "_id": "00-0041568",
+    "teamYear": 2026
+  },
+  "Harrison Bryant": {
+    "pos": "TE",
+    "team": "Indianapolis Colts",
+    "league": "NFL",
+    "games": [
+      {
+        "date": "2025-wk5",
+        "opp": "vs BAL",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 1,
+        "recYds": 5.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2025-wk9",
+        "opp": "vs DEN",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 1,
+        "recYds": 2.0,
+        "tds": 0.0
+      }
+    ],
+    "_id": "00-0036232",
+    "teamYear": 2026
+  },
+  "Devin Culp": {
+    "pos": "TE",
+    "team": "Minnesota Vikings",
+    "league": "NFL",
+    "games": [
+      {
+        "date": "2025-wk15",
+        "opp": "vs ATL",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 1,
+        "recYds": 6.0,
+        "tds": 1.0
+      }
+    ],
+    "_id": "00-0039754",
+    "teamYear": 2026
+  },
+  "Luke Grimm": {
+    "pos": "WR",
+    "team": "Los Angeles Chargers",
+    "league": "NFL",
+    "games": [],
+    "_id": "00-0040461",
+    "teamYear": 2026
+  },
+  "Tanner Arkin": {
+    "pos": "TE",
+    "team": "Green Bay Packers",
+    "league": "NFL",
+    "games": [],
+    "_id": "00-0041314",
     "teamYear": 2026
   }
 }

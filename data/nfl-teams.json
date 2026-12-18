@@ -769,14 +769,14 @@
   },
   "San Francisco 49ers": {
     "league": "NFL",
-    "record": "12-1",
+    "record": "13-1",
     "ppg": 30.5,
-    "pa": 19.8,
-    "passOff": 259.9,
-    "rushOff": 136.8,
-    "passDef": 236.5,
-    "rushDef": 85.2,
-    "to": 0.92,
+    "pa": 19.9,
+    "passOff": 264.7,
+    "rushOff": 135.7,
+    "passDef": 240.4,
+    "rushDef": 83.3,
+    "to": 0.86,
     "ats": "",
     "wk1": true,
     "games": [
@@ -883,6 +883,14 @@
         "teamScore": 27.0,
         "oppScore": 12.0,
         "result": "W"
+      },
+      {
+        "week": "15",
+        "date": "2026-12-17",
+        "opp": "Los Angeles Chargers",
+        "teamScore": 31.0,
+        "oppScore": 21.0,
+        "result": "W"
       }
     ],
     "prevPpg": 25.7,
@@ -891,9 +899,9 @@
     "homePpg": 29.8,
     "homePa": 16.2,
     "homeGames": 8,
-    "awayPpg": 31.6,
-    "awayPa": 25.6,
-    "awayGames": 5
+    "awayPpg": 31.5,
+    "awayPa": 24.8,
+    "awayGames": 6
   },
   "Seattle Seahawks": {
     "league": "NFL",
@@ -1409,14 +1417,14 @@
   },
   "Los Angeles Chargers": {
     "league": "NFL",
-    "record": "2-11",
-    "ppg": 17.8,
-    "pa": 26.1,
-    "passOff": 193.5,
-    "rushOff": 119.2,
-    "passDef": 237.8,
-    "rushDef": 118.3,
-    "to": -0.54,
+    "record": "2-12",
+    "ppg": 18.0,
+    "pa": 26.4,
+    "passOff": 200.5,
+    "rushOff": 114.9,
+    "passDef": 244.1,
+    "rushDef": 118.5,
+    "to": -0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1523,14 +1531,22 @@
         "teamScore": 41.0,
         "oppScore": 18.0,
         "result": "W"
+      },
+      {
+        "week": "15",
+        "date": "2026-12-17",
+        "opp": "San Francisco 49ers",
+        "teamScore": 21.0,
+        "oppScore": 31.0,
+        "result": "L"
       }
     ],
     "prevPpg": 21.6,
     "prevPa": 20.0,
     "prevTo": 0.28,
-    "homePpg": 16.8,
-    "homePa": 30.2,
-    "homeGames": 6,
+    "homePpg": 17.4,
+    "homePa": 30.3,
+    "homeGames": 7,
     "awayPpg": 18.6,
     "awayPa": 22.6,
     "awayGames": 7

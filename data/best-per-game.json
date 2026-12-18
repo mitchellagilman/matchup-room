@@ -9871,8 +9871,8 @@
       "_away": "San Francisco 49ers",
       "_home": "Los Angeles Chargers",
       "date_logged": "2026-12-16",
-      "status": "pending",
-      "graded_date": null
+      "status": "hit",
+      "graded_date": "2026-12-18"
     },
     {
       "id": "BPG|NFL|2026-12-19|Seattle Seahawks vs Philadelphia Eagles|team",
@@ -10300,8 +10300,8 @@
       "_stat": "recYds",
       "_logged_recency_key": 202613,
       "date_logged": "2026-12-16",
-      "status": "pending",
-      "graded_date": null
+      "status": "miss",
+      "graded_date": "2026-12-18"
     },
     {
       "id": "BPG|NFL|2026-12-20|Denver Broncos vs Las Vegas Raiders|prop",
@@ -10494,6 +10494,6 @@
       "graded_date": null
     }
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "version": 2
 }
