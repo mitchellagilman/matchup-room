@@ -36810,42 +36810,6 @@
     "_id": "00-0040198",
     "teamYear": 2026
   },
-  "Beaux Collins": {
-    "pos": "WR",
-    "team": "Atlanta Falcons",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2025-wk5",
-        "opp": "vs NO",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 7.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk8",
-        "opp": "vs PHI",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 18.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk12",
-        "opp": "vs MIN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 6.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0040432",
-    "teamYear": 2026
-  },
   "Carter Runyon": {
     "pos": "TE",
     "team": "Las Vegas Raiders",
@@ -37957,6 +37921,14 @@
     "league": "NFL",
     "games": [],
     "_id": "00-0041314",
+    "teamYear": 2026
+  },
+  "Erik Ezukanma": {
+    "pos": "WR",
+    "team": "Philadelphia Eagles",
+    "league": "NFL",
+    "games": [],
+    "_id": "00-0038092",
     "teamYear": 2026
   }
 }

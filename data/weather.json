@@ -1,67 +1,67 @@
 {
   "Philadelphia Eagles": {
-    "windMph": 0,
-    "tempF": 29,
-    "shortForecast": "Partly Cloudy",
+    "windMph": 5,
+    "tempF": 30,
+    "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
   "Buffalo Bills": {
-    "windMph": 7,
-    "tempF": 32,
-    "shortForecast": "Chance Snow Showers",
+    "windMph": 5,
+    "tempF": 24,
+    "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
   "Carolina Panthers": {
-    "windMph": 2,
-    "tempF": 30,
-    "shortForecast": "Clear",
+    "windMph": 7,
+    "tempF": 33,
+    "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
   "Green Bay Packers": {
-    "windMph": 9,
-    "tempF": 23,
+    "windMph": 6,
+    "tempF": 16,
     "shortForecast": "Mostly Cloudy",
-    "severe": false,
+    "severe": true,
     "dome": false
   },
   "Houston Texans": {
     "dome": true
   },
   "New York Giants": {
-    "windMph": 2,
-    "tempF": 31,
-    "shortForecast": "Partly Cloudy",
+    "windMph": 5,
+    "tempF": 33,
+    "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
   "Pittsburgh Steelers": {
-    "windMph": 7,
-    "tempF": 33,
-    "shortForecast": "Slight Chance Rain And Snow",
+    "windMph": 1,
+    "tempF": 27,
+    "shortForecast": "Scattered Snow Showers",
     "severe": false,
     "dome": false
   },
   "Tampa Bay Buccaneers": {
-    "windMph": 6,
-    "tempF": 52,
-    "shortForecast": "Partly Cloudy",
+    "windMph": 2,
+    "tempF": 55,
+    "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
   "Tennessee Titans": {
     "windMph": 0,
-    "tempF": 30,
+    "tempF": 27,
     "shortForecast": "Patchy Fog",
     "severe": false,
     "dome": false
   },
   "Washington Commanders": {
-    "windMph": 2,
-    "tempF": 30,
-    "shortForecast": "Mostly Clear",
+    "windMph": 3,
+    "tempF": 29,
+    "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
@@ -79,8 +79,8 @@
   },
   "Kansas City Chiefs": {
     "windMph": 5,
-    "tempF": 29,
-    "shortForecast": "Mostly Cloudy",
+    "tempF": 28,
+    "shortForecast": "Clear",
     "severe": false,
     "dome": false
   }
