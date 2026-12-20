@@ -531,27 +531,11 @@
     },
     {
       "team": "Indianapolis Colts",
-      "name": "Micheal Clemons",
-      "pos": "DE",
-      "injury": "Toe",
-      "status": "Questionable",
-      "_id": "00-0038107"
-    },
-    {
-      "team": "Indianapolis Colts",
       "name": "Will Mallory",
       "pos": "TE",
       "injury": "Hamstring",
       "status": "Out",
       "_id": "00-0038394"
-    },
-    {
-      "team": "Indianapolis Colts",
-      "name": "Justin Walley",
-      "pos": "CB",
-      "injury": "Hip",
-      "status": "Questionable",
-      "_id": "00-0040139"
     },
     {
       "team": "Indianapolis Colts",
@@ -584,6 +568,46 @@
       "injury": "Concussion",
       "status": "Out",
       "_id": "00-0040209"
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "name": "L'Jarius Sneed",
+      "pos": "CB",
+      "injury": "Knee",
+      "status": "Questionable",
+      "_id": "00-0036374"
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "name": "Jaylon Moore",
+      "pos": "T",
+      "injury": "Ankle",
+      "status": "Questionable",
+      "_id": "00-0036557"
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "name": "Jeffrey Bassa",
+      "pos": "LB",
+      "injury": "Ankle",
+      "status": "Questionable",
+      "_id": "00-0040072"
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "name": "Omarr Norman-Lott",
+      "pos": "DT",
+      "injury": "Knee",
+      "status": "Questionable",
+      "_id": "00-0040748"
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "name": "Bryson Eason",
+      "pos": "DT",
+      "injury": "Illness",
+      "status": "Questionable",
+      "_id": "00-0041358"
     },
     {
       "team": "Los Angeles Rams",
@@ -728,6 +752,46 @@
       "injury": "Chest",
       "status": "Questionable",
       "_id": "00-0035229"
+    },
+    {
+      "team": "New England Patriots",
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "injury": "Chest",
+      "status": "Questionable",
+      "_id": "00-0038476"
+    },
+    {
+      "team": "New England Patriots",
+      "name": "DeMario Douglas",
+      "pos": "WR",
+      "injury": "Ankle",
+      "status": "Questionable",
+      "_id": "00-0038621"
+    },
+    {
+      "team": "New England Patriots",
+      "name": "Drake Maye",
+      "pos": "QB",
+      "injury": "Fibula",
+      "status": "Out",
+      "_id": "00-0039851"
+    },
+    {
+      "team": "New England Patriots",
+      "name": "TreVeyon Henderson",
+      "pos": "RB",
+      "injury": "Illness",
+      "status": "Questionable",
+      "_id": "00-0040734"
+    },
+    {
+      "team": "New England Patriots",
+      "name": "Caleb Lomu",
+      "pos": "T",
+      "injury": "Knee",
+      "status": "Out",
+      "_id": "00-0041541"
     },
     {
       "team": "New Orleans Saints",

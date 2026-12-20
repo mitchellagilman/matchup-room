@@ -5116,7 +5116,7 @@
           "direction": null,
           "_away": "Seattle Seahawks",
           "_home": "Philadelphia Eagles",
-          "status": "pending",
+          "status": "hit",
           "meta": {
             "league": "NFL",
             "type": "spread",
@@ -5363,7 +5363,7 @@
           "direction": "under",
           "_away": "Chicago Bears",
           "_home": "Buffalo Bills",
-          "status": "pending",
+          "status": "miss",
           "meta": {
             "league": "NFL",
             "type": "total",
@@ -5402,10 +5402,11 @@
       "combined_odds": 634,
       "strength": "Medium",
       "date_logged": "2026-12-16",
-      "status": "pending",
-      "graded_date": null,
+      "status": "miss",
+      "graded_date": "2026-12-20",
       "rank": 4,
-      "id": "PAR|NFL|NFL Week 15|totals|Totals A"
+      "id": "PAR|NFL|NFL Week 15|totals|Totals A",
+      "profit_units": -1.0
     },
     {
       "league": "NFL",
@@ -5494,5 +5495,5 @@
       "id": "PAR|NFL|NFL Week 15|totals|Totals B"
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }

@@ -9892,8 +9892,8 @@
       "_away": "Seattle Seahawks",
       "_home": "Philadelphia Eagles",
       "date_logged": "2026-12-16",
-      "status": "pending",
-      "graded_date": null
+      "status": "hit",
+      "graded_date": "2026-12-20"
     },
     {
       "id": "BPG|NFL|2026-12-19|Chicago Bears vs Buffalo Bills|team",
@@ -9913,8 +9913,8 @@
       "_away": "Chicago Bears",
       "_home": "Buffalo Bills",
       "date_logged": "2026-12-16",
-      "status": "pending",
-      "graded_date": null
+      "status": "miss",
+      "graded_date": "2026-12-20"
     },
     {
       "id": "BPG|NFL|2026-12-20|Cincinnati Bengals vs Carolina Panthers|team",
@@ -10338,8 +10338,8 @@
       "_stat": "recYds",
       "_logged_recency_key": 202614,
       "date_logged": "2026-12-16",
-      "status": "pending",
-      "graded_date": null
+      "status": "miss",
+      "graded_date": "2026-12-20"
     },
     {
       "id": "BPG|NFL|2026-12-20|Baltimore Ravens vs Pittsburgh Steelers|prop",
@@ -10376,8 +10376,8 @@
       "_stat": "passYds",
       "_logged_recency_key": 202614,
       "date_logged": "2026-12-16",
-      "status": "pending",
-      "graded_date": null
+      "status": "miss",
+      "graded_date": "2026-12-20"
     },
     {
       "id": "BPG|NFL|2026-12-20|Jacksonville Jaguars vs Houston Texans|prop",
@@ -10494,6 +10494,6 @@
       "graded_date": null
     }
   ],
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "version": 2
 }

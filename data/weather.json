@@ -1,67 +1,53 @@
 {
-  "Philadelphia Eagles": {
-    "windMph": 5,
-    "tempF": 30,
-    "shortForecast": "Mostly Cloudy",
-    "severe": false,
-    "dome": false
-  },
-  "Buffalo Bills": {
-    "windMph": 5,
-    "tempF": 24,
-    "shortForecast": "Mostly Cloudy",
-    "severe": false,
-    "dome": false
-  },
   "Carolina Panthers": {
-    "windMph": 7,
-    "tempF": 33,
-    "shortForecast": "Mostly Cloudy",
+    "windMph": 0,
+    "tempF": 26,
+    "shortForecast": "Clear",
     "severe": false,
     "dome": false
   },
   "Green Bay Packers": {
-    "windMph": 6,
-    "tempF": 16,
+    "windMph": 2,
+    "tempF": 30,
     "shortForecast": "Mostly Cloudy",
-    "severe": true,
+    "severe": false,
     "dome": false
   },
   "Houston Texans": {
     "dome": true
   },
   "New York Giants": {
-    "windMph": 5,
-    "tempF": 33,
-    "shortForecast": "Mostly Cloudy",
+    "windMph": 2,
+    "tempF": 27,
+    "shortForecast": "Mostly Clear",
     "severe": false,
     "dome": false
   },
   "Pittsburgh Steelers": {
-    "windMph": 1,
-    "tempF": 27,
-    "shortForecast": "Scattered Snow Showers",
+    "windMph": 8,
+    "tempF": 30,
+    "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
   "Tampa Bay Buccaneers": {
-    "windMph": 2,
-    "tempF": 55,
+    "windMph": 3,
+    "tempF": 44,
     "shortForecast": "Mostly Cloudy",
     "severe": false,
     "dome": false
   },
   "Tennessee Titans": {
-    "windMph": 0,
-    "tempF": 27,
-    "shortForecast": "Patchy Fog",
+    "windMph": 5,
+    "tempF": 31,
+    "shortForecast": "Clear",
     "severe": false,
     "dome": false
   },
   "Washington Commanders": {
-    "windMph": 3,
-    "tempF": 29,
-    "shortForecast": "Mostly Cloudy",
+    "windMph": 2,
+    "tempF": 25,
+    "shortForecast": "Partly Cloudy",
     "severe": false,
     "dome": false
   },
@@ -78,8 +64,8 @@
     "dome": true
   },
   "Kansas City Chiefs": {
-    "windMph": 5,
-    "tempF": 28,
+    "windMph": 10,
+    "tempF": 41,
     "shortForecast": "Clear",
     "severe": false,
     "dome": false
