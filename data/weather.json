@@ -1,73 +1,9 @@
 {
-  "Carolina Panthers": {
-    "windMph": 0,
-    "tempF": 26,
-    "shortForecast": "Clear",
-    "severe": false,
-    "dome": false
-  },
-  "Green Bay Packers": {
-    "windMph": 2,
-    "tempF": 30,
-    "shortForecast": "Mostly Cloudy",
-    "severe": false,
-    "dome": false
-  },
-  "Houston Texans": {
-    "dome": true
-  },
-  "New York Giants": {
-    "windMph": 2,
-    "tempF": 27,
-    "shortForecast": "Mostly Clear",
-    "severe": false,
-    "dome": false
-  },
-  "Pittsburgh Steelers": {
-    "windMph": 8,
-    "tempF": 30,
-    "shortForecast": "Mostly Cloudy",
-    "severe": false,
-    "dome": false
-  },
-  "Tampa Bay Buccaneers": {
-    "windMph": 3,
-    "tempF": 44,
-    "shortForecast": "Mostly Cloudy",
-    "severe": false,
-    "dome": false
-  },
-  "Tennessee Titans": {
-    "windMph": 5,
-    "tempF": 31,
-    "shortForecast": "Clear",
-    "severe": false,
-    "dome": false
-  },
-  "Washington Commanders": {
-    "windMph": 2,
-    "tempF": 25,
-    "shortForecast": "Partly Cloudy",
-    "severe": false,
-    "dome": false
-  },
-  "Arizona Cardinals": {
-    "dome": true
-  },
-  "Los Angeles Rams": {
-    "dome": true
-  },
-  "Las Vegas Raiders": {
-    "dome": true
-  },
-  "Minnesota Vikings": {
-    "dome": true
-  },
   "Kansas City Chiefs": {
-    "windMph": 10,
-    "tempF": 41,
-    "shortForecast": "Clear",
-    "severe": false,
+    "windMph": 20,
+    "tempF": 62,
+    "shortForecast": "Mostly Sunny",
+    "severe": true,
     "dome": false
   }
 }
