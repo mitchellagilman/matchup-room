@@ -392,15 +392,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk4",
-        "opp": "vs LV",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 15.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk6",
         "opp": "vs LAC",
         "passYds": 0.0,
@@ -480,6 +471,15 @@
         "receptions": 7,
         "recYds": 100.0,
         "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs NE",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 5,
+        "recYds": 62.0,
+        "tds": 0.0
       }
     ],
     "_id": "00-0030506",
@@ -1310,15 +1310,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk4",
-        "opp": "vs BUF",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 5,
-        "recYds": 62.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk5",
         "opp": "vs LV",
         "passYds": 0.0,
@@ -1398,6 +1389,15 @@
         "receptions": 3,
         "recYds": 43.0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs KC",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 5,
+        "recYds": 40.0,
+        "tds": 1.0
       }
     ],
     "_id": "00-0033090",
@@ -2336,15 +2336,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk4",
-        "opp": "vs LV",
-        "passYds": 225.0,
-        "rushYds": 0.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 2.0
-      },
-      {
         "date": "2026-wk6",
         "opp": "vs LAC",
         "passYds": 272.0,
@@ -2424,6 +2415,15 @@
         "receptions": 0,
         "recYds": 0.0,
         "tds": 2.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs NE",
+        "passYds": 109.0,
+        "rushYds": 21.0,
+        "receptions": 0,
+        "recYds": 0.0,
+        "tds": 0.0
       }
     ],
     "_id": "00-0033873",
@@ -5459,15 +5459,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk4",
-        "opp": "vs LV",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 17.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk6",
         "opp": "vs LAC",
         "passYds": 0.0,
@@ -5546,6 +5537,15 @@
         "rushYds": 0.0,
         "receptions": 2,
         "recYds": 34.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs NE",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 2,
+        "recYds": 10.0,
         "tds": 0.0
       }
     ],
@@ -5720,15 +5720,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk4",
-        "opp": "vs BUF",
-        "passYds": 0.0,
-        "rushYds": 47.0,
-        "receptions": 3,
-        "recYds": 27.0,
-        "tds": 1.0
-      },
-      {
         "date": "2026-wk5",
         "opp": "vs LV",
         "passYds": 0.0,
@@ -5807,6 +5798,15 @@
         "rushYds": 34.0,
         "receptions": 4,
         "recYds": 1.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs KC",
+        "passYds": 0.0,
+        "rushYds": 81.0,
+        "receptions": 4,
+        "recYds": 33.0,
         "tds": 0.0
       }
     ],
@@ -8796,6 +8796,15 @@
         "receptions": 0,
         "recYds": 0.0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs KC",
+        "passYds": 255.0,
+        "rushYds": 2.0,
+        "receptions": 0,
+        "recYds": 0.0,
+        "tds": 2.0
       }
     ],
     "_id": "00-0038476",
@@ -9535,15 +9544,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk4",
-        "opp": "vs BUF",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 15.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk5",
         "opp": "vs LV",
         "passYds": 0.0,
@@ -9622,6 +9622,15 @@
         "rushYds": 0.0,
         "receptions": 3,
         "recYds": 51.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs KC",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 2,
+        "recYds": 25.0,
         "tds": 0.0
       }
     ],
@@ -9994,15 +10003,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk5",
-        "opp": "vs PIT",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 47.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk6",
         "opp": "vs TEN",
         "passYds": 0.0,
@@ -10081,6 +10081,15 @@
         "rushYds": 0.0,
         "receptions": 2,
         "recYds": 17.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs NE",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 1,
+        "recYds": 6.0,
         "tds": 0.0
       }
     ],
@@ -12226,15 +12235,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk1",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 18.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk2",
         "opp": "vs IND",
         "passYds": 0.0,
@@ -12313,6 +12313,15 @@
         "rushYds": 0.0,
         "receptions": 3,
         "recYds": 55.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs NE",
+        "passYds": 0.0,
+        "rushYds": 2.0,
+        "receptions": 1,
+        "recYds": 10.0,
         "tds": 0.0
       }
     ],
@@ -13666,15 +13675,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk3",
-        "opp": "vs JAX",
-        "passYds": 0.0,
-        "rushYds": 18.0,
-        "receptions": 1,
-        "recYds": 9.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk5",
         "opp": "vs LV",
         "passYds": 0.0,
@@ -13751,6 +13751,15 @@
         "opp": "vs MIN",
         "passYds": 0.0,
         "rushYds": 11.0,
+        "receptions": 0,
+        "recYds": 0.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs KC",
+        "passYds": 0.0,
+        "rushYds": 22.0,
         "receptions": 0,
         "recYds": 0.0,
         "tds": 0.0
@@ -15239,6 +15248,15 @@
         "receptions": 1,
         "recYds": 38.0,
         "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs NE",
+        "passYds": 0.0,
+        "rushYds": 6.0,
+        "receptions": 1,
+        "recYds": 9.0,
+        "tds": 0.0
       }
     ],
     "_id": "00-0040890",
@@ -15249,15 +15267,6 @@
     "team": "Kansas City Chiefs",
     "league": "NFL",
     "games": [
-      {
-        "date": "2026-wk4",
-        "opp": "vs LV",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 10.0,
-        "tds": 0.0
-      },
       {
         "date": "2026-wk6",
         "opp": "vs LAC",
@@ -15335,6 +15344,15 @@
         "opp": "vs CIN",
         "passYds": 0.0,
         "rushYds": 4.0,
+        "receptions": 0,
+        "recYds": 0.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs NE",
+        "passYds": 0.0,
+        "rushYds": 19.0,
         "receptions": 0,
         "recYds": 0.0,
         "tds": 0.0
@@ -18486,15 +18504,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk2",
-        "opp": "vs PIT",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 30.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk4",
         "opp": "vs BUF",
         "passYds": 0.0,
@@ -18573,6 +18582,15 @@
         "rushYds": 0.0,
         "receptions": 2,
         "recYds": 61.0,
+        "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs KC",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 3,
+        "recYds": 75.0,
         "tds": 1.0
       }
     ],
@@ -23138,15 +23156,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk1",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 19.0,
-        "tds": 1.0
-      },
-      {
         "date": "2026-wk2",
         "opp": "vs IND",
         "passYds": 0.0,
@@ -23225,6 +23234,15 @@
         "rushYds": 0.0,
         "receptions": 3,
         "recYds": 25.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs NE",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 2,
+        "recYds": 7.0,
         "tds": 0.0
       }
     ],
@@ -23646,6 +23664,15 @@
         "opp": "vs MIN",
         "passYds": 0.0,
         "rushYds": 6.0,
+        "receptions": 0,
+        "recYds": 0.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs KC",
+        "passYds": 0.0,
+        "rushYds": 2.0,
         "receptions": 0,
         "recYds": 0.0,
         "tds": 0.0
@@ -24479,15 +24506,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2025-wk16",
-        "opp": "vs BAL",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 7,
-        "recYds": 69.0,
-        "tds": 0.0
-      },
-      {
         "date": "2026-wk1",
         "opp": "vs SEA",
         "passYds": 0.0,
@@ -24566,6 +24584,15 @@
         "rushYds": 0.0,
         "receptions": 2,
         "recYds": 14.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs KC",
+        "passYds": 0.0,
+        "rushYds": -1.0,
+        "receptions": 5,
+        "recYds": 33.0,
         "tds": 0.0
       }
     ],
@@ -29071,87 +29098,6 @@
     "_id": "00-0041123",
     "teamYear": 2026
   },
-  "John FitzPatrick": {
-    "pos": "TE",
-    "team": "Kansas City Chiefs",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2025-wk1",
-        "opp": "vs DET",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 2.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk3",
-        "opp": "vs CLE",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 12.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2025-wk7",
-        "opp": "vs ARI",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 6.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk8",
-        "opp": "vs PIT",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 4.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk11",
-        "opp": "vs NYG",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 5.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk12",
-        "opp": "vs MIN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 11.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk14",
-        "opp": "vs CHI",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 14.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2025-wk15",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 3,
-        "recYds": 18.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0037306",
-    "teamYear": 2026
-  },
   "Jacory Croskey-Merritt": {
     "pos": "RB",
     "team": "Washington Commanders",
@@ -30426,15 +30372,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2026-wk1",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 173.0,
-        "receptions": 3,
-        "recYds": 18.0,
-        "tds": 2.0
-      },
-      {
         "date": "2026-wk2",
         "opp": "vs IND",
         "passYds": 0.0,
@@ -30514,6 +30451,15 @@
         "receptions": 3,
         "recYds": 16.0,
         "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs NE",
+        "passYds": 0.0,
+        "rushYds": 113.0,
+        "receptions": 1,
+        "recYds": 5.0,
+        "tds": 2.0
       }
     ],
     "_id": "00-0038134",
@@ -31461,15 +31407,6 @@
     "league": "NFL",
     "games": [
       {
-        "date": "2025-wk15",
-        "opp": "vs DEN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 2,
-        "recYds": 36.0,
-        "tds": 0.0
-      },
-      {
         "date": "2025-wk16",
         "opp": "vs CHI",
         "passYds": 0.0,
@@ -31548,6 +31485,15 @@
         "rushYds": 0.0,
         "receptions": 4,
         "recYds": 54.0,
+        "tds": 0.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs KC",
+        "passYds": 0.0,
+        "rushYds": 0.0,
+        "receptions": 3,
+        "recYds": 27.0,
         "tds": 0.0
       }
     ],
@@ -34351,119 +34297,11 @@
     "_id": "00-0039847",
     "teamYear": 2026
   },
-  "Drake Maye": {
-    "pos": "QB",
-    "team": "New England Patriots",
-    "league": "NFL",
-    "games": [
-      {
-        "date": "2026-wk1",
-        "opp": "vs SEA",
-        "passYds": 178.0,
-        "rushYds": 47.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 1.0
-      },
-      {
-        "date": "2026-wk2",
-        "opp": "vs PIT",
-        "passYds": 208.0,
-        "rushYds": 17.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk3",
-        "opp": "vs JAX",
-        "passYds": 199.0,
-        "rushYds": 18.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      },
-      {
-        "date": "2026-wk4",
-        "opp": "vs BUF",
-        "passYds": 269.0,
-        "rushYds": 54.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 3.0
-      },
-      {
-        "date": "2026-wk5",
-        "opp": "vs LV",
-        "passYds": 374.0,
-        "rushYds": 25.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 5.0
-      },
-      {
-        "date": "2026-wk6",
-        "opp": "vs NYJ",
-        "passYds": 235.0,
-        "rushYds": 24.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 3.0
-      },
-      {
-        "date": "2026-wk7",
-        "opp": "vs CHI",
-        "passYds": 321.0,
-        "rushYds": 26.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 3.0
-      },
-      {
-        "date": "2026-wk8",
-        "opp": "vs MIA",
-        "passYds": 199.0,
-        "rushYds": 4.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 3.0
-      },
-      {
-        "date": "2026-wk9",
-        "opp": "vs GB",
-        "passYds": 299.0,
-        "rushYds": 3.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 3.0
-      },
-      {
-        "date": "2026-wk10",
-        "opp": "vs DET",
-        "passYds": 48.0,
-        "rushYds": 11.0,
-        "receptions": 0,
-        "recYds": 0.0,
-        "tds": 0.0
-      }
-    ],
-    "_id": "00-0039851",
-    "teamYear": 2026
-  },
   "Kyle Williams": {
     "pos": "WR",
     "team": "New England Patriots",
     "league": "NFL",
     "games": [
-      {
-        "date": "2025-wk12",
-        "opp": "vs CIN",
-        "passYds": 0.0,
-        "rushYds": 0.0,
-        "receptions": 1,
-        "recYds": 18.0,
-        "tds": 0.0
-      },
       {
         "date": "2025-wk13",
         "opp": "vs NYG",
@@ -34544,6 +34382,15 @@
         "receptions": 1,
         "recYds": 43.0,
         "tds": 1.0
+      },
+      {
+        "date": "2026-wk15",
+        "opp": "vs KC",
+        "passYds": 0.0,
+        "rushYds": 11.0,
+        "receptions": 1,
+        "recYds": 12.0,
+        "tds": 0.0
       }
     ],
     "_id": "00-0040131",
@@ -34637,14 +34484,6 @@
       }
     ],
     "_id": "00-0040894",
-    "teamYear": 2026
-  },
-  "Garrett Nussmeier": {
-    "pos": "QB",
-    "team": "Kansas City Chiefs",
-    "league": "NFL",
-    "games": [],
-    "_id": "00-0040906",
     "teamYear": 2026
   },
   "Antonio Williams": {

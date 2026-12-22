@@ -273,14 +273,14 @@
   },
   "New England Patriots": {
     "league": "NFL",
-    "record": "7-6",
+    "record": "8-6",
     "ppg": 22.4,
-    "pa": 22.0,
-    "passOff": 238.0,
-    "rushOff": 114.2,
-    "passDef": 248.4,
-    "rushDef": 108.4,
-    "to": -0.46,
+    "pa": 21.9,
+    "passOff": 239.2,
+    "rushOff": 114.4,
+    "passDef": 238.4,
+    "rushDef": 112.1,
+    "to": -0.5,
     "ats": "",
     "wk1": true,
     "games": [
@@ -387,6 +387,14 @@
         "teamScore": 9.0,
         "oppScore": 10.0,
         "result": "L"
+      },
+      {
+        "week": "15",
+        "date": "2026-12-21",
+        "opp": "Kansas City Chiefs",
+        "teamScore": 23.0,
+        "oppScore": 20.0,
+        "result": "W"
       }
     ],
     "prevPpg": 28.8,
@@ -395,9 +403,9 @@
     "homePpg": 25.5,
     "homePa": 19.7,
     "homeGames": 6,
-    "awayPpg": 19.7,
-    "awayPa": 24.0,
-    "awayGames": 7
+    "awayPpg": 20.1,
+    "awayPa": 23.5,
+    "awayGames": 8
   },
   "Buffalo Bills": {
     "league": "NFL",
@@ -2577,14 +2585,14 @@
   },
   "Kansas City Chiefs": {
     "league": "NFL",
-    "record": "9-4",
-    "ppg": 24.5,
-    "pa": 16.6,
-    "passOff": 264.7,
-    "rushOff": 121.9,
-    "passDef": 202.2,
-    "rushDef": 106.7,
-    "to": 0.38,
+    "record": "9-5",
+    "ppg": 24.1,
+    "pa": 17.1,
+    "passOff": 253.6,
+    "rushOff": 124.7,
+    "passDef": 206.0,
+    "rushDef": 107.4,
+    "to": 0.43,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2691,14 +2699,22 @@
         "teamScore": 20.0,
         "oppScore": 30.0,
         "result": "L"
+      },
+      {
+        "week": "15",
+        "date": "2026-12-21",
+        "opp": "New England Patriots",
+        "teamScore": 20.0,
+        "oppScore": 23.0,
+        "result": "L"
       }
     ],
     "prevPpg": 21.3,
     "prevPa": 19.3,
     "prevTo": -0.06,
-    "homePpg": 31.0,
-    "homePa": 13.0,
-    "homeGames": 5,
+    "homePpg": 29.2,
+    "homePa": 14.7,
+    "homeGames": 6,
     "awayPpg": 20.4,
     "awayPa": 18.9,
     "awayGames": 8
