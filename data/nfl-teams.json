@@ -2313,14 +2313,14 @@
   },
   "Houston Texans": {
     "league": "NFL",
-    "record": "5-9",
-    "ppg": 23.1,
-    "pa": 21.1,
-    "passOff": 267.6,
-    "rushOff": 85.3,
-    "passDef": 229.1,
-    "rushDef": 111.9,
-    "to": 0.07,
+    "record": "6-9",
+    "ppg": 22.7,
+    "pa": 20.6,
+    "passOff": 257.3,
+    "rushOff": 89.1,
+    "passDef": 221.8,
+    "rushDef": 112.1,
+    "to": 0.13,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2435,6 +2435,14 @@
         "teamScore": 10.0,
         "oppScore": 16.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-24",
+        "opp": "Philadelphia Eagles",
+        "teamScore": 17.0,
+        "oppScore": 13.0,
+        "result": "W"
       }
     ],
     "prevPpg": 23.8,
@@ -2443,9 +2451,9 @@
     "homePpg": 21.4,
     "homePa": 22.7,
     "homeGames": 7,
-    "awayPpg": 24.9,
-    "awayPa": 19.6,
-    "awayGames": 7
+    "awayPpg": 23.9,
+    "awayPa": 18.8,
+    "awayGames": 8
   },
   "Arizona Cardinals": {
     "league": "NFL",
@@ -3129,14 +3137,14 @@
   },
   "Philadelphia Eagles": {
     "league": "NFL",
-    "record": "4-10",
-    "ppg": 18.6,
-    "pa": 26.1,
-    "passOff": 195.5,
-    "rushOff": 92.2,
-    "passDef": 243.9,
-    "rushDef": 132.2,
-    "to": -0.36,
+    "record": "4-11",
+    "ppg": 18.3,
+    "pa": 25.5,
+    "passOff": 190.4,
+    "rushOff": 93.8,
+    "passDef": 235.2,
+    "rushDef": 132.9,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3251,14 +3259,22 @@
         "teamScore": 17.0,
         "oppScore": 25.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-24",
+        "opp": "Houston Texans",
+        "teamScore": 13.0,
+        "oppScore": 17.0,
+        "result": "L"
       }
     ],
     "prevPpg": 22.3,
     "prevPa": 19.1,
     "prevTo": 0.61,
-    "homePpg": 15.8,
-    "homePa": 24.5,
-    "homeGames": 8,
+    "homePpg": 15.4,
+    "homePa": 23.7,
+    "homeGames": 9,
     "awayPpg": 22.5,
     "awayPa": 28.3,
     "awayGames": 6

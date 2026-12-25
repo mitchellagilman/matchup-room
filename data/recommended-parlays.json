@@ -5625,7 +5625,7 @@
           "direction": "over",
           "_away": "Houston Texans",
           "_home": "Philadelphia Eagles",
-          "status": "pending",
+          "status": "miss",
           "meta": {
             "league": "NFL",
             "type": "total",
@@ -5675,10 +5675,11 @@
       "combined_odds": 986,
       "strength": "Medium",
       "date_logged": "2026-12-22",
-      "status": "pending",
-      "graded_date": null,
+      "status": "miss",
+      "graded_date": "2026-12-25",
       "rank": 2,
-      "id": "PAR|NFL|NFL Week 16|mix|Mix + props"
+      "id": "PAR|NFL|NFL Week 16|mix|Mix + props",
+      "profit_units": -1.0
     },
     {
       "league": "NFL",
@@ -5699,7 +5700,7 @@
           "direction": "over",
           "_away": "Houston Texans",
           "_home": "Philadelphia Eagles",
-          "status": "pending",
+          "status": "miss",
           "meta": {
             "league": "NFL",
             "type": "total",
@@ -5761,10 +5762,11 @@
       "combined_odds": 591,
       "strength": "Medium",
       "date_logged": "2026-12-22",
-      "status": "pending",
-      "graded_date": null,
+      "status": "miss",
+      "graded_date": "2026-12-25",
       "rank": 3,
-      "id": "PAR|NFL|NFL Week 16|totals|Totals A"
+      "id": "PAR|NFL|NFL Week 16|totals|Totals A",
+      "profit_units": -1.0
     },
     {
       "league": "NFL",
@@ -5939,5 +5941,5 @@
       "id": "PAR|NFL|NFL Week 16|totals|Totals B"
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-25"
 }
