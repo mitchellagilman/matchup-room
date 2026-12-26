@@ -1,14 +1,14 @@
 {
   "Los Angeles Rams": {
     "league": "NFL",
-    "record": "8-6",
-    "ppg": 23.3,
+    "record": "8-7",
+    "ppg": 22.6,
     "pa": 19.1,
-    "passOff": 237.0,
-    "rushOff": 144.4,
-    "passDef": 207.2,
-    "rushDef": 98.2,
-    "to": 0.0,
+    "passOff": 233.9,
+    "rushOff": 139.4,
+    "passDef": 204.9,
+    "rushDef": 101.0,
+    "to": -0.13,
     "ats": "",
     "wk1": true,
     "games": [
@@ -123,6 +123,14 @@
         "teamScore": 30.0,
         "oppScore": 23.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-25",
+        "opp": "Seattle Seahawks",
+        "teamScore": 13.0,
+        "oppScore": 20.0,
+        "result": "L"
       }
     ],
     "prevPpg": 30.5,
@@ -131,9 +139,9 @@
     "homePpg": 21.9,
     "homePa": 18.8,
     "homeGames": 8,
-    "awayPpg": 25.2,
-    "awayPa": 19.5,
-    "awayGames": 6
+    "awayPpg": 23.4,
+    "awayPa": 19.6,
+    "awayGames": 7
   },
   "Dallas Cowboys": {
     "league": "NFL",
@@ -409,14 +417,14 @@
   },
   "Buffalo Bills": {
     "league": "NFL",
-    "record": "12-2",
-    "ppg": 30.3,
-    "pa": 22.1,
-    "passOff": 243.4,
-    "rushOff": 148.5,
-    "passDef": 251.5,
-    "rushDef": 100.5,
-    "to": -0.43,
+    "record": "13-2",
+    "ppg": 29.9,
+    "pa": 21.9,
+    "passOff": 246.5,
+    "rushOff": 144.1,
+    "passDef": 255.5,
+    "rushDef": 98.2,
+    "to": -0.4,
     "ats": "",
     "wk1": true,
     "games": [
@@ -531,6 +539,14 @@
         "teamScore": 34.0,
         "oppScore": 28.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-25",
+        "opp": "Denver Broncos",
+        "teamScore": 24.0,
+        "oppScore": 20.0,
+        "result": "W"
       }
     ],
     "prevPpg": 28.3,
@@ -539,9 +555,9 @@
     "homePpg": 28.6,
     "homePa": 19.0,
     "homeGames": 7,
-    "awayPpg": 32.0,
-    "awayPa": 25.1,
-    "awayGames": 7
+    "awayPpg": 31.0,
+    "awayPa": 24.5,
+    "awayGames": 8
   },
   "Detroit Lions": {
     "league": "NFL",
@@ -681,14 +697,14 @@
   },
   "Chicago Bears": {
     "league": "NFL",
-    "record": "11-3",
-    "ppg": 27.5,
-    "pa": 21.3,
-    "passOff": 263.1,
-    "rushOff": 135.0,
-    "passDef": 243.9,
-    "rushDef": 111.9,
-    "to": 0.0,
+    "record": "12-3",
+    "ppg": 27.1,
+    "pa": 21.1,
+    "passOff": 253.5,
+    "rushOff": 134.2,
+    "passDef": 246.3,
+    "rushDef": 106.6,
+    "to": 0.07,
     "ats": "",
     "wk1": true,
     "games": [
@@ -803,14 +819,22 @@
         "teamScore": 28.0,
         "oppScore": 34.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-25",
+        "opp": "Green Bay Packers",
+        "teamScore": 21.0,
+        "oppScore": 19.0,
+        "result": "W"
       }
     ],
     "prevPpg": 25.9,
     "prevPa": 24.4,
     "prevTo": 0.95,
-    "homePpg": 22.6,
-    "homePa": 14.0,
-    "homeGames": 7,
+    "homePpg": 22.4,
+    "homePa": 14.6,
+    "homeGames": 8,
     "awayPpg": 32.4,
     "awayPa": 28.6,
     "awayGames": 7
@@ -953,14 +977,14 @@
   },
   "Seattle Seahawks": {
     "league": "NFL",
-    "record": "9-5",
-    "ppg": 24.2,
-    "pa": 16.6,
-    "passOff": 223.7,
-    "rushOff": 123.6,
-    "passDef": 180.0,
-    "rushDef": 91.1,
-    "to": 0.14,
+    "record": "10-5",
+    "ppg": 23.9,
+    "pa": 16.3,
+    "passOff": 220.3,
+    "rushOff": 124.7,
+    "passDef": 180.7,
+    "rushDef": 89.7,
+    "to": 0.27,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1075,14 +1099,22 @@
         "teamScore": 25.0,
         "oppScore": 17.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-25",
+        "opp": "Los Angeles Rams",
+        "teamScore": 20.0,
+        "oppScore": 13.0,
+        "result": "W"
       }
     ],
     "prevPpg": 28.4,
     "prevPa": 17.2,
     "prevTo": 0.3,
-    "homePpg": 25.0,
-    "homePa": 15.6,
-    "homeGames": 8,
+    "homePpg": 24.4,
+    "homePa": 15.3,
+    "homeGames": 9,
     "awayPpg": 23.2,
     "awayPa": 17.8,
     "awayGames": 6
@@ -1225,14 +1257,14 @@
   },
   "Denver Broncos": {
     "league": "NFL",
-    "record": "11-3",
-    "ppg": 24.1,
-    "pa": 21.4,
-    "passOff": 216.9,
-    "rushOff": 92.4,
-    "passDef": 229.6,
-    "rushDef": 124.1,
-    "to": 0.14,
+    "record": "11-4",
+    "ppg": 23.8,
+    "pa": 21.5,
+    "passOff": 223.1,
+    "rushOff": 90.7,
+    "passDef": 233.7,
+    "rushDef": 121.3,
+    "to": 0.2,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1347,14 +1379,22 @@
         "teamScore": 31.0,
         "oppScore": 30.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-25",
+        "opp": "Buffalo Bills",
+        "teamScore": 20.0,
+        "oppScore": 24.0,
+        "result": "L"
       }
     ],
     "prevPpg": 23.6,
     "prevPa": 18.3,
     "prevTo": 0.05,
-    "homePpg": 29.0,
-    "homePa": 18.5,
-    "homeGames": 6,
+    "homePpg": 27.7,
+    "homePa": 19.3,
+    "homeGames": 7,
     "awayPpg": 20.4,
     "awayPa": 23.5,
     "awayGames": 8
@@ -1905,14 +1945,14 @@
   },
   "Green Bay Packers": {
     "league": "NFL",
-    "record": "8-6",
-    "ppg": 24.1,
-    "pa": 22.4,
-    "passOff": 277.9,
-    "rushOff": 79.7,
-    "passDef": 208.1,
-    "rushDef": 129.8,
-    "to": 0.71,
+    "record": "8-7",
+    "ppg": 23.7,
+    "pa": 22.3,
+    "passOff": 278.0,
+    "rushOff": 76.6,
+    "passDef": 202.3,
+    "rushDef": 129.3,
+    "to": 0.6,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2027,6 +2067,14 @@
         "teamScore": 28.0,
         "oppScore": 7.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-25",
+        "opp": "Chicago Bears",
+        "teamScore": 19.0,
+        "oppScore": 21.0,
+        "result": "L"
       }
     ],
     "prevPpg": 23.0,
@@ -2035,9 +2083,9 @@
     "homePpg": 24.3,
     "homePa": 21.6,
     "homeGames": 7,
-    "awayPpg": 23.9,
-    "awayPa": 23.3,
-    "awayGames": 7
+    "awayPpg": 23.2,
+    "awayPa": 23.0,
+    "awayGames": 8
   },
   "Baltimore Ravens": {
     "league": "NFL",

@@ -1,25 +1,4 @@
 {
-  "Chicago Bears": {
-    "windMph": 15,
-    "tempF": 21,
-    "shortForecast": "Partly Cloudy",
-    "severe": false,
-    "dome": false
-  },
-  "Denver Broncos": {
-    "windMph": 12,
-    "tempF": 27,
-    "shortForecast": "Mostly Cloudy",
-    "severe": false,
-    "dome": false
-  },
-  "Seattle Seahawks": {
-    "windMph": 9,
-    "tempF": 43,
-    "shortForecast": "Light Rain",
-    "severe": false,
-    "dome": false
-  },
   "Indianapolis Colts": {
     "dome": true
   },
@@ -30,15 +9,15 @@
     "dome": true
   },
   "Baltimore Ravens": {
-    "windMph": 16,
-    "tempF": 41,
+    "windMph": 7,
+    "tempF": 48,
     "shortForecast": "Mostly Sunny",
     "severe": false,
     "dome": false
   },
   "Miami Dolphins": {
-    "windMph": 17,
-    "tempF": 63,
+    "windMph": 15,
+    "tempF": 75,
     "shortForecast": "Partly Sunny",
     "severe": false,
     "dome": false
@@ -47,17 +26,17 @@
     "dome": true
   },
   "New York Jets": {
-    "windMph": 18,
-    "tempF": 42,
-    "shortForecast": "Light Rain then Partly Sunny",
-    "severe": true,
+    "windMph": 10,
+    "tempF": 46,
+    "shortForecast": "Mostly Sunny",
+    "severe": false,
     "dome": false
   },
   "Pittsburgh Steelers": {
-    "windMph": 22,
-    "tempF": 32,
-    "shortForecast": "Chance Snow Showers",
-    "severe": true,
+    "windMph": 12,
+    "tempF": 29,
+    "shortForecast": "Mostly Clear",
+    "severe": false,
     "dome": false
   },
   "Las Vegas Raiders": {
@@ -65,9 +44,9 @@
   },
   "Kansas City Chiefs": {
     "windMph": 5,
-    "tempF": 18,
-    "shortForecast": "Clear",
-    "severe": true,
+    "tempF": 33,
+    "shortForecast": "Mostly Cloudy",
+    "severe": false,
     "dome": false
   },
   "Dallas Cowboys": {
