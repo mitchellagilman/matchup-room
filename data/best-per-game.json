@@ -10595,8 +10595,8 @@
       "_away": "Cincinnati Bengals",
       "_home": "Indianapolis Colts",
       "date_logged": "2026-12-22",
-      "status": "pending",
-      "graded_date": null
+      "status": "miss",
+      "graded_date": "2026-12-27"
     },
     {
       "id": "BPG|NFL|2026-12-26|Washington Commanders vs Minnesota Vikings|team",
@@ -10616,8 +10616,8 @@
       "_away": "Washington Commanders",
       "_home": "Minnesota Vikings",
       "date_logged": "2026-12-22",
-      "status": "pending",
-      "graded_date": null
+      "status": "miss",
+      "graded_date": "2026-12-27"
     },
     {
       "id": "BPG|NFL|2026-12-27|Tampa Bay Buccaneers vs Atlanta Falcons|team",
@@ -10864,8 +10864,8 @@
       "_stat": "passYds",
       "_logged_recency_key": 202615,
       "date_logged": "2026-12-22",
-      "status": "pending",
-      "graded_date": null
+      "status": "miss",
+      "graded_date": "2026-12-27"
     },
     {
       "id": "BPG|NFL|2026-12-27|San Francisco 49ers vs Kansas City Chiefs|prop",
@@ -10940,8 +10940,8 @@
       "_stat": "passYds",
       "_logged_recency_key": 202615,
       "date_logged": "2026-12-22",
-      "status": "pending",
-      "graded_date": null
+      "status": "miss",
+      "graded_date": "2026-12-27"
     },
     {
       "id": "BPG|NFL|2026-12-27|Jacksonville Jaguars vs Dallas Cowboys|prop",
@@ -11134,6 +11134,6 @@
       "graded_date": null
     }
   ],
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "version": 2
 }

@@ -83,6 +83,14 @@
     },
     {
       "team": "Baltimore Ravens",
+      "name": "Jaylinn Hawkins",
+      "pos": "S",
+      "injury": "Back",
+      "status": "Out",
+      "_id": "00-0036302"
+    },
+    {
+      "team": "Baltimore Ravens",
       "name": "Kyle Hamilton",
       "pos": "S",
       "injury": "Groin",
@@ -331,14 +339,6 @@
     },
     {
       "team": "Cleveland Browns",
-      "name": "Quincy Williams",
-      "pos": "LB",
-      "injury": "Concussion",
-      "status": "Questionable",
-      "_id": "00-0035680"
-    },
-    {
-      "team": "Cleveland Browns",
       "name": "Tyson Campbell",
       "pos": "CB",
       "injury": "Knee",
@@ -408,6 +408,70 @@
       "injury": "Ankle",
       "status": "Out",
       "_id": "00-0036952"
+    },
+    {
+      "team": "Detroit Lions",
+      "name": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "injury": "Ribs",
+      "status": "Questionable",
+      "_id": "00-0036963"
+    },
+    {
+      "team": "Detroit Lions",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "injury": "Ankle",
+      "status": "Questionable",
+      "_id": "00-0037197"
+    },
+    {
+      "team": "Detroit Lions",
+      "name": "Devin Cochran",
+      "pos": "T",
+      "injury": "Knee",
+      "status": "Questionable",
+      "_id": "00-0037414"
+    },
+    {
+      "team": "Detroit Lions",
+      "name": "Trevor Nowaske",
+      "pos": "LB",
+      "injury": "Illness",
+      "status": "Questionable",
+      "_id": "00-0038660"
+    },
+    {
+      "team": "Detroit Lions",
+      "name": "Tyler Lacy",
+      "pos": "DE",
+      "injury": "Shoulder",
+      "status": "Questionable",
+      "_id": "00-0038940"
+    },
+    {
+      "team": "Detroit Lions",
+      "name": "Giovanni Manu",
+      "pos": "T",
+      "injury": "Achilles",
+      "status": "Out",
+      "_id": "00-0039362"
+    },
+    {
+      "team": "Detroit Lions",
+      "name": "Thomas Harper",
+      "pos": "S",
+      "injury": "Ankle",
+      "status": "Out",
+      "_id": "00-0039660"
+    },
+    {
+      "team": "Detroit Lions",
+      "name": "Blake Miller",
+      "pos": "T",
+      "injury": "Knee",
+      "status": "Out",
+      "_id": "00-0041439"
     },
     {
       "team": "Green Bay Packers",
@@ -731,6 +795,14 @@
     },
     {
       "team": "New England Patriots",
+      "name": "Christian Gonzalez",
+      "pos": "CB",
+      "injury": "Illness",
+      "status": "Questionable",
+      "_id": "00-0039147"
+    },
+    {
+      "team": "New England Patriots",
       "name": "Drake Maye",
       "pos": "QB",
       "injury": "Fibula",
@@ -763,6 +835,14 @@
     },
     {
       "team": "New Orleans Saints",
+      "name": "Vernon Broughton",
+      "pos": "DT",
+      "injury": "Illness",
+      "status": "Questionable",
+      "_id": "00-0040642"
+    },
+    {
+      "team": "New Orleans Saints",
       "name": "Tyler Shough",
       "pos": "QB",
       "injury": "Shoulder",
@@ -778,11 +858,43 @@
       "_id": "00-0041099"
     },
     {
+      "team": "New York Giants",
+      "name": "Jon Runyan",
+      "pos": "G",
+      "injury": "Knee",
+      "status": "Out",
+      "_id": "00-0036246"
+    },
+    {
+      "team": "New York Giants",
+      "name": "Darnell Mooney",
+      "pos": "WR",
+      "injury": "Knee",
+      "status": "Out",
+      "_id": "00-0036309"
+    },
+    {
+      "team": "New York Giants",
+      "name": "Paulson Adebo",
+      "pos": "CB",
+      "injury": "Shoulder",
+      "status": "Out",
+      "_id": "00-0036937"
+    },
+    {
+      "team": "New York Giants",
+      "name": "Deonte Banks",
+      "pos": "CB",
+      "injury": "Concussion",
+      "status": "Out",
+      "_id": "00-0039000"
+    },
+    {
       "team": "New York Jets",
       "name": "Dylan Parham",
       "pos": "G",
       "injury": "Knee",
-      "status": "Questionable",
+      "status": "Doubtful",
       "_id": "00-0037255"
     },
     {
@@ -891,14 +1003,6 @@
     },
     {
       "team": "Pittsburgh Steelers",
-      "name": "Chris Boswell",
-      "pos": "K",
-      "injury": "Back",
-      "status": "Questionable",
-      "_id": "00-0031136"
-    },
-    {
-      "team": "Pittsburgh Steelers",
       "name": "Mason Rudolph",
       "pos": "QB",
       "injury": "Hamstring",
@@ -918,16 +1022,8 @@
       "name": "Pat Freiermuth",
       "pos": "TE",
       "injury": "Knee",
-      "status": "Questionable",
+      "status": "Out",
       "_id": "00-0036894"
-    },
-    {
-      "team": "Pittsburgh Steelers",
-      "name": "Nick Herbig",
-      "pos": "LB",
-      "injury": "Ribs",
-      "status": "Questionable",
-      "_id": "00-0038577"
     },
     {
       "team": "Pittsburgh Steelers",

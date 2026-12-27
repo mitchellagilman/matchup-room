@@ -1,24 +1,18 @@
 {
-  "Indianapolis Colts": {
-    "dome": true
-  },
-  "Minnesota Vikings": {
-    "dome": true
-  },
   "Atlanta Falcons": {
     "dome": true
   },
   "Baltimore Ravens": {
-    "windMph": 7,
-    "tempF": 48,
-    "shortForecast": "Mostly Sunny",
+    "windMph": 5,
+    "tempF": 46,
+    "shortForecast": "Cloudy",
     "severe": false,
     "dome": false
   },
   "Miami Dolphins": {
-    "windMph": 15,
-    "tempF": 75,
-    "shortForecast": "Partly Sunny",
+    "windMph": 3,
+    "tempF": 78,
+    "shortForecast": "Mostly Sunny then Chance Rain Showers",
     "severe": false,
     "dome": false
   },
@@ -26,16 +20,16 @@
     "dome": true
   },
   "New York Jets": {
-    "windMph": 10,
-    "tempF": 46,
-    "shortForecast": "Mostly Sunny",
+    "windMph": 3,
+    "tempF": 48,
+    "shortForecast": "Cloudy",
     "severe": false,
     "dome": false
   },
   "Pittsburgh Steelers": {
-    "windMph": 12,
-    "tempF": 29,
-    "shortForecast": "Mostly Clear",
+    "windMph": 5,
+    "tempF": 48,
+    "shortForecast": "Mostly Cloudy then Slight Chance Light Rain",
     "severe": false,
     "dome": false
   },
@@ -44,8 +38,8 @@
   },
   "Kansas City Chiefs": {
     "windMph": 5,
-    "tempF": 33,
-    "shortForecast": "Mostly Cloudy",
+    "tempF": 27,
+    "shortForecast": "Clear",
     "severe": false,
     "dome": false
   },

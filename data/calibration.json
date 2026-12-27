@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "NFL": {
-    "sample_size": 278,
+    "sample_size": 281,
     "min_sample_size": 30,
     "calibrated": true,
-    "strong_threshold": 6.87,
-    "moderate_threshold": 3.37,
-    "hit_rate": 0.576,
-    "deviation_pct": 2.6
+    "strong_threshold": 6.89,
+    "moderate_threshold": 3.39,
+    "hit_rate": 0.573,
+    "deviation_pct": 2.3
   },
   "CFB": {
-    "sample_size": 322,
+    "sample_size": 323,
     "min_sample_size": 30,
     "calibrated": true,
-    "strong_threshold": 7.03,
-    "moderate_threshold": 3.53,
-    "hit_rate": 0.543,
-    "deviation_pct": -0.7
+    "strong_threshold": 7.04,
+    "moderate_threshold": 3.54,
+    "hit_rate": 0.542,
+    "deviation_pct": -0.8
   }
 }
