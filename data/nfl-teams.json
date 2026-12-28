@@ -145,14 +145,14 @@
   },
   "Dallas Cowboys": {
     "league": "NFL",
-    "record": "5-9",
-    "ppg": 29.1,
+    "record": "5-10",
+    "ppg": 28.8,
     "pa": 29.8,
-    "passOff": 266.7,
-    "rushOff": 108.9,
-    "passDef": 244.1,
-    "rushDef": 152.4,
-    "to": -0.29,
+    "passOff": 268.1,
+    "rushOff": 106.9,
+    "passDef": 237.3,
+    "rushDef": 154.0,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -267,28 +267,36 @@
         "teamScore": 23.0,
         "oppScore": 30.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Jacksonville Jaguars",
+        "teamScore": 24.0,
+        "oppScore": 30.0,
+        "result": "L"
       }
     ],
     "prevPpg": 27.7,
     "prevPa": 30.1,
     "prevTo": -0.53,
-    "homePpg": 34.7,
-    "homePa": 32.3,
-    "homeGames": 7,
+    "homePpg": 33.4,
+    "homePa": 32.0,
+    "homeGames": 8,
     "awayPpg": 23.6,
     "awayPa": 27.3,
     "awayGames": 7
   },
   "New England Patriots": {
     "league": "NFL",
-    "record": "8-6",
-    "ppg": 22.4,
-    "pa": 21.9,
-    "passOff": 239.2,
-    "rushOff": 114.4,
-    "passDef": 238.4,
-    "rushDef": 112.1,
-    "to": -0.5,
+    "record": "8-7",
+    "ppg": 20.9,
+    "pa": 22.7,
+    "passOff": 226.5,
+    "rushOff": 111.5,
+    "passDef": 242.2,
+    "rushDef": 116.7,
+    "to": -0.4,
     "ats": "",
     "wk1": true,
     "games": [
@@ -403,6 +411,14 @@
         "teamScore": 23.0,
         "oppScore": 20.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "New York Jets",
+        "teamScore": 0.0,
+        "oppScore": 34.0,
+        "result": "L"
       }
     ],
     "prevPpg": 28.8,
@@ -411,9 +427,9 @@
     "homePpg": 25.5,
     "homePa": 19.7,
     "homeGames": 6,
-    "awayPpg": 20.1,
-    "awayPa": 23.5,
-    "awayGames": 8
+    "awayPpg": 17.9,
+    "awayPa": 24.7,
+    "awayGames": 9
   },
   "Buffalo Bills": {
     "league": "NFL",
@@ -841,14 +857,14 @@
   },
   "San Francisco 49ers": {
     "league": "NFL",
-    "record": "13-1",
-    "ppg": 30.5,
+    "record": "13-2",
+    "ppg": 29.1,
     "pa": 19.9,
-    "passOff": 264.7,
-    "rushOff": 135.7,
-    "passDef": 240.4,
-    "rushDef": 83.3,
-    "to": 0.86,
+    "passOff": 260.8,
+    "rushOff": 129.1,
+    "passDef": 237.5,
+    "rushDef": 84.7,
+    "to": 0.67,
     "ats": "",
     "wk1": true,
     "games": [
@@ -963,6 +979,14 @@
         "teamScore": 31.0,
         "oppScore": 21.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Kansas City Chiefs",
+        "teamScore": 9.0,
+        "oppScore": 20.0,
+        "result": "L"
       }
     ],
     "prevPpg": 25.7,
@@ -971,9 +995,9 @@
     "homePpg": 29.8,
     "homePa": 16.2,
     "homeGames": 8,
-    "awayPpg": 31.5,
-    "awayPa": 24.8,
-    "awayGames": 6
+    "awayPpg": 28.3,
+    "awayPa": 24.1,
+    "awayGames": 7
   },
   "Seattle Seahawks": {
     "league": "NFL",
@@ -1409,14 +1433,14 @@
   },
   "Jacksonville Jaguars": {
     "league": "NFL",
-    "record": "10-4",
-    "ppg": 26.9,
-    "pa": 16.6,
-    "passOff": 232.5,
-    "rushOff": 116.6,
-    "passDef": 233.1,
-    "rushDef": 85.1,
-    "to": 0.43,
+    "record": "11-4",
+    "ppg": 27.1,
+    "pa": 17.1,
+    "passOff": 226.4,
+    "rushOff": 120.6,
+    "passDef": 236.7,
+    "rushDef": 84.7,
+    "to": 0.47,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1531,6 +1555,14 @@
         "teamScore": 16.0,
         "oppScore": 10.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Dallas Cowboys",
+        "teamScore": 30.0,
+        "oppScore": 24.0,
+        "result": "W"
       }
     ],
     "prevPpg": 27.9,
@@ -1539,20 +1571,20 @@
     "homePpg": 32.1,
     "homePa": 14.7,
     "homeGames": 7,
-    "awayPpg": 21.6,
-    "awayPa": 18.6,
-    "awayGames": 7
+    "awayPpg": 22.6,
+    "awayPa": 19.2,
+    "awayGames": 8
   },
   "Los Angeles Chargers": {
     "league": "NFL",
-    "record": "2-12",
-    "ppg": 18.0,
-    "pa": 26.4,
-    "passOff": 200.5,
-    "rushOff": 114.9,
-    "passDef": 244.1,
-    "rushDef": 118.5,
-    "to": -0.5,
+    "record": "3-12",
+    "ppg": 18.3,
+    "pa": 26.0,
+    "passOff": 201.3,
+    "rushOff": 113.5,
+    "passDef": 243.4,
+    "rushDef": 120.0,
+    "to": -0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1667,6 +1699,14 @@
         "teamScore": 21.0,
         "oppScore": 31.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Miami Dolphins",
+        "teamScore": 22.0,
+        "oppScore": 20.0,
+        "result": "W"
       }
     ],
     "prevPpg": 21.6,
@@ -1675,9 +1715,9 @@
     "homePpg": 17.4,
     "homePa": 30.3,
     "homeGames": 7,
-    "awayPpg": 18.6,
-    "awayPa": 22.6,
-    "awayGames": 7
+    "awayPpg": 19.0,
+    "awayPa": 22.2,
+    "awayGames": 8
   },
   "New York Giants": {
     "league": "NFL",
@@ -1817,14 +1857,14 @@
   },
   "Atlanta Falcons": {
     "league": "NFL",
-    "record": "4-10",
-    "ppg": 18.7,
+    "record": "4-11",
+    "ppg": 18.1,
     "pa": 25.3,
-    "passOff": 217.1,
-    "rushOff": 121.1,
-    "passDef": 243.8,
-    "rushDef": 117.4,
-    "to": -0.79,
+    "passOff": 215.7,
+    "rushOff": 115.2,
+    "passDef": 241.7,
+    "rushDef": 120.1,
+    "to": -0.8,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1939,14 +1979,22 @@
         "teamScore": 22.0,
         "oppScore": 21.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Tampa Bay Buccaneers",
+        "teamScore": 9.0,
+        "oppScore": 26.0,
+        "result": "L"
       }
     ],
     "prevPpg": 20.8,
     "prevPa": 23.6,
     "prevTo": 0.41,
-    "homePpg": 17.1,
-    "homePa": 29.1,
-    "homeGames": 7,
+    "homePpg": 16.1,
+    "homePa": 28.8,
+    "homeGames": 8,
     "awayPpg": 20.3,
     "awayPa": 21.4,
     "awayGames": 7
@@ -2097,14 +2145,14 @@
   },
   "Baltimore Ravens": {
     "league": "NFL",
-    "record": "4-9-1",
-    "ppg": 22.1,
-    "pa": 26.1,
-    "passOff": 228.1,
-    "rushOff": 123.0,
-    "passDef": 244.4,
-    "rushDef": 102.2,
-    "to": -0.43,
+    "record": "5-9-1",
+    "ppg": 22.2,
+    "pa": 25.7,
+    "passOff": 227.3,
+    "rushOff": 124.1,
+    "passDef": 243.5,
+    "rushDef": 100.8,
+    "to": -0.53,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2219,14 +2267,22 @@
         "teamScore": 13.0,
         "oppScore": 13.0,
         "result": "T"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Cleveland Browns",
+        "teamScore": 23.0,
+        "oppScore": 20.0,
+        "result": "W"
       }
     ],
     "prevPpg": 24.9,
     "prevPa": 23.4,
     "prevTo": -0.12,
-    "homePpg": 19.3,
-    "homePa": 27.7,
-    "homeGames": 6,
+    "homePpg": 19.9,
+    "homePa": 26.6,
+    "homeGames": 7,
     "awayPpg": 24.2,
     "awayPa": 25.0,
     "awayGames": 8
@@ -2521,14 +2577,14 @@
   },
   "Arizona Cardinals": {
     "league": "NFL",
-    "record": "4-10",
-    "ppg": 18.6,
-    "pa": 30.2,
-    "passOff": 222.4,
-    "rushOff": 102.4,
-    "passDef": 233.4,
-    "rushDef": 125.1,
-    "to": -0.29,
+    "record": "4-11",
+    "ppg": 18.5,
+    "pa": 30.9,
+    "passOff": 217.3,
+    "rushOff": 106.7,
+    "passDef": 237.3,
+    "rushDef": 126.8,
+    "to": -0.53,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2643,6 +2699,14 @@
         "teamScore": 14.0,
         "oppScore": 35.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "New Orleans Saints",
+        "teamScore": 16.0,
+        "oppScore": 41.0,
+        "result": "L"
       }
     ],
     "prevPpg": 20.9,
@@ -2651,20 +2715,20 @@
     "homePpg": 17.1,
     "homePa": 34.3,
     "homeGames": 7,
-    "awayPpg": 20.1,
-    "awayPa": 26.1,
-    "awayGames": 7
+    "awayPpg": 19.6,
+    "awayPa": 28.0,
+    "awayGames": 8
   },
   "Kansas City Chiefs": {
     "league": "NFL",
-    "record": "9-5",
-    "ppg": 24.1,
-    "pa": 17.1,
-    "passOff": 253.6,
-    "rushOff": 124.7,
+    "record": "10-5",
+    "ppg": 23.9,
+    "pa": 16.5,
+    "passOff": 249.7,
+    "rushOff": 123.3,
     "passDef": 206.0,
-    "rushDef": 107.4,
-    "to": 0.43,
+    "rushDef": 102.7,
+    "to": 0.53,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2779,28 +2843,36 @@
         "teamScore": 20.0,
         "oppScore": 23.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "San Francisco 49ers",
+        "teamScore": 20.0,
+        "oppScore": 9.0,
+        "result": "W"
       }
     ],
     "prevPpg": 21.3,
     "prevPa": 19.3,
     "prevTo": -0.06,
-    "homePpg": 29.2,
-    "homePa": 14.7,
-    "homeGames": 6,
+    "homePpg": 27.9,
+    "homePa": 13.9,
+    "homeGames": 7,
     "awayPpg": 20.4,
     "awayPa": 18.9,
     "awayGames": 8
   },
   "Tampa Bay Buccaneers": {
     "league": "NFL",
-    "record": "5-9",
-    "ppg": 22.6,
-    "pa": 23.1,
-    "passOff": 188.6,
-    "rushOff": 147.6,
-    "passDef": 239.7,
-    "rushDef": 93.9,
-    "to": 0.43,
+    "record": "6-9",
+    "ppg": 22.8,
+    "pa": 22.1,
+    "passOff": 190.1,
+    "rushOff": 148.3,
+    "passDef": 236.8,
+    "rushDef": 89.8,
+    "to": 0.47,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2915,6 +2987,14 @@
         "teamScore": 20.0,
         "oppScore": 32.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Atlanta Falcons",
+        "teamScore": 26.0,
+        "oppScore": 9.0,
+        "result": "W"
       }
     ],
     "prevPpg": 22.4,
@@ -2923,9 +3003,9 @@
     "homePpg": 18.0,
     "homePa": 21.4,
     "homeGames": 8,
-    "awayPpg": 28.7,
-    "awayPa": 25.3,
-    "awayGames": 6
+    "awayPpg": 28.3,
+    "awayPa": 23.0,
+    "awayGames": 7
   },
   "Washington Commanders": {
     "league": "NFL",
@@ -3073,14 +3153,14 @@
   },
   "New Orleans Saints": {
     "league": "NFL",
-    "record": "4-10",
-    "ppg": 22.2,
-    "pa": 27.2,
-    "passOff": 236.8,
-    "rushOff": 102.5,
-    "passDef": 242.1,
-    "rushDef": 133.9,
-    "to": -0.36,
+    "record": "5-10",
+    "ppg": 23.5,
+    "pa": 26.5,
+    "passOff": 240.5,
+    "rushOff": 105.7,
+    "passDef": 235.7,
+    "rushDef": 136.1,
+    "to": -0.07,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3195,14 +3275,22 @@
         "teamScore": 32.0,
         "oppScore": 20.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Arizona Cardinals",
+        "teamScore": 41.0,
+        "oppScore": 16.0,
+        "result": "W"
       }
     ],
     "prevPpg": 18.0,
     "prevPa": 22.5,
     "prevTo": -0.18,
-    "homePpg": 19.1,
-    "homePa": 27.7,
-    "homeGames": 7,
+    "homePpg": 21.9,
+    "homePa": 26.2,
+    "homeGames": 8,
     "awayPpg": 25.3,
     "awayPa": 26.7,
     "awayGames": 7
@@ -3353,14 +3441,14 @@
   },
   "Pittsburgh Steelers": {
     "league": "NFL",
-    "record": "8-5-1",
-    "ppg": 19.7,
-    "pa": 18.3,
-    "passOff": 222.2,
-    "rushOff": 102.4,
-    "passDef": 232.1,
-    "rushDef": 83.6,
-    "to": 0.64,
+    "record": "8-6-1",
+    "ppg": 18.8,
+    "pa": 18.1,
+    "passOff": 219.3,
+    "rushOff": 98.9,
+    "passDef": 228.1,
+    "rushDef": 89.5,
+    "to": 0.47,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3475,28 +3563,36 @@
         "teamScore": 13.0,
         "oppScore": 13.0,
         "result": "T"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Carolina Panthers",
+        "teamScore": 6.0,
+        "oppScore": 16.0,
+        "result": "L"
       }
     ],
     "prevPpg": 23.4,
     "prevPa": 22.8,
     "prevTo": 0.78,
-    "homePpg": 23.4,
-    "homePa": 13.7,
-    "homeGames": 7,
+    "homePpg": 21.2,
+    "homePa": 14.0,
+    "homeGames": 8,
     "awayPpg": 16.0,
     "awayPa": 22.9,
     "awayGames": 7
   },
   "Miami Dolphins": {
     "league": "NFL",
-    "record": "1-13",
-    "ppg": 14.9,
-    "pa": 26.5,
-    "passOff": 185.1,
-    "rushOff": 101.7,
-    "passDef": 228.7,
-    "rushDef": 117.8,
-    "to": -0.07,
+    "record": "1-14",
+    "ppg": 15.3,
+    "pa": 26.2,
+    "passOff": 188.3,
+    "rushOff": 104.3,
+    "passDef": 227.7,
+    "rushDef": 116.2,
+    "to": -0.2,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3611,28 +3707,36 @@
         "teamScore": 7.0,
         "oppScore": 28.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Los Angeles Chargers",
+        "teamScore": 20.0,
+        "oppScore": 22.0,
+        "result": "L"
       }
     ],
     "prevPpg": 20.4,
     "prevPa": 24.9,
     "prevTo": -0.18,
-    "homePpg": 16.2,
-    "homePa": 25.0,
-    "homeGames": 6,
+    "homePpg": 16.7,
+    "homePa": 24.6,
+    "homeGames": 7,
     "awayPpg": 14.0,
     "awayPa": 27.6,
     "awayGames": 8
   },
   "Carolina Panthers": {
     "league": "NFL",
-    "record": "8-6",
-    "ppg": 29.0,
-    "pa": 26.7,
-    "passOff": 280.4,
-    "rushOff": 118.8,
-    "passDef": 252.7,
-    "rushDef": 123.4,
-    "to": 0.86,
+    "record": "9-6",
+    "ppg": 28.1,
+    "pa": 25.3,
+    "passOff": 273.2,
+    "rushOff": 122.3,
+    "passDef": 247.7,
+    "rushDef": 118.5,
+    "to": 0.93,
     "ats": "",
     "wk1": true,
     "games": [
@@ -3747,6 +3851,14 @@
         "teamScore": 45.0,
         "oppScore": 20.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Pittsburgh Steelers",
+        "teamScore": 16.0,
+        "oppScore": 6.0,
+        "result": "W"
       }
     ],
     "prevPpg": 18.3,
@@ -3755,9 +3867,9 @@
     "homePpg": 33.6,
     "homePa": 34.6,
     "homeGames": 7,
-    "awayPpg": 24.4,
-    "awayPa": 18.9,
-    "awayGames": 7
+    "awayPpg": 23.4,
+    "awayPa": 17.2,
+    "awayGames": 8
   },
   "Minnesota Vikings": {
     "league": "NFL",
@@ -3905,14 +4017,14 @@
   },
   "New York Jets": {
     "league": "NFL",
-    "record": "5-9",
-    "ppg": 21.5,
-    "pa": 23.4,
-    "passOff": 232.6,
-    "rushOff": 110.9,
-    "passDef": 218.5,
-    "rushDef": 123.1,
-    "to": 0.36,
+    "record": "6-9",
+    "ppg": 22.3,
+    "pa": 21.9,
+    "passOff": 236.7,
+    "rushOff": 115.5,
+    "passDef": 207.2,
+    "rushDef": 119.6,
+    "to": 0.33,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4027,28 +4139,36 @@
         "teamScore": 35.0,
         "oppScore": 14.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "New England Patriots",
+        "teamScore": 34.0,
+        "oppScore": 0.0,
+        "result": "W"
       }
     ],
     "prevPpg": 17.6,
     "prevPa": 29.6,
     "prevTo": -1.0,
-    "homePpg": 21.0,
-    "homePa": 25.5,
-    "homeGames": 6,
+    "homePpg": 22.9,
+    "homePa": 21.9,
+    "homeGames": 7,
     "awayPpg": 21.9,
     "awayPa": 21.9,
     "awayGames": 8
   },
   "Cleveland Browns": {
     "league": "NFL",
-    "record": "8-6",
-    "ppg": 19.1,
-    "pa": 20.0,
-    "passOff": 238.5,
-    "rushOff": 106.8,
-    "passDef": 219.9,
-    "rushDef": 113.6,
-    "to": -0.07,
+    "record": "8-7",
+    "ppg": 19.2,
+    "pa": 20.2,
+    "passOff": 238.1,
+    "rushOff": 105.1,
+    "passDef": 219.7,
+    "rushDef": 115.3,
+    "to": 0.07,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4163,6 +4283,14 @@
         "teamScore": 13.0,
         "oppScore": 21.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Baltimore Ravens",
+        "teamScore": 20.0,
+        "oppScore": 23.0,
+        "result": "L"
       }
     ],
     "prevPpg": 16.4,
@@ -4171,20 +4299,20 @@
     "homePpg": 22.1,
     "homePa": 16.4,
     "homeGames": 7,
-    "awayPpg": 16.1,
-    "awayPa": 23.6,
-    "awayGames": 7
+    "awayPpg": 16.6,
+    "awayPa": 23.5,
+    "awayGames": 8
   },
   "Tennessee Titans": {
     "league": "NFL",
-    "record": "3-11",
-    "ppg": 20.6,
-    "pa": 28.0,
-    "passOff": 214.6,
-    "rushOff": 108.1,
-    "passDef": 271.3,
-    "rushDef": 121.3,
-    "to": 0.14,
+    "record": "3-12",
+    "ppg": 19.9,
+    "pa": 27.2,
+    "passOff": 215.3,
+    "rushOff": 105.3,
+    "passDef": 269.3,
+    "rushDef": 122.9,
+    "to": 0.07,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4299,6 +4427,14 @@
         "teamScore": 20.0,
         "oppScore": 14.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Las Vegas Raiders",
+        "teamScore": 10.0,
+        "oppScore": 16.0,
+        "result": "L"
       }
     ],
     "prevPpg": 16.7,
@@ -4307,20 +4443,20 @@
     "homePpg": 18.1,
     "homePa": 24.9,
     "homeGames": 7,
-    "awayPpg": 23.0,
-    "awayPa": 31.1,
-    "awayGames": 7
+    "awayPpg": 21.4,
+    "awayPa": 29.2,
+    "awayGames": 8
   },
   "Las Vegas Raiders": {
     "league": "NFL",
-    "record": "5-9",
-    "ppg": 24.2,
-    "pa": 29.4,
-    "passOff": 251.2,
-    "rushOff": 88.1,
-    "passDef": 255.1,
-    "rushDef": 135.9,
-    "to": 0.57,
+    "record": "6-9",
+    "ppg": 23.7,
+    "pa": 28.1,
+    "passOff": 250.5,
+    "rushOff": 92.0,
+    "passDef": 253.1,
+    "rushDef": 131.2,
+    "to": 0.6,
     "ats": "",
     "wk1": true,
     "games": [
@@ -4435,14 +4571,22 @@
         "teamScore": 30.0,
         "oppScore": 31.0,
         "result": "L"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-27",
+        "opp": "Tennessee Titans",
+        "teamScore": 16.0,
+        "oppScore": 10.0,
+        "result": "W"
       }
     ],
     "prevPpg": 14.2,
     "prevPa": 25.4,
     "prevTo": -0.35,
-    "homePpg": 23.7,
-    "homePa": 29.1,
-    "homeGames": 7,
+    "homePpg": 22.8,
+    "homePa": 26.8,
+    "homeGames": 8,
     "awayPpg": 24.7,
     "awayPa": 29.7,
     "awayGames": 7
