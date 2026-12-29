@@ -1,115 +1,85 @@
 {
-  "week": 16,
+  "week": 17,
   "games": [
     {
-      "a": "Houston Texans",
-      "b": "Philadelphia Eagles",
-      "date": "2026-12-24 (Thursday)",
-      "awayScore": 17.0,
-      "homeScore": 13.0
-    },
-    {
-      "a": "Green Bay Packers",
-      "b": "Chicago Bears",
-      "date": "2026-12-25 (Friday)",
-      "awayScore": 19.0,
-      "homeScore": 21.0
-    },
-    {
-      "a": "Buffalo Bills",
-      "b": "Denver Broncos",
-      "date": "2026-12-25 (Friday)",
-      "awayScore": 24.0,
-      "homeScore": 20.0
-    },
-    {
-      "a": "Los Angeles Rams",
-      "b": "Seattle Seahawks",
-      "date": "2026-12-25 (Friday)",
-      "awayScore": 13.0,
-      "homeScore": 20.0
-    },
-    {
-      "a": "Cincinnati Bengals",
-      "b": "Indianapolis Colts",
-      "date": "2026-12-26 (Saturday)",
-      "awayScore": 41.0,
-      "homeScore": 23.0
+      "a": "Baltimore Ravens",
+      "b": "Cincinnati Bengals",
+      "date": "2026-12-31 (Thursday)"
     },
     {
       "a": "Washington Commanders",
-      "b": "Minnesota Vikings",
-      "date": "2026-12-26 (Saturday)",
-      "awayScore": 17.0,
-      "homeScore": 10.0
+      "b": "Jacksonville Jaguars",
+      "date": "2027-01-02 (Saturday)"
     },
     {
-      "a": "Tampa Bay Buccaneers",
+      "a": "Kansas City Chiefs",
+      "b": "Los Angeles Chargers",
+      "date": "2027-01-02 (Saturday)"
+    },
+    {
+      "a": "New Orleans Saints",
       "b": "Atlanta Falcons",
-      "date": "2026-12-27 (Sunday)",
-      "awayScore": 26.0,
-      "homeScore": 9.0
+      "date": "2027-01-03 (Sunday)"
     },
     {
-      "a": "Cleveland Browns",
-      "b": "Baltimore Ravens",
-      "date": "2026-12-27 (Sunday)",
-      "awayScore": 20.0,
-      "homeScore": 23.0
+      "a": "Seattle Seahawks",
+      "b": "Carolina Panthers",
+      "date": "2027-01-03 (Sunday)"
     },
     {
-      "a": "Los Angeles Chargers",
-      "b": "Miami Dolphins",
-      "date": "2026-12-27 (Sunday)",
-      "awayScore": 22.0,
-      "homeScore": 20.0
-    },
-    {
-      "a": "Arizona Cardinals",
-      "b": "New Orleans Saints",
-      "date": "2026-12-27 (Sunday)",
-      "awayScore": 16.0,
-      "homeScore": 41.0
-    },
-    {
-      "a": "New England Patriots",
-      "b": "New York Jets",
-      "date": "2026-12-27 (Sunday)",
-      "awayScore": 0.0,
-      "homeScore": 34.0
-    },
-    {
-      "a": "Carolina Panthers",
-      "b": "Pittsburgh Steelers",
-      "date": "2026-12-27 (Sunday)",
-      "awayScore": 16.0,
-      "homeScore": 6.0
-    },
-    {
-      "a": "Tennessee Titans",
-      "b": "Las Vegas Raiders",
-      "date": "2026-12-27 (Sunday)",
-      "awayScore": 10.0,
-      "homeScore": 16.0
-    },
-    {
-      "a": "San Francisco 49ers",
-      "b": "Kansas City Chiefs",
-      "date": "2026-12-27 (Sunday)",
-      "awayScore": 9.0,
-      "homeScore": 20.0
-    },
-    {
-      "a": "Jacksonville Jaguars",
-      "b": "Dallas Cowboys",
-      "date": "2026-12-27 (Sunday)",
-      "awayScore": 30.0,
-      "homeScore": 24.0
+      "a": "Indianapolis Colts",
+      "b": "Cleveland Browns",
+      "date": "2027-01-03 (Sunday)"
     },
     {
       "a": "New York Giants",
-      "b": "Detroit Lions",
-      "date": "2026-12-28 (Monday)"
+      "b": "Dallas Cowboys",
+      "date": "2027-01-03 (Sunday)"
+    },
+    {
+      "a": "Buffalo Bills",
+      "b": "Miami Dolphins",
+      "date": "2027-01-03 (Sunday)"
+    },
+    {
+      "a": "Minnesota Vikings",
+      "b": "New York Jets",
+      "date": "2027-01-03 (Sunday)"
+    },
+    {
+      "a": "Los Angeles Rams",
+      "b": "Tampa Bay Buccaneers",
+      "date": "2027-01-03 (Sunday)"
+    },
+    {
+      "a": "Pittsburgh Steelers",
+      "b": "Tennessee Titans",
+      "date": "2027-01-03 (Sunday)"
+    },
+    {
+      "a": "Las Vegas Raiders",
+      "b": "Arizona Cardinals",
+      "date": "2027-01-03 (Sunday)"
+    },
+    {
+      "a": "Detroit Lions",
+      "b": "Chicago Bears",
+      "date": "2027-01-03 (Sunday)"
+    },
+    {
+      "a": "Philadelphia Eagles",
+      "b": "San Francisco 49ers",
+      "date": "2027-01-03 (Sunday)"
+    },
+    {
+      "a": "Denver Broncos",
+      "b": "New England Patriots",
+      "date": "2027-01-03 (Sunday)"
+    },
+    {
+      "a": "Houston Texans",
+      "b": "Green Bay Packers",
+      "date": "2027-01-04 (Monday)"
     }
   ]
 }

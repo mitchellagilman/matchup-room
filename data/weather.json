@@ -1,5 +1,98 @@
 {
-  "Detroit Lions": {
+  "Cincinnati Bengals": {
+    "windMph": 6,
+    "tempF": 42,
+    "shortForecast": "Mostly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "Jacksonville Jaguars": {
+    "windMph": 13,
+    "tempF": 57,
+    "shortForecast": "Patchy Frost then Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Los Angeles Chargers": {
     "dome": true
+  },
+  "Atlanta Falcons": {
+    "dome": true
+  },
+  "Carolina Panthers": {
+    "windMph": 9,
+    "tempF": 50,
+    "shortForecast": "Partly Sunny then Chance Light Rain",
+    "severe": false,
+    "dome": false
+  },
+  "Cleveland Browns": {
+    "windMph": 12,
+    "tempF": 40,
+    "shortForecast": "Mostly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "Dallas Cowboys": {
+    "dome": true
+  },
+  "Miami Dolphins": {
+    "windMph": 8,
+    "tempF": 65,
+    "shortForecast": "Partly Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "New York Jets": {
+    "windMph": 13,
+    "tempF": 47,
+    "shortForecast": "Partly Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Tampa Bay Buccaneers": {
+    "windMph": 8,
+    "tempF": 61,
+    "shortForecast": "Mostly Sunny",
+    "severe": false,
+    "dome": false
+  },
+  "Tennessee Titans": {
+    "windMph": 10,
+    "tempF": 47,
+    "shortForecast": "Mostly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "Arizona Cardinals": {
+    "dome": true
+  },
+  "Chicago Bears": {
+    "windMph": 10,
+    "tempF": 40,
+    "shortForecast": "Mostly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "San Francisco 49ers": {
+    "windMph": 8,
+    "tempF": 41,
+    "shortForecast": "Mostly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "New England Patriots": {
+    "windMph": 12,
+    "tempF": 46,
+    "shortForecast": "Patchy Fog then Mostly Cloudy",
+    "severe": false,
+    "dome": false
+  },
+  "Green Bay Packers": {
+    "windMph": 3,
+    "tempF": 37,
+    "shortForecast": "Mostly Cloudy",
+    "severe": false,
+    "dome": false
   }
 }

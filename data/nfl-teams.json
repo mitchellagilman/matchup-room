@@ -577,14 +577,14 @@
   },
   "Detroit Lions": {
     "league": "NFL",
-    "record": "11-3",
-    "ppg": 28.6,
-    "pa": 22.8,
-    "passOff": 269.1,
-    "rushOff": 135.3,
-    "passDef": 264.1,
-    "rushDef": 91.5,
-    "to": 0.43,
+    "record": "12-3",
+    "ppg": 27.9,
+    "pa": 21.9,
+    "passOff": 269.5,
+    "rushOff": 133.8,
+    "passDef": 260.3,
+    "rushDef": 89.9,
+    "to": 0.27,
     "ats": "",
     "wk1": true,
     "games": [
@@ -699,14 +699,22 @@
         "teamScore": 27.0,
         "oppScore": 24.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-28",
+        "opp": "New York Giants",
+        "teamScore": 17.0,
+        "oppScore": 10.0,
+        "result": "W"
       }
     ],
     "prevPpg": 28.3,
     "prevPa": 24.3,
     "prevTo": 0.24,
-    "homePpg": 29.1,
-    "homePa": 22.5,
-    "homeGames": 8,
+    "homePpg": 27.8,
+    "homePa": 21.1,
+    "homeGames": 9,
     "awayPpg": 28.0,
     "awayPa": 23.2,
     "awayGames": 6
@@ -1721,14 +1729,14 @@
   },
   "New York Giants": {
     "league": "NFL",
-    "record": "8-5-1",
-    "ppg": 22.4,
-    "pa": 23.4,
-    "passOff": 226.5,
-    "rushOff": 110.7,
-    "passDef": 215.1,
-    "rushDef": 123.7,
-    "to": 0.07,
+    "record": "8-6-1",
+    "ppg": 21.6,
+    "pa": 23.0,
+    "passOff": 225.3,
+    "rushOff": 107.8,
+    "passDef": 219.1,
+    "rushDef": 123.0,
+    "to": 0.2,
     "ats": "",
     "wk1": true,
     "games": [
@@ -1843,6 +1851,14 @@
         "teamScore": 21.0,
         "oppScore": 13.0,
         "result": "W"
+      },
+      {
+        "week": "16",
+        "date": "2026-12-28",
+        "opp": "Detroit Lions",
+        "teamScore": 10.0,
+        "oppScore": 17.0,
+        "result": "L"
       }
     ],
     "prevPpg": 22.4,
@@ -1851,9 +1867,9 @@
     "homePpg": 23.9,
     "homePa": 21.6,
     "homeGames": 8,
-    "awayPpg": 20.5,
-    "awayPa": 25.8,
-    "awayGames": 6
+    "awayPpg": 19.0,
+    "awayPa": 24.6,
+    "awayGames": 7
   },
   "Atlanta Falcons": {
     "league": "NFL",
