@@ -2161,14 +2161,14 @@
   },
   "Baltimore Ravens": {
     "league": "NFL",
-    "record": "5-9-1",
-    "ppg": 22.2,
-    "pa": 25.7,
-    "passOff": 227.3,
-    "rushOff": 124.1,
-    "passDef": 243.5,
-    "rushDef": 100.8,
-    "to": -0.53,
+    "record": "5-10-1",
+    "ppg": 22.7,
+    "pa": 26.4,
+    "passOff": 233.6,
+    "rushOff": 127.9,
+    "passDef": 253.9,
+    "rushDef": 97.4,
+    "to": -0.56,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2291,6 +2291,14 @@
         "teamScore": 23.0,
         "oppScore": 20.0,
         "result": "W"
+      },
+      {
+        "week": "17",
+        "date": "2026-12-31",
+        "opp": "Cincinnati Bengals",
+        "teamScore": 30.0,
+        "oppScore": 37.0,
+        "result": "L"
       }
     ],
     "prevPpg": 24.9,
@@ -2299,20 +2307,20 @@
     "homePpg": 19.9,
     "homePa": 26.6,
     "homeGames": 7,
-    "awayPpg": 24.2,
-    "awayPa": 25.0,
-    "awayGames": 8
+    "awayPpg": 24.9,
+    "awayPa": 26.3,
+    "awayGames": 9
   },
   "Cincinnati Bengals": {
     "league": "NFL",
-    "record": "10-5",
-    "ppg": 27.9,
-    "pa": 22.6,
-    "passOff": 278.3,
-    "rushOff": 93.7,
-    "passDef": 245.7,
-    "rushDef": 128.9,
-    "to": 0.6,
+    "record": "11-5",
+    "ppg": 28.4,
+    "pa": 23.1,
+    "passOff": 286.6,
+    "rushOff": 90.8,
+    "passDef": 250.8,
+    "rushDef": 132.4,
+    "to": 0.62,
     "ats": "",
     "wk1": true,
     "games": [
@@ -2435,14 +2443,22 @@
         "teamScore": 41.0,
         "oppScore": 23.0,
         "result": "W"
+      },
+      {
+        "week": "17",
+        "date": "2026-12-31",
+        "opp": "Baltimore Ravens",
+        "teamScore": 37.0,
+        "oppScore": 30.0,
+        "result": "W"
       }
     ],
     "prevPpg": 24.4,
     "prevPa": 28.9,
     "prevTo": -0.24,
-    "homePpg": 30.0,
-    "homePa": 22.0,
-    "homeGames": 6,
+    "homePpg": 31.0,
+    "homePa": 23.1,
+    "homeGames": 7,
     "awayPpg": 26.4,
     "awayPa": 23.0,
     "awayGames": 9

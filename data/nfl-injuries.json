@@ -1,309 +1,53 @@
 {
-  "week": 16,
+  "week": 17,
   "entries": [
     {
-      "team": "Arizona Cardinals",
-      "name": "Andrew Wingard",
-      "pos": "S",
-      "injury": "Elbow",
-      "status": "Questionable",
-      "_id": "00-0035378"
-    },
-    {
-      "team": "Arizona Cardinals",
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "injury": "Chest",
-      "status": "Out",
-      "_id": "00-0039577"
-    },
-    {
-      "team": "Arizona Cardinals",
-      "name": "Ke'Shawn Williams",
-      "pos": "WR",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0040534"
-    },
-    {
-      "team": "Arizona Cardinals",
-      "name": "Karson Sharar",
-      "pos": "LB",
-      "injury": "Concussion",
-      "status": "Out",
-      "_id": "00-0041093"
-    },
-    {
-      "team": "Arizona Cardinals",
-      "name": "Wydett Williams Jr.",
-      "pos": "S",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0041370"
-    },
-    {
-      "team": "Atlanta Falcons",
-      "name": "C.J. Henderson",
-      "pos": "CB",
+      "team": "Baltimore Ravens",
+      "name": "Ronnie Stanley",
+      "pos": "T",
       "injury": "Ankle",
-      "status": "Questionable",
-      "_id": "00-0036281"
-    },
-    {
-      "team": "Atlanta Falcons",
-      "name": "Drake London",
-      "pos": "WR",
-      "injury": "Concussion",
       "status": "Out",
-      "_id": "00-0037238"
-    },
-    {
-      "team": "Atlanta Falcons",
-      "name": "Bijan Robinson",
-      "pos": "RB",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0038542"
-    },
-    {
-      "team": "Atlanta Falcons",
-      "name": "Billy Bowman Jr.",
-      "pos": "CB",
-      "injury": "Hamstring",
-      "status": "Out",
-      "_id": "00-0040156"
+      "_id": "00-0032965"
     },
     {
       "team": "Baltimore Ravens",
       "name": "Marlon Humphrey",
       "pos": "CB",
-      "injury": "Concussion",
-      "status": "Questionable",
+      "injury": "Stinger",
+      "status": "Out",
       "_id": "00-0033281"
     },
     {
       "team": "Baltimore Ravens",
-      "name": "Jaylinn Hawkins",
-      "pos": "S",
-      "injury": "Back",
+      "name": "Chidobe Awuzie",
+      "pos": "CB",
+      "injury": "Neck",
       "status": "Out",
-      "_id": "00-0036302"
+      "_id": "00-0033548"
     },
     {
       "team": "Baltimore Ravens",
       "name": "Kyle Hamilton",
       "pos": "S",
       "injury": "Groin",
-      "status": "Questionable",
+      "status": "Out",
       "_id": "00-0038038"
     },
     {
-      "team": "Baltimore Ravens",
-      "name": "Nate Wiggins",
-      "pos": "CB",
-      "injury": "Concussion",
-      "status": "Doubtful",
-      "_id": "00-0039232"
-    },
-    {
-      "team": "Baltimore Ravens",
-      "name": "Bilhal Kone",
-      "pos": "CB",
-      "injury": "Quadricep",
-      "status": "Questionable",
-      "_id": "00-0040073"
-    },
-    {
-      "team": "Baltimore Ravens",
-      "name": "Keondre Jackson",
-      "pos": "S",
-      "injury": "Foot",
-      "status": "Questionable",
-      "_id": "00-0040104"
-    },
-    {
-      "team": "Baltimore Ravens",
-      "name": "Keyon Martin",
-      "pos": "CB",
-      "injury": "Concussion",
-      "status": "Questionable",
-      "_id": "00-0040636"
-    },
-    {
-      "team": "Baltimore Ravens",
-      "name": "Mike Green",
-      "pos": "LB",
-      "injury": "Foot",
+      "team": "Cincinnati Bengals",
+      "name": "Dalton Risner",
+      "pos": "G",
+      "injury": "Illness",
       "status": "Out",
-      "_id": "00-0040722"
-    },
-    {
-      "team": "Buffalo Bills",
-      "name": "Greg Gaines",
-      "pos": "DT",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0035667"
-    },
-    {
-      "team": "Buffalo Bills",
-      "name": "Greg Rousseau",
-      "pos": "LB",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0036914"
-    },
-    {
-      "team": "Buffalo Bills",
-      "name": "Landon Jackson",
-      "pos": "DE",
-      "injury": "Concussion",
-      "status": "Out",
-      "_id": "00-0040132"
-    },
-    {
-      "team": "Buffalo Bills",
-      "name": "Keleki Latu",
-      "pos": "TE",
-      "injury": "Thumb",
-      "status": "Out",
-      "_id": "00-0040363"
-    },
-    {
-      "team": "Buffalo Bills",
-      "name": "Zane Durant",
-      "pos": "DE",
-      "injury": "Neck",
-      "status": "Out",
-      "_id": "00-0041091"
-    },
-    {
-      "team": "Carolina Panthers",
-      "name": "Darren Waller",
-      "pos": "TE",
-      "injury": "Knee",
-      "status": "Doubtful",
-      "_id": "00-0031610"
-    },
-    {
-      "team": "Carolina Panthers",
-      "name": "Jaycee Horn",
-      "pos": "CB",
-      "injury": "Quadricep",
-      "status": "Questionable",
-      "_id": "00-0036944"
-    },
-    {
-      "team": "Carolina Panthers",
-      "name": "Patrick Jones II",
-      "pos": "LB",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0037007"
-    },
-    {
-      "team": "Carolina Panthers",
-      "name": "Ikem Ekwonu",
-      "pos": "T",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0037229"
-    },
-    {
-      "team": "Carolina Panthers",
-      "name": "Jalen Coker",
-      "pos": "WR",
-      "injury": "Quadricep",
-      "status": "Questionable",
-      "_id": "00-0039491"
-    },
-    {
-      "team": "Chicago Bears",
-      "name": "Buddy Johnson",
-      "pos": "LB",
-      "injury": "Hamstring",
-      "status": "Out",
-      "_id": "00-0036870"
-    },
-    {
-      "team": "Chicago Bears",
-      "name": "Elijah Hicks",
-      "pos": "S",
-      "injury": "Toe",
-      "status": "Out",
-      "_id": "00-0037096"
-    },
-    {
-      "team": "Chicago Bears",
-      "name": "Kyler Gordon",
-      "pos": "CB",
-      "injury": "Hamstring",
-      "status": "Out",
-      "_id": "00-0038111"
-    },
-    {
-      "team": "Chicago Bears",
-      "name": "Coby Bryant",
-      "pos": "S",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0038136"
-    },
-    {
-      "team": "Chicago Bears",
-      "name": "Zavier Scott",
-      "pos": "RB",
-      "injury": "Thumb",
-      "status": "Questionable",
-      "_id": "00-0038440"
-    },
-    {
-      "team": "Chicago Bears",
-      "name": "Clark Phillips III",
-      "pos": "CB",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0038568"
-    },
-    {
-      "team": "Chicago Bears",
-      "name": "Dillon Thieneman",
-      "pos": "S",
-      "injury": "Concussion",
-      "status": "Questionable",
-      "_id": "00-0041538"
+      "_id": "00-0035702"
     },
     {
       "team": "Cincinnati Bengals",
-      "name": "Jonathan Allen",
-      "pos": "DT",
-      "injury": "Not injury related - resting player",
-      "status": "Questionable",
-      "_id": "00-0033523"
-    },
-    {
-      "team": "Cincinnati Bengals",
-      "name": "Oren Burks",
-      "pos": "LB",
-      "injury": "Groin",
-      "status": "Questionable",
-      "_id": "00-0034754"
-    },
-    {
-      "team": "Cincinnati Bengals",
-      "name": "Kyle Dugger",
-      "pos": "S",
-      "injury": "Ankle",
+      "name": "Daxton Hill",
+      "pos": "CB",
+      "injury": "Concussion",
       "status": "Out",
-      "_id": "00-0036231"
-    },
-    {
-      "team": "Cincinnati Bengals",
-      "name": "Chase Brown",
-      "pos": "RB",
-      "injury": "Ankle",
-      "status": "Questionable",
-      "_id": "00-0038597"
+      "_id": "00-0037743"
     },
     {
       "team": "Cincinnati Bengals",
@@ -323,250 +67,50 @@
     },
     {
       "team": "Cincinnati Bengals",
-      "name": "Colbie Young",
-      "pos": "WR",
-      "injury": "Ribs",
-      "status": "Questionable",
-      "_id": "00-0041069"
-    },
-    {
-      "team": "Cleveland Browns",
-      "name": "Tytus Howard",
-      "pos": "T",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0035234"
-    },
-    {
-      "team": "Cleveland Browns",
-      "name": "Tyson Campbell",
-      "pos": "CB",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0036974"
-    },
-    {
-      "team": "Cleveland Browns",
-      "name": "Mike Hall Jr.",
-      "pos": "DT",
-      "injury": "Concussion",
-      "status": "Out",
-      "_id": "00-0039895"
-    },
-    {
-      "team": "Dallas Cowboys",
-      "name": "Tyler Goodson",
-      "pos": "RB",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0037120"
-    },
-    {
-      "team": "Dallas Cowboys",
-      "name": "Otito Ogbonnia",
+      "name": "Shemar Stewart",
       "pos": "DE",
-      "injury": "Ankle",
-      "status": "Questionable",
-      "_id": "00-0037270"
-    },
-    {
-      "team": "Dallas Cowboys",
-      "name": "Camden Brown",
-      "pos": "WR",
-      "injury": "Collarbone",
-      "status": "Out",
-      "_id": "00-0040930"
-    },
-    {
-      "team": "Denver Broncos",
-      "name": "Alex Singleton",
-      "pos": "LB",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0031898"
-    },
-    {
-      "team": "Denver Broncos",
-      "name": "Mike McGlinchey",
-      "pos": "T",
-      "injury": "Ankle",
-      "status": "Questionable",
-      "_id": "00-0034847"
-    },
-    {
-      "team": "Denver Broncos",
-      "name": "Malcolm Roach",
-      "pos": "DT",
-      "injury": "Illness",
-      "status": "Questionable",
-      "_id": "00-0035763"
-    },
-    {
-      "team": "Denver Broncos",
-      "name": "Jonathon Cooper",
-      "pos": "LB",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0036952"
-    },
-    {
-      "team": "Detroit Lions",
-      "name": "Amon-Ra St. Brown",
-      "pos": "WR",
-      "injury": "Ribs",
-      "status": "Questionable",
-      "_id": "00-0036963"
-    },
-    {
-      "team": "Detroit Lions",
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "injury": "Ankle",
-      "status": "Questionable",
-      "_id": "00-0037197"
-    },
-    {
-      "team": "Detroit Lions",
-      "name": "Devin Cochran",
-      "pos": "T",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0037414"
-    },
-    {
-      "team": "Detroit Lions",
-      "name": "Trevor Nowaske",
-      "pos": "LB",
-      "injury": "Illness",
-      "status": "Questionable",
-      "_id": "00-0038660"
-    },
-    {
-      "team": "Detroit Lions",
-      "name": "Tyler Lacy",
-      "pos": "DE",
-      "injury": "Shoulder",
-      "status": "Questionable",
-      "_id": "00-0038940"
-    },
-    {
-      "team": "Detroit Lions",
-      "name": "Giovanni Manu",
-      "pos": "T",
-      "injury": "Achilles",
-      "status": "Out",
-      "_id": "00-0039362"
-    },
-    {
-      "team": "Detroit Lions",
-      "name": "Thomas Harper",
-      "pos": "S",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0039660"
-    },
-    {
-      "team": "Detroit Lions",
-      "name": "Blake Miller",
-      "pos": "T",
       "injury": "Knee",
       "status": "Out",
-      "_id": "00-0041439"
-    },
-    {
-      "team": "Green Bay Packers",
-      "name": "Kamal Hadden",
-      "pos": "CB",
-      "injury": "Hamstring",
-      "status": "Out",
-      "_id": "00-0039831"
-    },
-    {
-      "team": "Green Bay Packers",
-      "name": "Collin Oliver",
-      "pos": "LB",
-      "injury": "Calf",
-      "status": "Out",
-      "_id": "00-0040012"
-    },
-    {
-      "team": "Green Bay Packers",
-      "name": "Warren Brinson",
-      "pos": "DT",
-      "injury": "Groin",
-      "status": "Questionable",
-      "_id": "00-0040016"
-    },
-    {
-      "team": "Green Bay Packers",
-      "name": "Brandon Cisse",
-      "pos": "CB",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0041470"
-    },
-    {
-      "team": "Houston Texans",
-      "name": "Tommy Togiai",
-      "pos": "DT",
-      "injury": "Hip",
-      "status": "Out",
-      "_id": "00-0036883"
-    },
-    {
-      "team": "Houston Texans",
-      "name": "Ed Ingram",
-      "pos": "G",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0038131"
-    },
-    {
-      "team": "Houston Texans",
-      "name": "Henry To'oTo'o",
-      "pos": "LB",
-      "injury": "Hand",
-      "status": "Out",
-      "_id": "00-0038599"
-    },
-    {
-      "team": "Houston Texans",
-      "name": "Tank Dell",
-      "pos": "WR",
-      "injury": "Abdomen",
-      "status": "Questionable",
-      "_id": "00-0038977"
-    },
-    {
-      "team": "Houston Texans",
-      "name": "Marlin Klein",
-      "pos": "TE",
-      "injury": "Concussion",
-      "status": "Out",
-      "_id": "00-0041472"
-    },
-    {
-      "team": "Indianapolis Colts",
-      "name": "Justin Walley",
-      "pos": "CB",
-      "injury": "Concussion",
-      "status": "Out",
-      "_id": "00-0040139"
+      "_id": "00-0040756"
     },
     {
       "team": "Jacksonville Jaguars",
-      "name": "Daniel Faalele",
+      "name": "Jessie Bates",
+      "pos": "S",
+      "injury": "Concussion",
+      "status": "Questionable",
+      "_id": "00-0034675"
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "name": "Ventrell Miller",
+      "pos": "LB",
+      "injury": "Knee",
+      "status": "Questionable",
+      "_id": "00-0038570"
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "name": "Brian Thomas Jr.",
+      "pos": "WR",
+      "injury": "Hamstring",
+      "status": "Out",
+      "_id": "00-0039893"
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "name": "Wyatt Milum",
       "pos": "G",
       "injury": "Ankle",
-      "status": "Questionable",
-      "_id": "00-0038118"
+      "status": "Out",
+      "_id": "00-0040146"
     },
     {
       "team": "Jacksonville Jaguars",
       "name": "LeQuint Allen Jr.",
       "pos": "RB",
       "injury": "Shoulder",
-      "status": "Out",
+      "status": "Questionable",
       "_id": "00-0040238"
     },
     {
@@ -587,11 +131,11 @@
     },
     {
       "team": "Kansas City Chiefs",
-      "name": "Creed Humphrey",
-      "pos": "C",
+      "name": "L'Jarius Sneed",
+      "pos": "CB",
       "injury": "Knee",
       "status": "Questionable",
-      "_id": "00-0036623"
+      "_id": "00-0036374"
     },
     {
       "team": "Kansas City Chiefs",
@@ -603,6 +147,14 @@
     },
     {
       "team": "Kansas City Chiefs",
+      "name": "Xavier Worthy",
+      "pos": "WR",
+      "injury": "Shoulder",
+      "status": "Out",
+      "_id": "00-0039894"
+    },
+    {
+      "team": "Kansas City Chiefs",
       "name": "Omarr Norman-Lott",
       "pos": "DT",
       "injury": "Knee",
@@ -610,36 +162,28 @@
       "_id": "00-0040748"
     },
     {
-      "team": "Los Angeles Rams",
-      "name": "Davante Adams",
-      "pos": "WR",
-      "injury": "Hamstring",
+      "team": "Kansas City Chiefs",
+      "name": "Jadon Canady",
+      "pos": "CB",
+      "injury": "Shoulder",
       "status": "Out",
-      "_id": "00-0031381"
+      "_id": "00-0041497"
     },
     {
-      "team": "Los Angeles Rams",
-      "name": "Myles Garrett",
-      "pos": "LB",
-      "injury": "Knee",
+      "team": "Kansas City Chiefs",
+      "name": "R Mason Thomas",
+      "pos": "DE",
+      "injury": "Ankle",
       "status": "Questionable",
-      "_id": "00-0033868"
-    },
-    {
-      "team": "Los Angeles Rams",
-      "name": "Omar Speights",
-      "pos": "LB",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0039774"
+      "_id": "00-0041501"
     },
     {
       "team": "Los Angeles Chargers",
-      "name": "David Njoku",
-      "pos": "TE",
-      "injury": "Foot",
+      "name": "Deane Leonard",
+      "pos": "CB",
+      "injury": "Groin",
       "status": "Questionable",
-      "_id": "00-0033885"
+      "_id": "00-0037320"
     },
     {
       "team": "Los Angeles Chargers",
@@ -651,26 +195,10 @@
     },
     {
       "team": "Los Angeles Chargers",
-      "name": "Kimani Vidal",
-      "pos": "RB",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0039391"
-    },
-    {
-      "team": "Los Angeles Chargers",
-      "name": "R.J. Mickens",
-      "pos": "S",
-      "injury": "Shin",
-      "status": "Questionable",
-      "_id": "00-0040221"
-    },
-    {
-      "team": "Los Angeles Chargers",
       "name": "Tre Harris",
       "pos": "WR",
       "injury": "Back",
-      "status": "Out",
+      "status": "Questionable",
       "_id": "00-0040727"
     },
     {
@@ -682,531 +210,27 @@
       "_id": "00-0041387"
     },
     {
-      "team": "Las Vegas Raiders",
-      "name": "Maxx Crosby",
-      "pos": "DE",
-      "injury": "Shoulder",
-      "status": "Questionable",
-      "_id": "00-0034973"
-    },
-    {
-      "team": "Las Vegas Raiders",
-      "name": "Jeremy Chinn",
-      "pos": "S",
-      "injury": "Back",
-      "status": "Out",
-      "_id": "00-0036293"
-    },
-    {
-      "team": "Las Vegas Raiders",
-      "name": "Michael Mayer",
-      "pos": "TE",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0039066"
-    },
-    {
-      "team": "Miami Dolphins",
-      "name": "Jalen Reagor",
+      "team": "Washington Commanders",
+      "name": "Stefon Diggs",
       "pos": "WR",
-      "injury": "Groin",
-      "status": "Out",
-      "_id": "00-0036387"
-    },
-    {
-      "team": "Miami Dolphins",
-      "name": "Zayne Anderson",
-      "pos": "S",
-      "injury": "Neck",
-      "status": "Out",
-      "_id": "00-0036677"
-    },
-    {
-      "team": "Miami Dolphins",
-      "name": "Julius Brents",
-      "pos": "CB",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0039156"
-    },
-    {
-      "team": "Miami Dolphins",
-      "name": "Jonah Savaiinaea",
-      "pos": "G",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0040742"
-    },
-    {
-      "team": "Miami Dolphins",
-      "name": "Trey Moore",
-      "pos": "LB",
-      "injury": "Ankle",
-      "status": "Questionable",
-      "_id": "00-0041526"
-    },
-    {
-      "team": "Minnesota Vikings",
-      "name": "Kyle Van Noy",
-      "pos": "LB",
-      "injury": "Hamstring",
-      "status": "Out",
-      "_id": "00-0031360"
-    },
-    {
-      "team": "Minnesota Vikings",
-      "name": "Josh Oliver",
-      "pos": "TE",
-      "injury": "Biceps",
-      "status": "Out",
-      "_id": "00-0035249"
-    },
-    {
-      "team": "Minnesota Vikings",
-      "name": "James Pierre",
-      "pos": "CB",
-      "injury": "Concussion",
-      "status": "Questionable",
-      "_id": "00-0035795"
-    },
-    {
-      "team": "New England Patriots",
-      "name": "Reggie Gilliam",
-      "pos": "FB",
-      "injury": "Wrist",
-      "status": "Out",
-      "_id": "00-0036187"
-    },
-    {
-      "team": "New England Patriots",
-      "name": "Rhamondre Stevenson",
-      "pos": "RB",
-      "injury": "Knee",
-      "status": "Questionable",
-      "_id": "00-0036875"
-    },
-    {
-      "team": "New England Patriots",
-      "name": "Tommy DeVito",
-      "pos": "QB",
-      "injury": "Chest",
-      "status": "Questionable",
-      "_id": "00-0038476"
-    },
-    {
-      "team": "New England Patriots",
-      "name": "Christian Gonzalez",
-      "pos": "CB",
       "injury": "Illness",
       "status": "Questionable",
-      "_id": "00-0039147"
-    },
-    {
-      "team": "New England Patriots",
-      "name": "Drake Maye",
-      "pos": "QB",
-      "injury": "Fibula",
-      "status": "Out",
-      "_id": "00-0039851"
-    },
-    {
-      "team": "New England Patriots",
-      "name": "TreVeyon Henderson",
-      "pos": "RB",
-      "injury": "Illness",
-      "status": "Out",
-      "_id": "00-0040734"
-    },
-    {
-      "team": "New Orleans Saints",
-      "name": "Anfernee Jennings",
-      "pos": "LB",
-      "injury": "Hamstring",
-      "status": "Out",
-      "_id": "00-0036193"
-    },
-    {
-      "team": "New Orleans Saints",
-      "name": "Martin Emerson",
-      "pos": "CB",
-      "injury": "Shin",
-      "status": "Out",
-      "_id": "00-0037250"
-    },
-    {
-      "team": "New Orleans Saints",
-      "name": "Vernon Broughton",
-      "pos": "DT",
-      "injury": "Illness",
-      "status": "Questionable",
-      "_id": "00-0040642"
-    },
-    {
-      "team": "New Orleans Saints",
-      "name": "Tyler Shough",
-      "pos": "QB",
-      "injury": "Shoulder",
-      "status": "Out",
-      "_id": "00-0040743"
-    },
-    {
-      "team": "New Orleans Saints",
-      "name": "Barion Brown",
-      "pos": "WR",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0041099"
-    },
-    {
-      "team": "New York Giants",
-      "name": "Jon Runyan",
-      "pos": "G",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0036246"
-    },
-    {
-      "team": "New York Giants",
-      "name": "Darnell Mooney",
-      "pos": "WR",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0036309"
-    },
-    {
-      "team": "New York Giants",
-      "name": "Paulson Adebo",
-      "pos": "CB",
-      "injury": "Shoulder",
-      "status": "Out",
-      "_id": "00-0036937"
-    },
-    {
-      "team": "New York Giants",
-      "name": "Deonte Banks",
-      "pos": "CB",
-      "injury": "Concussion",
-      "status": "Out",
-      "_id": "00-0039000"
-    },
-    {
-      "team": "New York Jets",
-      "name": "Dylan Parham",
-      "pos": "G",
-      "injury": "Knee",
-      "status": "Doubtful",
-      "_id": "00-0037255"
-    },
-    {
-      "team": "New York Jets",
-      "name": "Jeremy Ruckert",
-      "pos": "TE",
-      "injury": "Elbow",
-      "status": "Questionable",
-      "_id": "00-0037805"
-    },
-    {
-      "team": "New York Jets",
-      "name": "Tyler Baron",
-      "pos": "DE",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0040196"
-    },
-    {
-      "team": "New York Jets",
-      "name": "David Bailey",
-      "pos": "DE",
-      "injury": "Hamstring",
-      "status": "Questionable",
-      "_id": "00-0041026"
-    },
-    {
-      "team": "New York Jets",
-      "name": "Anez Cooper",
-      "pos": "G",
-      "injury": "Shoulder",
-      "status": "Out",
-      "_id": "00-0041097"
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "name": "Jonathan Jones",
-      "pos": "CB",
-      "injury": "Ankle",
-      "status": "Questionable",
-      "_id": "00-0032580"
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "name": "Saquon Barkley",
-      "pos": "RB",
-      "injury": "Neck",
-      "status": "Out",
-      "_id": "00-0034844"
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "name": "Riq Woolen",
-      "pos": "CB",
-      "injury": "Quadricep",
-      "status": "Out",
-      "_id": "00-0037079"
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "name": "Jalen Carter",
-      "pos": "DT",
-      "injury": "Neck",
-      "status": "Questionable",
-      "_id": "00-0038386"
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "name": "Byron Young",
-      "pos": "DT",
-      "injury": "Pectoral",
-      "status": "Out",
-      "_id": "00-0038978"
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "name": "Kelee Ringo",
-      "pos": "CB",
-      "injury": "Hamstring",
-      "status": "Questionable",
-      "_id": "00-0039140"
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "name": "Joe Milton III",
-      "pos": "QB",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0039398"
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "name": "Will Shipley",
-      "pos": "RB",
-      "injury": "Abdomen",
-      "status": "Out",
-      "_id": "00-0039746"
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "name": "Darius Cooper",
-      "pos": "WR",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0040024"
-    },
-    {
-      "team": "Pittsburgh Steelers",
-      "name": "Mason Rudolph",
-      "pos": "QB",
-      "injury": "Hamstring",
-      "status": "Out",
-      "_id": "00-0034771"
-    },
-    {
-      "team": "Pittsburgh Steelers",
-      "name": "Sean Murphy-Bunting",
-      "pos": "CB",
-      "injury": "Quadricep",
-      "status": "Out",
-      "_id": "00-0035239"
-    },
-    {
-      "team": "Pittsburgh Steelers",
-      "name": "Pat Freiermuth",
-      "pos": "TE",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0036894"
-    },
-    {
-      "team": "Pittsburgh Steelers",
-      "name": "Mason McCormick",
-      "pos": "G",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0039358"
-    },
-    {
-      "team": "Pittsburgh Steelers",
-      "name": "Donte Kent",
-      "pos": "CB",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0040232"
-    },
-    {
-      "team": "Seattle Seahawks",
-      "name": "Josh Jobe",
-      "pos": "CB",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0037137"
-    },
-    {
-      "team": "Seattle Seahawks",
-      "name": "Irvin Charles",
-      "pos": "WR",
-      "injury": "Ribs",
-      "status": "Questionable",
-      "_id": "00-0037156"
-    },
-    {
-      "team": "Seattle Seahawks",
-      "name": "Zach Charbonnet",
-      "pos": "RB",
-      "injury": "Concussion",
-      "status": "Out",
-      "_id": "00-0039165"
-    },
-    {
-      "team": "Seattle Seahawks",
-      "name": "Julian Neal",
-      "pos": "CB",
-      "injury": "Hamstring",
-      "status": "Out",
-      "_id": "00-0040873"
-    },
-    {
-      "team": "San Francisco 49ers",
-      "name": "Mike Evans",
-      "pos": "WR",
-      "injury": "Achilles",
-      "status": "Out",
-      "_id": "00-0031408"
-    },
-    {
-      "team": "San Francisco 49ers",
-      "name": "Dre Greenlaw",
-      "pos": "LB",
-      "injury": "Neck",
-      "status": "Questionable",
-      "_id": "00-0034982"
-    },
-    {
-      "team": "San Francisco 49ers",
-      "name": "Deebo Samuel Sr.",
-      "pos": "WR",
-      "injury": "Shoulder",
-      "status": "Out",
-      "_id": "00-0035719"
-    },
-    {
-      "team": "San Francisco 49ers",
-      "name": "Deommodore Lenoir",
-      "pos": "CB",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0036563"
-    },
-    {
-      "team": "San Francisco 49ers",
-      "name": "Dominick Puni",
-      "pos": "G",
-      "injury": "Knee",
-      "status": "Out",
-      "_id": "00-0039351"
-    },
-    {
-      "team": "San Francisco 49ers",
-      "name": "Isaac Guerendo",
-      "pos": "RB",
-      "injury": "Pectoral",
-      "status": "Questionable",
-      "_id": "00-0039363"
-    },
-    {
-      "team": "Tampa Bay Buccaneers",
-      "name": "Alex Anzalone",
-      "pos": "LB",
-      "injury": "Ankle",
-      "status": "Questionable",
-      "_id": "00-0033914"
-    },
-    {
-      "team": "Tampa Bay Buccaneers",
-      "name": "Justin Skule",
-      "pos": "T",
-      "injury": "Calf",
-      "status": "Questionable",
-      "_id": "00-0034989"
-    },
-    {
-      "team": "Tampa Bay Buccaneers",
-      "name": "Antoine Winfield Jr.",
-      "pos": "S",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0036411"
-    },
-    {
-      "team": "Tampa Bay Buccaneers",
-      "name": "Bucky Irving",
-      "pos": "RB",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0039361"
-    },
-    {
-      "team": "Tennessee Titans",
-      "name": "John Franklin-Myers",
-      "pos": "DE",
-      "injury": "Concussion",
-      "status": "Out",
-      "_id": "00-0034805"
-    },
-    {
-      "team": "Tennessee Titans",
-      "name": "Tommy Townsend",
-      "pos": "P",
-      "injury": "Achilles",
-      "status": "Questionable",
-      "_id": "00-0035889"
-    },
-    {
-      "team": "Tennessee Titans",
-      "name": "Truman Jones",
-      "pos": "DE",
-      "injury": "Hamstring",
-      "status": "Out",
-      "_id": "00-0038514"
-    },
-    {
-      "team": "Tennessee Titans",
-      "name": "James Williams",
-      "pos": "LB",
-      "injury": "Hamstring",
-      "status": "Questionable",
-      "_id": "00-0039430"
-    },
-    {
-      "team": "Tennessee Titans",
-      "name": "Carnell Tate",
-      "pos": "WR",
-      "injury": "Ankle",
-      "status": "Out",
-      "_id": "00-0041438"
+      "_id": "00-0031588"
     },
     {
       "team": "Washington Commanders",
-      "name": "Frankie Luvu",
-      "pos": "LB",
-      "injury": "Ankle",
+      "name": "Lucas Patrick",
+      "pos": "C",
+      "injury": "Elbow",
       "status": "Questionable",
-      "_id": "00-0034302"
+      "_id": "00-0033082"
     },
     {
       "team": "Washington Commanders",
       "name": "Charles Omenihu",
       "pos": "DE",
       "injury": "Calf",
-      "status": "Out",
+      "status": "Questionable",
       "_id": "00-0035279"
     },
     {
@@ -1219,11 +243,27 @@
     },
     {
       "team": "Washington Commanders",
+      "name": "Percy Butler",
+      "pos": "S",
+      "injury": "Hamstring",
+      "status": "Out",
+      "_id": "00-0038100"
+    },
+    {
+      "team": "Washington Commanders",
       "name": "Quan Martin",
       "pos": "S",
       "injury": "Groin",
       "status": "Out",
       "_id": "00-0039149"
+    },
+    {
+      "team": "Washington Commanders",
+      "name": "Brandon Coleman",
+      "pos": "T",
+      "injury": "Knee",
+      "status": "Questionable",
+      "_id": "00-0039913"
     }
   ]
 }
